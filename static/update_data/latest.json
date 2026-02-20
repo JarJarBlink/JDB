@@ -1,130 +1,40 @@
 {
-  "date": "2026/2/16",
-  "sCat_id_list": [
-    "850",
-    "851",
-    "852",
-    "853"
-  ],
+  "date": "2026/2/20",
+  "sCat_id_list": [],
   "sCat_sprite_id_list": [],
-  "sTrue_form_new_id_list": [
-    "449"
-  ],
+  "sTrue_form_new_id_list": [],
   "sTrue_4form_new_id_list": [],
-  "sNew_skill_id_list": [
-    "330",
-    "338",
-    "631"
-  ],
-  "sUnitbuy_change_list": [
-    "635",
-    "650",
-    "650",
-    "650",
-    "689",
-    "696",
-    "776"
-  ],
-  "sGatya_names_Rlist": [
-    "gatya_bnr1044.png",
-    "gatya_bnr1049.png"
-  ],
+  "sNew_skill_id_list": [],
+  "sUnitbuy_change_list": [],
+  "sGatya_names_Rlist": [],
   "sGatya_names_Nlist": [],
-  "sGatya_names_Elist": [
-    "gatya_e_bnr47.png",
-    "gatya_e_bnr48.png"
-  ],
+  "sGatya_names_Elist": [],
   "sCombo_id_list": [],
-  "sNew_stageND_list": [
-    "34027",
-    "34028"
-  ],
-  "sNew_stageS_list": [
-    "1421",
-    "1422",
-    "1423",
-    "1424",
-    "1425",
-    "1426",
-    "1427"
-  ],
-  "sNew_stageSR_list": [
-    "36020",
-    "36021"
-  ],
+  "sNew_stageND_list": [],
+  "sNew_stageS_list": [],
+  "sNew_stageSR_list": [],
   "sNew_stageC_list": [],
   "sNew_stageCA_list": [],
   "sNew_stageB_list": [],
   "sNew_stageEX_list": [],
-  "sNew_stageA_list": [
-    "24078"
-  ],
+  "sNew_stageA_list": [],
   "sNew_stageV_list": [],
-  "sNew_stageR_list": [
-    "11043"
-  ],
+  "sNew_stageR_list": [],
   "sNew_stageH_list": [],
   "sNew_stageG_list": [],
   "sNew_stageT_list": [],
   "sNew_4star_stage_list": [],
   "sNew_3star_stage_list": [],
-  "sEnemy_id_list": [
-    "768",
-    "769",
-    "770",
-    "771"
-  ],
+  "sEnemy_id_list": [],
   "sEnemy_change_list": [],
-  "sNew_medal_list": [
-    "126"
-  ],
+  "sNew_medal_list": [],
   "sCastle_ids": [],
-  "sMission_id_list": [
-    996,
-    997,
-    998,
-    999,
-    1000,
-    1095,
-    1096,
-    1097,
-    1098,
-    1099,
-    1100,
-    1101,
-    1102,
-    1103,
-    1104
-  ],
-  "sRankgift_des": [
-    "UR26800\tキャッツアイ【レア】5個を獲得\n",
-    "UR26900\tキャッツアイ【激レア】5個を獲得\n",
-    "UR27000\tレアチケット1枚を獲得\n"
-  ],
+  "sMission_id_list": [],
+  "sRankgift_des": [],
   "sMusic_id_list": [],
   "sSoundEffect_ids": [],
-  "sNew_bg_list": [
-    "bg258",
-    "bg259",
-    "bg260"
-  ],
+  "sNew_bg_list": [],
   "combo_list": [],
-  "mission_list": [
-    "1. (Special) 【トキメキにゃんこ学園】「Season1～学園生活～」を。10回クリアしよう！（進行度10/10） <br>Reward：伝説のラブレター +3\n<br>",
-    "2. (Special) 【トキメキにゃんこ学園】「Season2～トキメキ文化祭～」を。3回クリアしよう！（進行度3/3） <br>Reward：伝説のラブレター +3\n<br>",
-    "3. (Special) 【トキメキにゃんこ学園】「Season3～修学旅行～」を。3回クリアしよう！（進行度3/3） <br>Reward：伝説のラブレター +3\n<br>",
-    "4. (Special) 【トキメキにゃんこ学園】「Season4～卒業の日～」を。3回クリアしよう！（進行度3/3） <br>Reward：伝説のラブレター +3\n<br>",
-    "5. (Special) 【トキメキにゃんこ学園】「Weekend～告白～」を。3回クリアしよう！（進行度3/3） <br>Reward：伝説のラブレター +3\n<br>",
-    "6. (Special) 【トキメキにゃんこ学園】「After School ～恋文～」を。10回クリアしよう！（進行度10/10） <br>Reward：伝説のラブレター +10\n<br>",
-    "7. (Special) 【1億1111万DL記念】イベントミッションを全てクリアして。レアチケットを手に入れよう！ <br>Reward：レアチケット +1\n<br>",
-    "8. (Special) 【1億1111万DL記念】ガマトトを探検に出発させて1回探検終了させよう。いずれかのエリアで1回探検終了で達成（進行度1/1） <br>Reward：XP +10000\n<br>",
-    "9. (Special) 【1億1111万DL記念】ガマトトを探検に出発させて3回探検終了させよう。いずれかのエリアで3回探検終了で達成（進行度3/3） <br>Reward：XP +30000\n<br>",
-    "10. (Special) 【1億1111万DL記念】ガマトトを探検に出発させて5回探検終了させよう。いずれかのエリアで5回探検終了で達成（進行度5/5） <br>Reward：にゃんこチケット +1\n<br>",
-    "11. (Special) 【1億1111万DL記念】「1億1111万ダウンロード記念 ハッピープレゼント！」を。1回クリアしよう！（進行度1/1） <br>Reward：XP +10000\n<br>",
-    "12. (Special) 【1億1111万DL記念】「1億1111万ダウンロード記念 ハッピープレゼント！」を。2回クリアしよう！（進行度2/2） <br>Reward：XP +30000\n<br>",
-    "13. (Special) 【1億1111万DL記念】「1億1111万ダウンロード記念 ハッピープレゼント！」を。3回クリアしよう！（進行度3/3） <br>Reward：にゃんこチケット +1\n<br>",
-    "14. (Special) 【1億1111万DL記念】にゃんこ大戦争のステージを5回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度5/5） <br>Reward：XP +15000\n<br>",
-    "15. (Special) 【1億1111万DL記念】にゃんこ大戦争のステージを10回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度10/10） <br>Reward：にゃんこチケット +1\n<br>"
-  ],
+  "mission_list": [],
   "sundries": []
 }
