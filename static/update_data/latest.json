@@ -1,192 +1,113 @@
 {
-  "date": "2026/8/24",
+  "date": "2026/10/5",
   "sCat_id_list": [
-    "873",
-    "874"
+    "877",
+    "878",
+    "879",
+    "880",
+    "881"
   ],
   "sCat_sprite_id_list": [
-    "875"
+    "876"
   ],
   "sTrue_form_new_id_list": [
-    "733"
+    "746",
+    "754"
   ],
   "sTrue_4form_new_id_list": [
-    "196"
+    "401"
   ],
   "sNew_skill_id_list": [
-    "302",
-    "439",
-    "655"
+    "107",
+    "124",
+    "257",
+    "668"
   ],
-  "sTreasureBox_id_list": [
-    "272",
-    "273",
-    "274"
-  ],
-  "sUnitbuy_change_list": [
-    "504",
-    "726",
-    "776"
-  ],
-  "sUnitbuy_maxPlus_change_list": [
-    {
-      "unit": "504",
-      "old_max_level": "50",
-      "new_max_level": "50",
-      "old_max_plus": "0",
-      "new_max_plus": "5"
-    },
-    {
-      "unit": "726",
-      "old_max_level": "50",
-      "new_max_level": "50",
-      "old_max_plus": "20",
-      "new_max_plus": "25"
-    },
-    {
-      "unit": "776",
-      "old_max_level": "50",
-      "new_max_level": "50",
-      "old_max_plus": "5",
-      "new_max_plus": "10"
-    }
-  ],
+  "sTreasureBox_id_list": [],
+  "sUnitbuy_change_list": [],
+  "sUnitbuy_maxPlus_change_list": [],
   "sGatya_names_Rlist": [
-    "gatya_bnr1077.png",
-    "gatya_bnr1079.png",
-    "gatya_bnr1080.png"
+    "gatya_bnr1082.png",
+    "gatya_bnr1084.png"
   ],
   "sGatya_names_Nlist": [],
-  "sGatya_names_Elist": [
-    "gatya_e_bnr54.png",
-    "gatya_e_bnr55.png"
-  ],
+  "sGatya_names_Elist": [],
   "sCombo_id_list": [
-    "386",
-    "387",
-    "388"
+    "389",
+    "390"
   ],
   "sNew_stageND_list": [
-    "34034"
+    "34035",
+    "34036"
   ],
   "sNew_stageS_list": [],
   "sNew_stageSR_list": [
-    "36026",
-    "36027"
+    "36028"
   ],
-  "sNew_stageC_list": [],
+  "sNew_stageC_list": [
+    "2273",
+    "2274",
+    "2275",
+    "2276"
+  ],
   "sNew_stageCA_list": [],
   "sNew_stageB_list": [],
   "sNew_stageEX_list": [],
   "sNew_stageA_list": [],
   "sNew_stageV_list": [],
-  "sNew_stageR_list": [],
+  "sNew_stageR_list": [
+    "11049"
+  ],
   "sNew_stageH_list": [],
   "sNew_stageG_list": [],
   "sNew_stageT_list": [],
-  "sNew_stagePR_list": [
-    "39000"
-  ],
+  "sNew_stagePR_list": [],
   "sNew_4star_stage_list": [],
   "sNew_3star_stage_list": [],
   "sNew_2star_stage_list": [
-    "34011",
-    "34012"
+    "34013",
+    "34014"
   ],
   "sEnemy_id_list": [
-    "786",
-    "787"
+    "788",
+    "789",
+    "790",
+    "791"
   ],
   "sEnemy_change_list": [],
   "sNew_medal_list": [],
   "sCastle_ids": [],
   "sMission_id_list": [
-    674,
-    677,
-    803,
-    804,
-    805,
-    806,
-    807,
-    1153,
-    1161,
-    1168,
-    1194,
-    1195,
-    1196,
-    1197,
-    1198,
-    1199,
-    1200,
-    1201,
-    1202,
-    1203,
-    1204,
-    1205,
-    1206,
-    1207,
-    1208,
-    1209,
-    1210
+    1211,
+    1212,
+    1213
   ],
   "sRankgift_des": [
-    "UR28000\tレアチケット1枚を獲得\n",
-    "UR28100\tキャッツアイ【激レア】5個を獲得\n",
-    "UR28200\tキャッツアイ【超激レア】5個を獲得\n"
+    "UR28300\tキャッツアイ【伝説】5個を獲得\n",
+    "UR28400\tキャッツアイ【EX】5個を獲得\n",
+    "UR28500\tキャッツアイ【レア】5個を獲得\n"
   ],
-  "sMusic_id_list": [
-    "193",
-    "195"
+  "sMusic_id_list": [],
+  "sSoundEffect_ids": [],
+  "sNew_bg_list": [
+    "bg269",
+    "bg270",
+    "bg271",
+    "bg272"
   ],
-  "sSoundEffect_ids": [
-    "194"
-  ],
-  "sNew_bg_list": [],
   "sMapStage_change_list": [
-    1260,
-    1261,
-    1263,
-    1264,
-    1286,
-    1321,
-    1359,
-    11033,
-    24068,
-    24074
+    2219,
+    11035,
+    27017
   ],
   "combo_list": [
-    "よくきたな！ — キャラクターの移動速度アップ【小】<br><a href=\"u000.html?cc=ja&unit=874\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni874_f00.png\" width=64 title=\"874(1階)\"></a>",
-    "いきてはかえさん！ — 初期所持金アップ【小】<br><a href=\"u000.html?cc=ja&unit=874\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni874_c00.png\" width=64 title=\"874(2階)\"></a>",
-    "居残り組 — にゃんこ砲チャージ速度アップ【中】<br><a href=\"u000.html?cc=ja&unit=781\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni781_c00.png\" width=64 title=\"781(2階)\"></a><a href=\"u000.html?cc=ja&unit=689\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni689_f00.png\" width=64 title=\"689(1階)\"></a>"
+    "物理で除霊 — 「動きを止める」効果アップ【小】<br><a href=\"u000.html?cc=ja&unit=799\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni799_f00.png\" width=64 title=\"799(1階)\"></a><a href=\"u000.html?cc=ja&unit=665\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni665_s00.png\" width=64 title=\"665(3階)\"></a>",
+    "地獄の国盗り — 「攻撃力上昇」効果アップ【小】<br><a href=\"u000.html?cc=ja&unit=880\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni880_f00.png\" width=64 title=\"880(1階)\"></a>"
   ],
   "mission_list": [
-    "1. (Special) 【熱血！にゃんこ大運動会】④：基本キャラ9体のみ編成して「熱血！障害物競走！」を。1回クリアしよう※「熱血！大玉転がし」の1ステージ目クリアで出現 <br>Reward：XP +100000\n<br>",
-    "2. (Special) 【熱血！にゃんこ大運動会】①～⑥までのミッションを全てクリアして。レアチケットを手に入れよう！ <br>Reward：レアチケット +1\n<br>",
-    "3. (Special) 【熱血！にゃんこ大運動会】①：イベントステージを10回クリアしよう。熱血！にゃんこ大運動会イベントの全ステージがクリアカウントの対象（進行度10/10） <br>Reward：にゃんこチケット +1\n<br>",
-    "4. (Special) 【熱血！にゃんこ大運動会】②：イベントステージを30回クリアしよう。熱血！にゃんこ大運動会イベントの全ステージがクリアカウントの対象（進行度30/30） <br>Reward：にゃんこチケット +1\n<br>",
-    "5. (Special) 【熱血！にゃんこ大運動会】③：イベントステージを50回クリアしよう。熱血！にゃんこ大運動会イベントの全ステージがクリアカウントの対象（進行度50/50） <br>Reward：にゃんこチケット +1\n<br>",
-    "6. (Special) 【熱血！にゃんこ大運動会】⑤：レアキャラ2体のみ編成して。「熱血！二人三脚バトル！」を1回クリアしよう <br>Reward：ネコボン +1\n<br>",
-    "7. (Special) 【熱血！にゃんこ大運動会】⑥：EXキャラ2体のみ編成して。「熱血！二人三脚バトル！」を1回クリアしよう <br>Reward：スニャイパー +1\n<br>",
-    "8. (Special) リゾート経営【第1弾】：リゾート計画の仲間たち①。イベントガチャからキャラクターを3体手に入れよう！ <br>Reward：XP +100000\n<br>",
-    "9. (Special) リゾート経営【第2弾】：成功者のセレブな生活①。「豪遊リゾートランド」ステージを1回クリア <br>Reward：伝説の札束 +5\n<br>",
-    "10. (Special) リゾート経営【第3弾】：体を癒す至福のひととき①。「サウナスパで極楽」ステージを1回クリア <br>Reward：伝説の札束 +5\n<br>",
-    "11. (Special) 【1億2000万DL記念】イベントミッションを全てクリアして。レアチケットを手に入れよう！ <br>Reward：レアチケット +1\n<br>",
-    "12. (Special) 【1億2000万DL記念】ガマトトを探検に出発させて1回探検終了させよう。いずれかのエリアで1回探検終了で達成（進行度1/1） <br>Reward：伝説のきらめき +3\n<br>",
-    "13. (Special) 【1億2000万DL記念】ガマトトを探検に出発させて3回探検終了させよう。いずれかのエリアで3回探検終了で達成（進行度3/3） <br>Reward：伝説のきらめき +3\n<br>",
-    "14. (Special) 【1億2000万DL記念】ガマトトを探検に出発させて5回探検終了させよう。いずれかのエリアで5回探検終了で達成（進行度5/5） <br>Reward：伝説のきらめき +5\n<br>",
-    "15. (Special) 【1億2000万DL記念】にゃんこ大戦争のステージを5回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度5/5） <br>Reward：伝説のきらめき +3\n<br>",
-    "16. (Special) 【1億2000万DL記念】にゃんこ大戦争のステージを10回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度10/10） <br>Reward：伝説のきらめき +3\n<br>",
-    "17. (Special) 【1億2000万DL記念】にゃんこ大戦争のステージを15回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度15/15） <br>Reward：伝説のきらめき +5\n<br>",
-    "18. (Special) 【1億2000万DL記念】にゃんこ大戦争のステージを20回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度20/20） <br>Reward：伝説のきらめき +5\n<br>",
-    "19. (Special) 【ハロウィンパーティ】イベントミッションを全てクリアして。レアチケットを手に入れよう！ <br>Reward：レアチケット +1\n<br>",
-    "20. (Special) 【ハロウィンパーティ】スペシャルイベントガチャから。目玉アイテムを手に入れよう！ <br>Reward：にゃんこチケット +1\n<br>",
-    "21. (Special) 【ハロウィンパーティ】にゃんこ大戦争のステージを5回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度5/5） <br>Reward：伝説の魂 +3\n<br>",
-    "22. (Special) 【ハロウィンパーティ】にゃんこ大戦争のステージを10回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度10/10） <br>Reward：伝説の魂 +3\n<br>",
-    "23. (Special) 【ハロウィンパーティ】にゃんこ大戦争のステージを15回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度15/15） <br>Reward：伝説の魂 +3\n<br>",
-    "24. (Special) 【ハロウィンパーティ】にゃんこ大戦争のステージを20回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度20/20） <br>Reward：伝説の魂 +3\n<br>",
-    "25. (Special) 【ハロウィンパーティ】にゃんこ大戦争のステージを25回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度25/25） <br>Reward：伝説の魂 +3\n<br>",
-    "26. (Special) 【熱血！にゃんこ大運動会】⑤：レアキャラ2体のみ編成して。「熱血！二人三脚バトル！」を1回クリアしよう <br>Reward：ネコボン +1\n<br>",
-    "27. (Special) 【熱血！にゃんこ大運動会】⑥：EXキャラ2体のみ編成して。「熱血！二人三脚バトル！」を1回クリアしよう <br>Reward：スニャイパー +1\n<br>"
+    "1. (Special) 【比古清十郎の追い込み修業】にゃんこ大戦争のステージを5回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度5/5） <br>Reward：XP +1000000\n<br>",
+    "2. (Special) 【比古清十郎の追い込み修業】にゃんこ大戦争のステージを10回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度10/10） <br>Reward：レアチケット +1\n<br>",
+    "3. (Special) 【比古清十郎の追い込み修業】にゃんこ大戦争のステージを15回クリアしよう。にゃんこ大戦争の全ステージがクリアカウントの対象（進行度15/15） <br>Reward：XP +2000000\n<br>"
   ],
   "sundries": []
 }
