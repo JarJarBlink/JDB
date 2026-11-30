@@ -190,9 +190,41 @@
 }
 .badge-perm { background: #1a6fa8; color: #fff; }
 .badge-temp { background: #b5460f; color: #fff; }
-</style></head><body><article><h2 id=map_overview></h2><div id=stage0_block class=block><p class=name></p><div class="filter-section open" id=section_perm_week><div class=filter-section-header><i class=filter-section-arrow>▶</i><span id=label_perm_section></span><span class=filter-section-badge id=badge_section_perm></span><span class=filter-section-badge id=badge_section_week></span></div><div class=filter-section-body><span id=permFilter_label style=font-size:.82rem;font-weight:600;display:block;margin-bottom:4px;></span><div id=permFilterBar class=perm-filter-bar></div><div style=margin-top:8px;><span id=weekFilter_label style=font-size:.82rem;font-weight:600;display:block;margin-bottom:4px;></span><div id=weekFilterBar class=week-filter-bar></div></div></div></div><p class=litele_space style=margin-bottom:0.5rem;></p><div class="filter-section open" id=section_maptype><div class=filter-section-header><i class=filter-section-arrow>▶</i><span id=lbl_map_search_title>MAP Search</span><span class=filter-section-badge id=badge_section_maptype></span></div><div class=filter-section-body><table id=maparea class=table_style_linkpage style=width:100%;margin:0;></table><div class=map-search-row id=stage-filter-row><label for=map-stage-text id=lbl_stage_label style=font-size:.82rem;white-space:nowrap;flex-shrink:0;></label><input type=number id=map-stage-text min=0 style=width:90px;flex:unset; placeholder=0><span id=lbl_stage_hint style=font-size:.75rem;opacity:.6;></span></div></div></div><div class=map-search-row><input type=text id=map-search-text placeholder=…><button id=btn_map_search><span id=lbl_btn_search>検索</span></button><button id=btn_map_clear><span id=lbl_btn_clear>クリア</span></button></div><div id=map_result_count></div><div id=output></div></div><div class=contact><ul><li id=contact1><a href=index.html rel=noopener><img src=static/img/icon/bottom_bg01.png width=18 class=icon>Home</a></li><li id=contact2>　</li></ul></div></article><script>
+
+/* ── 進階篩選（敵人 / 屬性 / 角色 / 物品 / 特徵 / 其他） ── */
+.adv-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0; }
+.adv-lbl { font-size: .82rem; white-space: nowrap; flex-shrink: 0; }
+.adv-input {
+    flex: 1; min-width: 120px; max-width: 320px;
+    font-size: .85rem; padding: 4px 8px; border-radius: 6px;
+    border: 1px solid rgba(128,128,128,0.4); background: transparent;
+    box-sizing: border-box; color: inherit;
+}
+.adv-input.adv-narrow { flex: unset; width: 90px; min-width: 0; }
+.adv-resolved { font-size: .75rem; opacity: .7; }
+.adv-sub { font-size: .82rem; font-weight: 600; margin: 8px 0 3px; }
+.adv-hint { font-size: .74rem; opacity: .6; margin-bottom: 4px; }
+.adv-chks { display: flex; flex-wrap: wrap; gap: 5px; margin: 4px 0; }
+.adv-chks.adv-col { flex-direction: column; align-items: flex-start; }
+.adv-notice {
+    display: none; font-size: .78rem; margin: 4px 0 6px; padding: 5px 9px;
+    border-radius: 6px; background: rgba(217,119,6,.12); border: 1px solid rgba(217,119,6,.4);
+}
+.trait-bar { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 6px; }
+.trait-chip {
+    font-size: .8rem; padding: 3px 10px; border-radius: 14px;
+    border: 1px solid rgba(128,128,128,0.4); background: transparent; color: inherit;
+    cursor: pointer; white-space: nowrap; transition: background .15s, border-color .15s;
+}
+.trait-chip { display: inline-flex; align-items: center; justify-content: center; min-width: 38px; min-height: 32px; padding: 3px 6px; }
+.trait-icon { display: block; height: 24px; width: auto; max-width: none; pointer-events: none; }
+.trait-chip[data-state="2"] .trait-icon { opacity: .45; filter: grayscale(1); }
+.trait-chip[data-state="1"] { background: rgba(35,120,195,.15); border-color: #2378c3; font-weight: 600; }
+.trait-chip[data-state="2"] { background: rgba(200,50,50,.12); border-color: #c83232; text-decoration: line-through; }
+.map-hit-note { font-size: .72rem; opacity: .7; margin-top: 2px; }
+</style></head><body><article><h2 id=map_overview></h2><div id=stage0_block class=block><p class=name></p><div class="filter-section open" id=section_perm_week><div class=filter-section-header><i class=filter-section-arrow>▶</i><span id=label_perm_section></span><span class=filter-section-badge id=badge_section_perm></span><span class=filter-section-badge id=badge_section_week></span></div><div class=filter-section-body><span id=permFilter_label style=font-size:.82rem;font-weight:600;display:block;margin-bottom:4px;></span><div id=permFilterBar class=perm-filter-bar></div><div style=margin-top:8px;><span id=weekFilter_label style=font-size:.82rem;font-weight:600;display:block;margin-bottom:4px;></span><div id=weekFilterBar class=week-filter-bar></div></div></div></div><p class=litele_space style=margin-bottom:0.5rem;></p><div class="filter-section open" id=section_maptype><div class=filter-section-header><i class=filter-section-arrow>▶</i><span id=lbl_map_search_title>MAP Search</span><span class=filter-section-badge id=badge_section_maptype></span></div><div class=filter-section-body><table id=maparea class=table_style_linkpage style=width:100%;margin:0;></table></div></div><p class=litele_space style=margin-bottom:0.5rem;></p><div id=adv_filters></div><div class=map-search-row><input type=text id=map-search-text placeholder=…><button id=btn_map_search><span id=lbl_btn_search>検索</span></button><button id=btn_map_clear><span id=lbl_btn_clear>クリア</span></button></div><div id=map_result_count></div><div id=output></div></div><div class=contact><ul><li id=contact1><a href=index.html rel=noopener><img src=static/img/icon/bottom_bg01.png width=18 class=icon>Home</a></li><li id=contact2>　</li></ul></div></article><script>
 document.addEventListener('keydown', function(e) {
-    if (e.key === 'Enter' && e.target.matches('#map-search-text, #map-stage-text')) {
+    if (e.key === 'Enter' && e.target.matches('#map-search-text, .adv-input')) {
         e.preventDefault();
         document.getElementById('btn_map_search')?.click();
     }

@@ -235,6 +235,10 @@
           <ul class="pool-select-list" role="listbox" hidden></ul>
         </div>
       </label>
+      <label class="details-toggle" id="nextGuarFloatingWrap" style="display:none">
+        <span data-i18n="nextGuarLabel">下一次必中</span>
+        <select id="nextGuaranteedFloatingSelect" data-i18n-attr-aria-label="nextGuarLabel" aria-label="下一次必中"></select>
+      </label>
     </div>
   </div>
 
@@ -383,6 +387,7 @@
       <p class="rate-hint bad" id="stErrorMsg"></p>
       <div id="stResult" style="display:none; margin-top:10px;">
         <p>Rare Seed: <b id="stRareSeed"></b></p>
+        <p id="stNormalSeedRow">Normal Seed: <b id="stNormalSeed"></b></p>
         <p id="stEventSeedRow">Event Seed: <b id="stEventSeed"></b></p>
         <p class="rate-hint" id="stSyncNote"></p>
       </div>
