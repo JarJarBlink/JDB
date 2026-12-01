@@ -1,228 +1,73 @@
-<!DOCTYPE HTML><html lang=ja><head><meta charset=UTF-8><meta name=viewport content="width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=1"><title>JAR Battle Cats Database</title><link rel=icon href=static/favicon.ico><link rel=stylesheet href=static/css/database/style.css><link rel=stylesheet href=static/css/database/origin.css><link rel=stylesheet href=static/css/home/style_a.css><link rel=stylesheet href=static/css/database/map/pagination.css><link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css media=print onload="this.media='all'"><noscript><link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css></noscript><link rel=preconnect href=https://cdn.jsdelivr.net crossorigin><meta name=format-detection content="telephone=no"><script src=static/js/lib/jquery-3.7.1.min.js defer></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-4C7WJXPKMY"></script><script type=module src=static/js/home/ga.js></script><script defer src=static/js/map/stage_types.js></script><script type=module src=static/js/map/map_s.js></script><meta name=color-scheme content="dark light"><meta name=theme-color content><link rel=stylesheet href=static/dark-mode-toggle/dark.css media="(prefers-color-scheme: dark)"><link rel=stylesheet href=static/dark-mode-toggle/light.css media="(prefers-color-scheme: light)"><link rel=stylesheet href=static/dark-mode-toggle/common.css><script src=static/dark-mode-toggle/theme-init.js></script><script defer src=pwa.js></script><style>
-#stage0_block { font-size: .88rem; }
+<!DOCTYPE HTML><html lang=ja><head><meta charset=UTF-8><meta name=viewport content="width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=1"><title>JAR Battle Cats Database</title><link rel=icon href=static/favicon.ico><link rel=stylesheet href=static/css/database/style.css><link rel=stylesheet href=static/css/database/origin.css><link rel=stylesheet href=static/css/home/style_a.css><link rel=stylesheet href=static/css/database/t_unit/t000_search.css><link rel=preconnect href=https://cdn.jsdelivr.net crossorigin><meta name=format-detection content="telephone=no"><script src=static/js/lib/jquery-3.7.1.min.js defer></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-4C7WJXPKMY"></script><script type=module src=static/js/home/ga.js></script><script defer src=static/js/map/stage_types.js></script><script type=module src=static/js/map/map_s.js></script><meta name=color-scheme content="dark light"><meta name=theme-color content><link rel=stylesheet href=static/dark-mode-toggle/dark.css media="(prefers-color-scheme: dark)"><link rel=stylesheet href=static/dark-mode-toggle/light.css media="(prefers-color-scheme: light)"><link rel=stylesheet href=static/dark-mode-toggle/common.css><script src=static/dark-mode-toggle/theme-init.js></script><script defer src=pwa.js></script><style>
+/* 與 tunit search 一致：不再覆寫字級（body 13px）、輸入框、按鈕、區塊標題、badge、排序箭頭、分頁。
+   這些全由 style.css / origin.css / t000_search.css 提供；以下只放 map search 專屬的部分。 */
 
-/* ── filter-section ── */
-.filter-section {
-    border: 1px solid rgba(128,128,128,0.25);
-    border-radius: 8px;
-    margin-bottom: 6px;
-    overflow: hidden;
-}
-.filter-section-header {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    padding: 7px 10px;
-    cursor: pointer;
-    user-select: none;
-    font-weight: 600;
-    font-size: .88rem;
-    background: rgba(128,128,128,0.07);
-    transition: background .15s;
-}
-.filter-section-header:hover { background: rgba(128,128,128,0.15); }
-.filter-section-arrow {
-    font-style: normal;
-    font-size: .7rem;
-    transition: transform .2s;
-    color: #888;
-    flex-shrink: 0;
-}
-.filter-section.open > .filter-section-header .filter-section-arrow {
-    transform: rotate(90deg);
-}
-.filter-section-body {
-    display: none;
-    padding: 8px 10px 10px;
-}
-.filter-section.open > .filter-section-body { display: block; }
-
-.filter-section-badge {
-    margin-left: auto;
-    background: #2378c3;
-    color: #fff;
-    font-size: .68rem;
-    font-weight: 700;
-    border-radius: 10px;
-    padding: 1px 7px;
-    display: none;
-    white-space: nowrap;
-}
-.filter-section-badge.visible { display: inline-block; }
-
-/* ── チェックボックス付きフィルターバー ── */
-.perm-filter-bar,
-.week-filter-bar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 5px;
-    padding: 2px 0;
-    user-select: none;
-}
-
-/* 出現パターン：チェックボックスラベル */
+/* ── 勾選項目：同 tunit（無膠囊外框，inline-flex + gap 3px） ── */
 .map-chk-label {
     display: inline-flex;
     align-items: center;
-    gap: 4px;
-    font-size: .82rem;
-    cursor: pointer;
-    padding: 3px 10px 3px 7px;
-    border-radius: 14px;
-    border: 1px solid rgba(128,128,128,0.4);
-    transition: background .15s, border-color .15s;
+    gap: 3px;
     white-space: nowrap;
-}
-.map-chk-label input[type="checkbox"] {
-    margin: 0;
-    accent-color: #2378c3;
-    width: 13px;
-    height: 13px;
     cursor: pointer;
-    flex-shrink: 0;
 }
-.map-chk-label:has(input:checked) {
-    background: rgba(35,120,195,.13);
-    border-color: #2378c3;
-}
+.map-chk-label input[type="checkbox"] { margin: 0; cursor: pointer; }
 
-/* 曜日：チェックボックスラベル */
-.map-week-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    font-size: .82rem;
-    cursor: pointer;
-    padding: 3px 10px 3px 7px;
-    border-radius: 14px;
-    border: 1px solid rgba(128,128,128,0.4);
-    transition: background .15s, border-color .15s;
-    white-space: nowrap;
-}
-.map-week-label input[type="checkbox"] {
-    margin: 0;
-    accent-color: #d97706;
-    width: 13px;
-    height: 13px;
-    cursor: pointer;
-    flex-shrink: 0;
-}
-.map-week-label:has(input:checked) {
-    background: rgba(217,119,6,.11);
-    border-color: #d97706;
-}
+/* ── 小標籤 / 提示文字：同 tunit 的 Special / Race 標籤（11px、#888） ── */
+.adv-lbl { white-space: nowrap; flex-shrink: 0; }
+.adv-sub { font-weight: bold; margin: 6px 0 3px; }
+.adv-hint,
+.adv-resolved,
+.map-hit-note { font-size: 11px; color: #888; }
+.adv-hint { margin-bottom: 4px; }
 
-.perm-loading-tip {
-    font-size: .78rem;
-    opacity: .6;
-    font-style: italic;
-}
-
-/* ── カテゴリ選取ハイライト ── */
-#maparea th { font-size: .84rem; }
+/* ── MAP 分類 ── */
 .mapBtn {
     display: block;
     width: 100%;
     padding: 2px 4px;
     border-radius: 4px;
-    transition: background .12s;
+    cursor: pointer;
 }
 .mapBtn:hover { background: rgba(35,120,195,.12); }
 .mapBtn-active {
     background: rgba(35,120,195,.22) !important;
     color: #2378c3;
-    font-weight: 700;
+    font-weight: bold;
 }
 
-/* ── キーワード検索バー ── */
-.map-search-row {
-    display: flex;
-    gap: 6px;
-    align-items: center;
-    margin: 8px 0 4px;
-}
-.map-search-row input[type="text"] {
-    flex: 1;
-    font-size: .85rem;
-    padding: 5px 8px;
-    border-radius: 6px;
-    border: 1px solid rgba(128,128,128,0.4);
-    background: transparent;
-    box-sizing: border-box;
-    min-width: 0;
-}
-#btn_map_search,
-#btn_map_clear {
-    font-size: .82rem;
-    padding: 5px 14px;
-    border-radius: 6px;
-    border: 1px solid rgba(128,128,128,0.5);
-    background: transparent;
-    cursor: pointer;
-    white-space: nowrap;
-    transition: background .15s;
-}
-#btn_map_search:hover { background: rgba(35,120,195,.15); }
-#btn_map_clear:hover  { background: rgba(200,50,50,.10); }
-
-/* ── 結果カウント ── */
-#map_result_count {
-    font-size: .8rem;
-    opacity: .75;
-    margin: 2px 0 6px;
+/* ── 進階篩選排版 ── */
+.adv-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 3px 0; }
+.adv-input { flex: 1; min-width: 120px; max-width: 320px; }
+.adv-input.adv-narrow { flex: unset; width: 90px; min-width: 0; }
+.adv-chks { display: flex; flex-wrap: wrap; gap: 3px 12px; margin: 3px 0; }
+.adv-chks.adv-col { flex-direction: column; align-items: flex-start; }
+.adv-notice {
+    display: none; font-size: 11px; margin: 4px 0 6px; padding: 4px 8px;
+    border-radius: 6px; background: rgba(217,119,6,.12); border: 1px solid rgba(217,119,6,.4);
 }
 
-/* ── 結果テーブル ── */
-.table_style_db_unit th[data-sort] { cursor: pointer; }
-.table_style_db_unit th.sort-active { color: #2378c3; }
-.sort-arrow { font-size: .68rem; margin-left: 3px; }
+/* ── 屬性 / 種族 icon：同 tunit（icon 27px，無外框；選取狀態才顯示邊框） ── */
+.trait-bar { display: flex; flex-wrap: wrap; gap: 0; margin-bottom: 4px; }
+.trait-chip {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 1px; margin: 0; min-width: 0; min-height: 0;
+    border: 1px solid transparent; border-radius: 4px;
+    background: transparent; color: inherit; font-size: 13px;
+    cursor: pointer; box-shadow: none;
+}
+.trait-icon { display: block; width: 27px; max-width: none; height: auto; pointer-events: none; }
+.trait-chip[data-state="1"] { background: rgba(35,120,195,.15); border-color: #2378c3; }
+.trait-chip[data-state="2"] { background: rgba(200,50,50,.12); border-color: #c83232; }
+.trait-chip[data-state="2"] .trait-icon { opacity: .45; filter: grayscale(1); }
 
-/* badge */
+/* ── 結果表 ── */
 .map-perm-badge {
-    display: inline-block;
-    padding: 2px 7px;
-    border-radius: 10px;
-    font-size: .72rem;
-    font-weight: 600;
-    letter-spacing: .02em;
-    white-space: nowrap;
+    display: inline-block; padding: 1px 7px; border-radius: 10px;
+    font-size: 11px; font-weight: bold; white-space: nowrap;
 }
 .badge-perm { background: #1a6fa8; color: #fff; }
 .badge-temp { background: #b5460f; color: #fff; }
-
-/* ── 進階篩選（敵人 / 屬性 / 角色 / 物品 / 特徵 / 其他） ── */
-.adv-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0; }
-.adv-lbl { font-size: .82rem; white-space: nowrap; flex-shrink: 0; }
-.adv-input {
-    flex: 1; min-width: 120px; max-width: 320px;
-    font-size: .85rem; padding: 4px 8px; border-radius: 6px;
-    border: 1px solid rgba(128,128,128,0.4); background: transparent;
-    box-sizing: border-box; color: inherit;
-}
-.adv-input.adv-narrow { flex: unset; width: 90px; min-width: 0; }
-.adv-resolved { font-size: .75rem; opacity: .7; }
-.adv-sub { font-size: .82rem; font-weight: 600; margin: 8px 0 3px; }
-.adv-hint { font-size: .74rem; opacity: .6; margin-bottom: 4px; }
-.adv-chks { display: flex; flex-wrap: wrap; gap: 5px; margin: 4px 0; }
-.adv-chks.adv-col { flex-direction: column; align-items: flex-start; }
-.adv-notice {
-    display: none; font-size: .78rem; margin: 4px 0 6px; padding: 5px 9px;
-    border-radius: 6px; background: rgba(217,119,6,.12); border: 1px solid rgba(217,119,6,.4);
-}
-.trait-bar { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 6px; }
-.trait-chip {
-    font-size: .8rem; padding: 3px 10px; border-radius: 14px;
-    border: 1px solid rgba(128,128,128,0.4); background: transparent; color: inherit;
-    cursor: pointer; white-space: nowrap; transition: background .15s, border-color .15s;
-}
-.trait-chip { display: inline-flex; align-items: center; justify-content: center; min-width: 38px; min-height: 32px; padding: 3px 6px; }
-.trait-icon { display: block; height: 24px; width: auto; max-width: none; pointer-events: none; }
-.trait-chip[data-state="2"] .trait-icon { opacity: .45; filter: grayscale(1); }
-.trait-chip[data-state="1"] { background: rgba(35,120,195,.15); border-color: #2378c3; font-weight: 600; }
-.trait-chip[data-state="2"] { background: rgba(200,50,50,.12); border-color: #c83232; text-decoration: line-through; }
-.map-hit-note { font-size: .72rem; opacity: .7; margin-top: 2px; }
-</style></head><body><article><h2 id=map_overview></h2><div id=stage0_block class=block><p class=name></p><div class="filter-section open" id=section_perm_week><div class=filter-section-header><i class=filter-section-arrow>▶</i><span id=label_perm_section></span><span class=filter-section-badge id=badge_section_perm></span><span class=filter-section-badge id=badge_section_week></span></div><div class=filter-section-body><span id=permFilter_label style=font-size:.82rem;font-weight:600;display:block;margin-bottom:4px;></span><div id=permFilterBar class=perm-filter-bar></div><div style=margin-top:8px;><span id=weekFilter_label style=font-size:.82rem;font-weight:600;display:block;margin-bottom:4px;></span><div id=weekFilterBar class=week-filter-bar></div></div></div></div><p class=litele_space style=margin-bottom:0.5rem;></p><div class="filter-section open" id=section_maptype><div class=filter-section-header><i class=filter-section-arrow>▶</i><span id=lbl_map_search_title>MAP Search</span><span class=filter-section-badge id=badge_section_maptype></span></div><div class=filter-section-body><table id=maparea class=table_style_linkpage style=width:100%;margin:0;></table></div></div><p class=litele_space style=margin-bottom:0.5rem;></p><div id=adv_filters></div><div class=map-search-row><input type=text id=map-search-text placeholder=…><button id=btn_map_search><span id=lbl_btn_search>検索</span></button><button id=btn_map_clear><span id=lbl_btn_clear>クリア</span></button></div><div id=map_result_count></div><div id=output></div></div><div class=contact><ul><li id=contact1><a href=index.html rel=noopener><img src=static/img/icon/bottom_bg01.png width=18 class=icon>Home</a></li><li id=contact2>　</li></ul></div></article><script>
+</style></head><body><article><h2 id=map_overview></h2><div id=stage0_block class=block><p class=name></p><div class="filter-section open" id=section_maptype><div class=filter-section-header><i class=filter-section-arrow>▶</i><span id=lbl_map_search_title>MAP Search</span><span class=filter-section-badge id=badge_section_maptype></span></div><div class=filter-section-body><table id=maparea class=table_style_linkpage style=width:100%;margin:0;></table></div></div><p class=litele_space style=margin-bottom:0.5rem;></p><div id=adv_filters></div><div><span class=search_box><input type=text style=width:100% id=map-search-text placeholder=…></span></div><p class=litele_space style=height:5px></p><div align=right><button id=btn_map_search><span id=lbl_btn_search>検索</span></button>&nbsp;&nbsp;&nbsp;&nbsp; <button id=btn_map_clear><span id=lbl_btn_clear>クリア</span></button></div><p class=name></p><div id=map_result_count style="margin:6px 0;"></div><div id=output></div></div><div class=contact><ul><li id=contact1><a href=index.html rel=noopener><img src=static/img/icon/bottom_bg01.png width=18 class=icon>Home</a></li><li id=contact2>　</li></ul></div></article><script>
 document.addEventListener('keydown', function(e) {
     if (e.key === 'Enter' && e.target.matches('#map-search-text, .adv-input')) {
         e.preventDefault();
