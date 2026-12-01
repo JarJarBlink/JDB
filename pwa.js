@@ -46,6 +46,37 @@
     });
   });
 
+
+  // In the installed app, open same-site links in the SAME window instead of a new one.
+  // A new window (target="_blank" / window.open) shows a placeholder/splash while loading.
+  // Normal browser tabs are untouched, so the website keeps its "open in new tab" behaviour.
+  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
+                   window.navigator.standalone === true;
+  if (standalone) {
+    document.addEventListener('click', function (e) {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var a = e.target.closest && e.target.closest('a[target="_blank"]');
+      if (!a || !a.href || a.hasAttribute('download')) return;
+      var u;
+      try { u = new URL(a.href, location.href); } catch (err) { return; }
+      if (u.origin !== location.origin) return; // external sites: leave as is
+      e.preventDefault();
+      location.href = u.href;
+    }, true);
+
+    var nativeOpen = window.open;
+    window.open = function (url, target, features) {
+      try {
+        var u = new URL(url, location.href);
+        if (u.origin === location.origin && (!target || target === '_blank')) {
+          location.href = u.href;
+          return null;
+        }
+      } catch (err) {}
+      return nativeOpen.apply(window, arguments);
+    };
+  }
+
   // Optional: add <button id="pwa-install" hidden>Install</button> anywhere in a page
   // and it will appear only when the browser says the app is installable.
   window.addEventListener('beforeinstallprompt', function (e) {
