@@ -2,11 +2,10 @@
  * Must live in the JDB root (same folder as index.html) so its scope is /JDB/.
  * Bump VERSION whenever PRECACHE_URLS changes or you want to force-refresh the shell.
  */
-const VERSION = 'v1';
+const VERSION = 'v3';
 const SHELL_CACHE = `jdb-shell-${VERSION}`;   // precached app shell, replaced on each VERSION bump
 const RUNTIME_CACHE = 'jdb-runtime';          // everything visited later (pages, data, images), trimmed by size
 const MAX_RUNTIME_ENTRIES = 600;
-const NAV_TIMEOUT_MS = 3000;
 
 // Cross-origin hosts that are safe to cache. Everything else (GA, Cloudflare Worker
 // proxies, ponosgames.com ...) is left alone and goes straight to the network.
@@ -28,6 +27,25 @@ const PRECACHE_URLS = [
   'static/dark-mode-toggle/slider.css',
   'static/dark-mode-toggle/dark-mode-toggle.js',
   'static/js/home/lang.js',
+  'static/dark-mode-toggle/theme-init.js',
+  'static/js/lib/jquery-3.7.1.min.js',
+  'static/js/home/ga.js',
+  'static/img/bg.png',
+  'static/img/icon/caticon.png',
+  'static/img/icon/enemyicon.png',
+  'static/img/icon/skdicon.png',
+  'static/img/icon/comboicon.png',
+  'static/img/icon/annoicon.png',
+  'static/img/icon/mapicon.png',
+  'static/img/icon/gatyaicon.webp',
+  'static/img/icon/gamatotoicon.png',
+  'static/img/icon/ototoicon.png',
+  'static/img/icon/updateicon.png',
+  'static/img/icon/missionicon.png',
+  'static/img/icon/labyrinthicon.png',
+  'static/img/icon/hiddenicon.png',
+  'static/img/icon/icon-192.png',
+  'static/img/icon/icon-512.png',
 ];
 
 self.addEventListener('install', (event) => {
@@ -69,17 +87,17 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (req.mode === 'navigate') {
-    event.respondWith(networkFirst(event));
+    event.respondWith(navigateFast(event));
   } else {
     event.respondWith(staleWhileRevalidate(event));
   }
 });
 
-function timeout(ms) {
-  return new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), ms));
-}
-
+let lastTrim = 0;
 async function trim(cache) {
+  const now = Date.now();
+  if (now - lastTrim < 60000) return; // keys() is slow on big caches: at most once a minute
+  lastTrim = now;
   const keys = await cache.keys(); // roughly oldest-first
   const extra = keys.length - MAX_RUNTIME_ENTRIES;
   if (extra > 0) await Promise.all(keys.slice(0, extra).map((k) => cache.delete(k)));
@@ -92,20 +110,26 @@ function store(event, cache, req, res) {
   }
 }
 
-// HTML pages: always try the network first so new deploys show up immediately;
-// fall back to cache (ignoring ?cc=...&id=... since the HTML is the same template).
-async function networkFirst(event) {
+// HTML pages: answer from cache instantly (no waiting on the network, so the launch
+// splash screen disappears as fast as possible) and refresh the copy in the background.
+// A new deploy shows up on the next open (or via the "New version" toast in pwa.js).
+// Ignores ?cc=...&id=... since the HTML is the same template.
+async function navigateFast(event) {
   const req = event.request;
   const cache = await caches.open(RUNTIME_CACHE);
-  const network = fetch(req).then((res) => { store(event, cache, req, res); return res; });
-  network.catch(() => {}); // avoid unhandled rejection if we already answered from cache
-
   const cached = await caches.match(req, { ignoreSearch: true });
+
+  const network = fetch(req).then((res) => { store(event, cache, req, res); return res; });
+  network.catch(() => {}); // avoid unhandled rejection when answered from cache
+
+  if (cached) {
+    event.waitUntil(network.catch(() => {}));
+    return cached;
+  }
   try {
-    if (!cached) return await network;               // nothing to fall back on: wait for the network
-    return await Promise.race([network, timeout(NAV_TIMEOUT_MS)]);
+    return await network; // very first visit: nothing cached yet
   } catch (err) {
-    return cached || (await caches.match('offline.html')) || Response.error();
+    return (await caches.match('offline.html')) || Response.error();
   }
 }
 
