@@ -643,6 +643,7 @@
   },
   "gatya": {
     "dom": {
+      "gn": "뽑기 상세",
       "rarity_group_toggle_text": "희귀도별로 분류 표시",
       "chara_ttl_5": "▼레전드 레어 캐릭터",
       "chara_ttl_4": "▼울트라 슈퍼 레어 캐릭터",

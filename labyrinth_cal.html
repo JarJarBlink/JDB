@@ -5,18 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>JAR Battle Cats Database</title>
 <link rel="icon" href="static/favicon.ico">
-<link rel="stylesheet" href='static/css/database/style.css'>
-<link rel="stylesheet" href='static/css/database/origin.css'>
+<link rel="stylesheet" href="static/css/site.css">
 <script src="static/js/lib/jquery-3.7.1.min.js" defer></script>
 <meta name="color-scheme" content="dark light"/>
 <meta name="theme-color" content=""/>
 <link rel="stylesheet" href="static/dark-mode-toggle/dark.css" media="(prefers-color-scheme: dark)"/>
 <link rel="stylesheet" href="static/dark-mode-toggle/light.css" media="(prefers-color-scheme: light)"/>
-<link rel="stylesheet" href="static/dark-mode-toggle/common.css"/>
 <script src="static/dark-mode-toggle/theme-init.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chiron+Sung+HK:wght@400;500;700;800&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1/dist/chartjs-plugin-annotation.min.js"></script>
 <script defer src="pwa.js"></script>
@@ -47,8 +42,8 @@
   *{box-sizing:border-box;}
   html,body{overflow-x:hidden;}
 
-  .display{font-family:'Chiron Sung HK','Noto Sans TC',serif;}
-  .mono{font-family:'JetBrains Mono',monospace;}
+  .display{font-family:var(--font-body);}
+  .mono{font-family:var(--font-mono);}
 
   .frame{
     max-width:1180px;
@@ -62,24 +57,24 @@
   .masthead{
     display:flex; align-items:flex-end; justify-content:space-between;
     gap:16px; flex-wrap:wrap;
-    padding:26px 30px 20px;
-    border-bottom:1px solid var(--line);
-    background:linear-gradient(180deg, var(--ink-900), transparent);
+    align-items:center;
+    padding:7px 10px;
+    background:var(--color-title-bc);
   }
   .masthead .eyebrow{
-    font-family:'JetBrains Mono',monospace;
+    font-family:var(--font-mono);
     font-size:11px; letter-spacing:.28em; text-transform:uppercase;
     color:var(--amber); margin:0 0 8px;
   }
   .masthead h1{
-    margin:0; font-size:clamp(20px,2.8vw,28px); font-weight:800;
-    letter-spacing:.02em; color:var(--parchment);
+    margin:0; font-size:var(--fs-title); font-weight:bold; line-height:1.5;
+    color:var(--color-h2, #fff);
   }
   .masthead .refno{
-    text-align:right; font-family:'JetBrains Mono',monospace; font-size:11px;
-    color:var(--stone); line-height:1.7; white-space:normal; max-width:280px;
+    text-align:right; font-family:var(--font-mono); font-size:11px;
+    color:var(--color-h2, #fff); opacity:.85; line-height:1.7; white-space:normal; max-width:280px;
   }
-  .masthead .refno b{color:var(--parchment-dim); font-weight:500;}
+  .masthead .refno b{color:inherit; font-weight:bold;}
 
   /* ===== Body grid: depth gauge | controls | results ===== */
   .body-grid{
@@ -112,7 +107,7 @@
     padding:18px 0; position:relative; background:var(--ink-950);
     user-select:none;
   }
-  .gauge .cap{font-family:'JetBrains Mono',monospace; font-size:9px; color:var(--stone); letter-spacing:.15em;}
+  .gauge .cap{font-family:var(--font-mono); font-size:9px; color:var(--stone); letter-spacing:.15em;}
   .gauge-track{flex:1; width:2px; background:var(--ink-800); position:relative; margin:10px 0; border-radius:2px;}
   .gauge-tick{
     position:absolute; left:50%; transform:translate(-50%,50%);
@@ -120,7 +115,7 @@
   }
   .gauge-tick.major{ width:16px; background:var(--amber-dim); height:2px; }
   .gauge-tick .num{
-    position:absolute; left:14px; top:-6px; font-family:'JetBrains Mono',monospace;
+    position:absolute; left:14px; top:-6px; font-family:var(--font-mono);
     font-size:9px; color:var(--stone); white-space:nowrap;
   }
   .gauge-tick.major .num{color:var(--amber);}
@@ -143,7 +138,7 @@
     display:flex; flex-direction:column; gap:20px;
   }
   .field-label{
-    font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.14em;
+    font-family:var(--font-mono); font-size:10.5px; letter-spacing:.14em;
     text-transform:uppercase; color:var(--stone); margin-bottom:8px; display:block;
   }
   .mode-row{display:grid; gap:8px;}
@@ -151,10 +146,10 @@
     display:flex; align-items:center; gap:10px;
     background:var(--ink-850); border:1px solid var(--line); color:var(--parchment-dim);
     padding:11px 12px; cursor:pointer; text-align:left; font-size:13px;
-    font-family:'Noto Sans TC',sans-serif; transition:all .15s ease; border-radius:var(--radius);
+    font-family:var(--font-body); transition:all .15s ease; border-radius:var(--radius);
   }
   .mode-btn .idx{
-    font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--stone);
+    font-family:var(--font-mono); font-size:11px; color:var(--stone);
     border:1px solid var(--line); width:20px; height:20px; display:flex; align-items:center; justify-content:center;
     flex:none;
   }
@@ -169,20 +164,20 @@
   .input-group input{
     width:100%; background:var(--ink-850); border:1px solid var(--line);
     color:var(--parchment); padding:12px 50px 12px 12px; font-size:16px;
-    font-family:'JetBrains Mono',monospace; border-radius:var(--radius); outline:none;
+    font-family:var(--font-mono); border-radius:var(--radius); outline:none;
     transition:border-color .15s ease;
   }
   .input-group input:focus{border-color:var(--teal); box-shadow:0 0 0 3px color-mix(in srgb, var(--teal) 13%, transparent);}
   .input-group .unit{
     position:absolute; right:12px; top:50%; transform:translateY(-50%);
-    font-size:11px; color:var(--stone); font-family:'JetBrains Mono',monospace; pointer-events:none;
+    font-size:11px; color:var(--stone); font-family:var(--font-mono); pointer-events:none;
   }
   .input-hint{font-size:11.5px; color:var(--stone); margin-top:6px; line-height:1.5;}
 
   .calc-btn{
     margin-top:6px; background:var(--amber); color:#1a1206; border:none;
     padding:14px 16px; font-weight:700; font-size:14px; cursor:pointer;
-    font-family:'Noto Sans TC',sans-serif; letter-spacing:.04em; border-radius:var(--radius);
+    font-family:var(--font-body); letter-spacing:.04em; border-radius:var(--radius);
     display:flex; align-items:center; justify-content:center; gap:8px;
     transition:transform .1s ease, background .15s ease;
   }
@@ -199,7 +194,7 @@
   .tabs{display:flex; gap:4px; background:var(--ink-850); border:1px solid var(--line); padding:3px; border-radius:var(--radius);}
   .tab-btn{
     background:transparent; border:none; color:var(--stone); font-size:11.5px;
-    padding:6px 12px; cursor:pointer; font-family:'JetBrains Mono',monospace; letter-spacing:.05em;
+    padding:6px 12px; cursor:pointer; font-family:var(--font-mono); letter-spacing:.05em;
     border-radius:1px; transition:all .15s ease;
   }
   .tab-btn.active{background:var(--ink-800); color:var(--amber);}
@@ -209,8 +204,8 @@
     border:1px solid var(--line); margin:16px 0 18px;
   }
   .stat-cell{background:var(--ink-900); padding:12px 14px; min-width:0; overflow-wrap:break-word;}
-  .stat-cell .k{font-size:10px; color:var(--stone); letter-spacing:.1em; text-transform:uppercase; font-family:'JetBrains Mono',monospace;}
-  .stat-cell .v{font-family:'JetBrains Mono',monospace; font-size:18px; color:var(--parchment); margin-top:4px;}
+  .stat-cell .k{font-size:10px; color:var(--stone); letter-spacing:.1em; text-transform:uppercase; font-family:var(--font-mono);}
+  .stat-cell .v{font-family:var(--font-mono); font-size:18px; color:var(--parchment); margin-top:4px;}
   .stat-cell .v.amber{color:var(--amber);}
   .stat-cell .v.teal{color:var(--teal);}
 
@@ -231,19 +226,19 @@
   }
   .log-row.trap{border-left-color:var(--amber);}
   .log-row .tag{
-    font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--parchment-dim);
+    font-family:var(--font-mono); font-size:12px; color:var(--parchment-dim);
     min-width:64px; flex:none; white-space:nowrap;
   }
   .log-row .bar-track{flex:1; height:6px; background:var(--ink-850); position:relative; border-radius:3px; overflow:hidden;}
   .log-row .bar-fill{position:absolute; inset:0 auto 0 0; background:linear-gradient(90deg,var(--teal-dim),var(--teal)); border-radius:3px;}
   .log-row.trap .bar-fill{background:linear-gradient(90deg,var(--amber-dim),var(--amber));}
-  .log-row .val{font-family:'JetBrains Mono',monospace; font-size:12.5px; color:var(--parchment); width:78px; text-align:right; flex:none;}
+  .log-row .val{font-family:var(--font-mono); font-size:12.5px; color:var(--parchment); width:78px; text-align:right; flex:none;}
 
   .chart-wrap{flex:1; min-height:380px; position:relative;}
   .chart-controls{display:flex; gap:8px; margin-bottom:10px;}
   .chip-btn{
     background:var(--ink-850); border:1px solid var(--line); color:var(--stone);
-    font-family:'JetBrains Mono',monospace; font-size:10.5px; padding:5px 10px;
+    font-family:var(--font-mono); font-size:10.5px; padding:5px 10px;
     cursor:pointer; border-radius:12px; letter-spacing:.04em;
   }
   .chip-btn.active{border-color:var(--teal); color:var(--teal);}
@@ -251,7 +246,7 @@
   footer{
     padding:14px 30px; border-top:1px solid var(--line);
     display:flex; justify-content:space-between; align-items:center;
-    font-family:'JetBrains Mono',monospace; font-size:10.5px; color:var(--stone); flex-wrap:wrap; gap:8px;
+    font-family:var(--font-mono); font-size:10.5px; color:var(--stone); flex-wrap:wrap; gap:8px;
   }
   footer a{color:var(--stone); text-decoration:none; border-bottom:1px dotted var(--ink-800);}
   footer a:hover{color:var(--amber);}
@@ -261,7 +256,7 @@
     display:flex; align-items:center; justify-content:center; gap:6px;
     background:var(--ink-850); border:1px solid var(--line); color:var(--parchment-dim);
     width:64px; height:33px; box-sizing:border-box;
-    padding:0; cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:11px;
+    padding:0; cursor:pointer; font-family:var(--font-mono); font-size:11px;
     letter-spacing:.08em; border-radius:var(--radius); transition:all .15s ease;
     text-decoration:none;
   }
@@ -282,7 +277,7 @@
   .lang-switch.open .lang-menu{display:flex;}
   .lang-option{
     background:transparent; border:none; color:var(--parchment-dim); text-align:left;
-    padding:8px 10px; font-size:12.5px; font-family:'Noto Sans TC',sans-serif; cursor:pointer;
+    padding:8px 10px; font-size:12.5px; font-family:var(--font-body); cursor:pointer;
     border-radius:1px; transition:all .15s ease; width:100%;
   }
   .lang-option:hover{background:var(--ink-850); color:var(--amber);}

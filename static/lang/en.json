@@ -621,6 +621,7 @@
   },
   "gatya": {
     "dom": {
+      "gn": "Gatya Details",
       "rarity_group_toggle_text": "Group by rarity",
       "chara_ttl_5": "▼Legend Rare Units",
       "chara_ttl_4": "▼Uber Rare Units",

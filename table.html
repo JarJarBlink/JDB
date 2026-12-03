@@ -5,9 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=1">
 <title>JAR Battle Cats Database</title>
 <link rel="icon" href="static/favicon.ico">
-<link rel="stylesheet" href='static/css/database/style.css'>
-<link rel="stylesheet" href='static/css/database/origin.css'>
-<link rel="stylesheet" href='static/css/home/style_a.css'>
+<link rel="stylesheet" href="static/css/site.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <meta name="format-detection" content="telephone=no">
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
@@ -21,31 +19,26 @@
 <meta name="theme-color" content=""/>
 <link rel="stylesheet" href="static/dark-mode-toggle/dark.css" media="(prefers-color-scheme: dark)"/>
 <link rel="stylesheet" href="static/dark-mode-toggle/light.css" media="(prefers-color-scheme: light)"/>
-<link rel="stylesheet" href="static/dark-mode-toggle/common.css"/>
 <script src="static/dark-mode-toggle/theme-init.js"></script>
 <script defer src="pwa.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root {
     --stroke:      2.5px;
     --radius-card: 10px;
     --radius-btn:  8px;
-    --font-head:   'Dela Gothic One', 'Noto Sans TC', 'Noto Sans KR', sans-serif;
-    --font-body:   'Noto Sans TC', 'Noto Sans KR', sans-serif;
+    --font-head:   var(--font-body);
 
 }
 
 html, body {
     color: var(--bc-ink) !important;
-    font-family: var(--font-body) !important;
+    font-family: var(--font-body);
     font-size: 13px;
 }
 
 article {
     background: var(--bc-cream) !important;
-    max-width: 760px;
+    max-width: var(--page-width);
     margin: 0 auto;
     padding-bottom: 60px;
     position: relative;
@@ -55,8 +48,8 @@ article {
 /* ── Title banner ── */
 article > h2 {
     font-family: var(--font-head) !important;
-    font-size: 1.3rem !important;
-    font-weight: 400 !important;
+    font-size: var(--fs-title) !important;
+    font-weight: 700 !important;
     letter-spacing: 0.04em;
     color: var(--bc-title-text) !important;
     background: var(--bc-title-bg) !important;
@@ -80,7 +73,7 @@ article > img {
 article > h3 {
     font-family: var(--font-head) !important;
     font-size: 0.95rem !important;
-    font-weight: 400 !important;
+    font-weight: 700 !important;
     letter-spacing: 0.06em;
     color: var(--bc-title-text) !important;
     background: var(--bc-h3-bg) !important;
@@ -112,7 +105,7 @@ article > h3 {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    font-family: var(--font-head);
+    font-family: var(--font-head); font-weight: 700;
     font-size: 0.78rem;
     color: var(--bc-ink);
     background: var(--bc-cream2);
@@ -155,7 +148,7 @@ article > h3 {
     align-items: center;
     gap: 10px;
     cursor: pointer;
-    font-family: var(--font-head);
+    font-family: var(--font-head); font-weight: 700;
     font-size: 0.9rem;
     letter-spacing: 0.05em;
     color: var(--bc-title-text);
@@ -248,7 +241,7 @@ article > h3 {
     align-items: center;
     gap: 4px;
     font-size: 12px;
-    font-family: var(--font-head);
+    font-family: var(--font-head); font-weight: 700;
     color: var(--bc-ink) !important;
     text-decoration: none;
     background: var(--bc-cream2);

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>404 - JDB</title>
+<!-- GitHub Pages 找不到網址時會顯示這頁（任何路徑深度都可能），所以不用相對路徑的 CSS / 圖片 -->
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         font-family: sans-serif; text-align: center; padding: 1rem; box-sizing: border-box; }
+  h1 { font-size: 1.4rem; margin: 0 0 .5rem; }
+  p { margin: .3rem 0; opacity: .8; }
+  a.btn { display: inline-block; margin-top: 1rem; padding: .5rem 1.2rem; border: 1px solid currentColor;
+          border-radius: 6px; color: inherit; text-decoration: none; }
+</style>
+</head>
+<body>
+  <main>
+    <h1>404</h1>
+    <p>找不到這個頁面 / ページが見つかりません / Page not found</p>
+    <a class="btn" id="home" href="/JDB/">JAR Battle Cats Database</a>
+  </main>
+  <script>
+    // 網站放在 /<repo>/ 底下：首頁連結跟著目前網址的第一層，換 repo 名稱或自訂網域也不用改
+    (function () {
+      var first = location.pathname.split('/')[1];
+      var home = location.hostname.endsWith('github.io') && first ? '/' + first + '/' : '/';
+      document.getElementById('home').href = home + location.search;
+    })();
+  </script>
+</body>
+</html>

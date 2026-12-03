@@ -5,10 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=1">
 <title>The Battle Cats Update</title>
 <link rel="icon" href="static/favicon.ico">
-<link rel="stylesheet" href='static/css/database/style.css'>
-<link rel="stylesheet" href='static/css/database/origin.css'>
+<link rel="stylesheet" href="static/css/site.css">
 <link rel="stylesheet" href='static/css/database/mightycat.css'>
-<link rel="stylesheet" href='static/css/home/style_a.css'>
 <meta name="format-detection" content="telephone=no">
 <script src="static/js/lib/jquery-3.7.1.min.js"></script>
 <script src="static/js/home/ga.js"></script>
@@ -20,11 +18,8 @@
 <meta name="theme-color" content=""/>
 <link rel="stylesheet" href="static/dark-mode-toggle/dark.css" media="(prefers-color-scheme: dark)"/>
 <link rel="stylesheet" href="static/dark-mode-toggle/light.css" media="(prefers-color-scheme: light)"/>
-<link rel="stylesheet" href="static/dark-mode-toggle/common.css"/>
 <script src="static/dark-mode-toggle/theme-init.js"></script>
 <script defer src="pwa.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 
 <style>
 /* =====================================================
@@ -40,8 +35,7 @@
     --stroke:        2.5px;
     --radius-card:   10px;
     --radius-btn:    8px;
-    --font-head:     'Dela Gothic One', 'Noto Sans TC', sans-serif;
-    --font-body:     'Noto Sans TC', sans-serif;
+    --font-head:     var(--font-body);
     /* --bc-cream / --bc-ink / --bc-border / --bc-title-bg / --bc-h3-bg
        --shadow-card / --shadow-btn  etc. are defined in dark.css / light.css */
 }
@@ -49,13 +43,13 @@
 /* ── Reset overrides ── */
 html, body {
     color: var(--bc-ink) !important;
-    font-family: var(--font-body) !important;
+    font-family: var(--font-body);
     font-size: 13px;
 }
 
 article {
     background: var(--bc-cream) !important;
-    max-width: 760px;
+    max-width: var(--page-width);
     margin: 0 auto;
     padding-bottom: 60px;
     position: relative;
@@ -65,8 +59,8 @@ article {
 /* ── Page title banner ── */
 h2#title {
     font-family: var(--font-head) !important;
-    font-size: 1.3rem !important;
-    font-weight: 400 !important;
+    font-size: var(--fs-title) !important;
+    font-weight: 700 !important;
     letter-spacing: 0.04em;
     color: var(--bc-title-text) !important;
     background: var(--bc-title-bg) !important;
@@ -122,7 +116,7 @@ h2#title::after {
 #update section > h3 {
     font-family: var(--font-head) !important;
     font-size: 0.95rem !important;
-    font-weight: 400 !important;
+    font-weight: 700 !important;
     letter-spacing: 0.06em;
     color: var(--bc-title-text) !important;
     background: var(--bc-h3-bg) !important;
@@ -236,14 +230,14 @@ h2#title::after {
     color: #fff;
     border-radius: calc(var(--radius-btn) - 2px);
     font-size: 0.78rem;
-    font-family: var(--font-head);
+    font-family: var(--font-head); font-weight: 700;
     white-space: nowrap;
 }
 
 /* ── Map sub-section headers ── */
 .combo-header {
     display: inline-block;
-    font-family: var(--font-head);
+    font-family: var(--font-head); font-weight: 700;
     font-size: 0.72rem;
     background: var(--bc-cream3);
     border: 1.5px solid var(--bc-border);
@@ -296,7 +290,7 @@ h2#title::after {
     box-shadow: 2px 3px 0 var(--bc-border);
 }
 .music-item p {
-    font-family: var(--font-head);
+    font-family: var(--font-head); font-weight: 700;
     font-size: 0.75rem;
     color: var(--bc-ink);
     white-space: nowrap;
@@ -345,7 +339,7 @@ h2#title::after {
     align-items: center;
     gap: 4px;
     font-size: 12px;
-    font-family: var(--font-head);
+    font-family: var(--font-head); font-weight: 700;
     color: var(--bc-ink) !important;
     text-decoration: none;
     background: var(--bc-cream2);

@@ -1,0 +1,77 @@
+/* static/css/home/style_mission.css
+   顏色盡量用 currentColor / 半透明，跟著 dark/light 主題走 */
+.ms-search {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 0 8px;
+    padding: 8px 10px;
+    font-size: 16px;
+    border: 1px solid rgba(128, 128, 128, .4);
+    border-radius: 6px;
+    background: transparent;
+    color: inherit;
+}
+
+.dt-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.dt-tab {
+    padding: 6px 12px;
+    font-size: 15px;
+    cursor: pointer;
+    border: 1px solid rgba(128, 128, 128, .4);
+    border-radius: 6px;
+    background: transparent;
+    color: inherit;
+}
+
+.dt-tab.active {
+    background: rgba(128, 128, 128, .25);
+    font-weight: bold;
+}
+
+.ms-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 4px;
+    border-bottom: 1px solid rgba(128, 128, 128, .25);
+}
+
+.ms-no {
+    min-width: 2.2em;
+    text-align: right;
+    opacity: .6;
+}
+
+.ms-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.ms-desc {
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.ms-reward {
+    margin-top: 2px;
+    font-size: .9em;
+    opacity: .8;
+}
+
+.ms-id {
+    font-size: .75em;
+    opacity: .45;
+    white-space: nowrap;
+}
+
+.ms-empty {
+    padding: 24px 0;
+    text-align: center;
+    opacity: .6;
+}

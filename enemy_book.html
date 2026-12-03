@@ -5,16 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=1">
 <title>JAR Battle Cats Database</title>
 <link rel="icon" href="static/favicon.ico">
-<link rel="stylesheet" href="static/css/database/style.css">
-<link rel="stylesheet" href="static/css/database/origin.css">
-<link rel="stylesheet" href='static/css/home/style_a.css'>
+<link rel="stylesheet" href="static/css/site.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <meta name="format-detection" content="telephone=no">
 <meta name="color-scheme" content="dark light"/>
 <meta name="theme-color" content=""/>
 <link rel="stylesheet" href="static/dark-mode-toggle/dark.css" media="(prefers-color-scheme: dark)"/>
 <link rel="stylesheet" href="static/dark-mode-toggle/light.css" media="(prefers-color-scheme: light)"/>
-<link rel="stylesheet" href="static/dark-mode-toggle/common.css"/>
 <script src="static/dark-mode-toggle/theme-init.js"></script>
 <script src="static/js/lib/jquery-3.7.1.min.js" defer></script>
 <script defer src="pwa.js"></script>
@@ -22,35 +19,30 @@
 #eb-header {
   background: var(--color-title-bc, #383838);
   border-bottom: 1px solid var(--color-default-border, #ccc);
-  padding: 8px 12px 0;
+  padding: 0 10px 0 0;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   gap: 12px;
   flex-wrap: wrap;
 }
 
 #eb-header h2 {
-  font-size: clamp(18px, 3.5vw, 28px);
-  font-weight: 900;
+  font-size: var(--fs-title);
+  font-weight: bold;
   color: var(--color-h2, #fff);
-  padding: 5px 10px 8px;
+  padding: 7px 10px;
   margin: 0;
   background: none;
   flex: 1;
-  line-height: 1.2;
+  line-height: 1.5;
   min-width: 0;
-}
-
-#eb-header h2 span {
-  color: var(--accent-color, #e84848);
 }
 
 /* Lang */
 .lang-switcher {
   display: flex;
   gap: 4px;
-  padding-bottom: 8px;
-  align-self: flex-end;
+  align-self: center;
 }
 .lang-dropdown { position: relative; }
 .lang-select {
@@ -289,7 +281,6 @@
 @media (max-width: 600px) {
   #eb-controls { gap: 4px; }
   #eb-header { flex-wrap: wrap; }
-  .lang-switcher { padding-bottom: 4px; }
 }
 </style>
 </head>

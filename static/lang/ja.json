@@ -650,6 +650,7 @@
   },
   "gatya": {
     "dom": {
+      "gn": "ガチャ詳細",
       "rarity_group_toggle_text": "レア度別に表示",
       "chara_ttl_5": "▼伝説レアキャラクター",
       "chara_ttl_4": "▼超激レアキャラクター",
