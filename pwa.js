@@ -6,42 +6,12 @@
 
   // Must be read synchronously while the script is executing.
   var swUrl = new URL('sw.js', document.currentScript.src).href;
-  var hadController = !!navigator.serviceWorker.controller;
-  var reloading = false;
 
-  // Reload once when a NEW worker takes over (not on the very first install).
-  navigator.serviceWorker.addEventListener('controllerchange', function () {
-    if (!hadController || reloading) return;
-    reloading = true;
-    location.reload();
-  });
-
-  function showUpdateToast(worker) {
-    var bar = document.createElement('div');
-    bar.textContent = 'New version available \u2014 tap to reload';
-    bar.style.cssText =
-      'position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:10000;' +
-      'padding:.6rem 1rem;border-radius:.5rem;background:#222;color:#fff;' +
-      'font:14px/1.4 sans-serif;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.4)';
-    bar.addEventListener('click', function () {
-      worker.postMessage('SKIP_WAITING');
-      bar.remove();
-    });
-    document.body.appendChild(bar);
-  }
-
+  // Updates need no prompt: every build gives sw.js a new VERSION and the new worker takes over by
+  // itself (skipWaiting). JS / CSS / data URLs carry ?v=hash, and a page that was served from an old
+  // cache reloads itself once via version.json (both injected by tools/cache_bust.py at build time).
   window.addEventListener('load', function () {
-    navigator.serviceWorker.register(swUrl).then(function (reg) {
-      if (reg.waiting && navigator.serviceWorker.controller) showUpdateToast(reg.waiting);
-
-      reg.addEventListener('updatefound', function () {
-        var nw = reg.installing;
-        if (!nw) return;
-        nw.addEventListener('statechange', function () {
-          if (nw.state === 'installed' && navigator.serviceWorker.controller) showUpdateToast(nw);
-        });
-      });
-    }).catch(function (err) {
+    navigator.serviceWorker.register(swUrl).catch(function (err) {
       console.warn('SW registration failed:', err);
     });
   });

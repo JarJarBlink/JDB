@@ -1,8 +1,9 @@
 /* JDB service worker.
  * Must live in the JDB root (same folder as index.html) so its scope is /JDB/.
- * Bump VERSION whenever PRECACHE_URLS changes or you want to force-refresh the shell.
+ * The build (tools/cache_bust.py) appends the build id to VERSION and ?v=hash to the JS / CSS
+ * in PRECACHE_URLS, so every deploy installs a new worker automatically: no manual bump needed.
  */
-const VERSION = 'v3';
+const VERSION = 'v3-61b714bbaa';
 const SHELL_CACHE = `jdb-shell-${VERSION}`;   // precached app shell, replaced on each VERSION bump
 const RUNTIME_CACHE = 'jdb-runtime';          // everything visited later (pages, data, images), trimmed by size
 const MAX_RUNTIME_ENTRIES = 600;
@@ -11,6 +12,9 @@ const MAX_RUNTIME_ENTRIES = 600;
 // proxies, ponosgames.com ...) is left alone and goes straight to the network.
 const CDN_HOSTS = ['cdn.jsdelivr.net', 'fastly.jsdelivr.net', 'code.jquery.com'];
 
+// Never cached: the build id the pages compare against (see tools/cache_bust.py).
+const NO_CACHE_PATHS = ['version.json'];
+
 // Paths are resolved relative to sw.js.
 const PRECACHE_URLS = [
   './',
@@ -18,18 +22,18 @@ const PRECACHE_URLS = [
   'manifest.webmanifest',
   'static/favicon.ico',
   'static/img/jdb.png',
-  'static/css/database/style.css',
-  'static/css/database/origin.css',
-  'static/css/home/index_style_addition.css',
-  'static/dark-mode-toggle/dark.css',
-  'static/dark-mode-toggle/light.css',
-  'static/dark-mode-toggle/common.css',
-  'static/dark-mode-toggle/slider.css',
-  'static/dark-mode-toggle/dark-mode-toggle.js',
-  'static/js/home/lang.js',
-  'static/dark-mode-toggle/theme-init.js',
-  'static/js/lib/jquery-3.7.1.min.js',
-  'static/js/home/ga.js',
+  'static/css/database/style.css?v=af8753b7',
+  'static/css/database/origin.css?v=a3e92db6',
+  'static/css/home/index_style_addition.css?v=ed2519b4',
+  'static/dark-mode-toggle/dark.css?v=701ad026',
+  'static/dark-mode-toggle/light.css?v=4660289e',
+  'static/dark-mode-toggle/common.css?v=6a2ba748',
+  'static/dark-mode-toggle/slider.css?v=808f033d',
+  'static/dark-mode-toggle/dark-mode-toggle.js?v=26017c29',
+  'static/js/home/lang.js?v=1e45e1f5',
+  'static/dark-mode-toggle/theme-init.js?v=d87fe110',
+  'static/js/lib/jquery-3.7.1.min.js?v=2c872dbe',
+  'static/js/home/ga.js?v=dfe73413',
   'static/img/bg.png',
   'static/img/icon/caticon.png',
   'static/img/icon/enemyicon.png',
@@ -49,6 +53,9 @@ const PRECACHE_URLS = [
 ];
 
 self.addEventListener('install', (event) => {
+  // Take over right away: JS / CSS / data URLs carry ?v=hash, so an old page and a new worker
+  // never mix files from different builds. Pages reload themselves via version.json when stale.
+  self.skipWaiting();
   event.waitUntil((async () => {
     const cache = await caches.open(SHELL_CACHE);
     // allSettled: one missing file must not abort the whole install.
@@ -66,11 +73,19 @@ self.addEventListener('activate', (event) => {
         .filter((k) => k.startsWith('jdb-shell-') && k !== SHELL_CACHE)
         .map((k) => caches.delete(k))
     );
+    // Drop cached HTML pages from older builds: the next visit loads the new HTML (and its new ?v= URLs).
+    const runtime = await caches.open(RUNTIME_CACHE);
+    const reqs = await runtime.keys();
+    await Promise.all(reqs.filter((r) => isPage(new URL(r.url))).map((r) => runtime.delete(r)));
     await self.clients.claim();
   })());
 });
 
-// pwa.js sends this when the user taps "reload" on the update toast.
+function isPage(url) {
+  return url.pathname.endsWith('/') || url.pathname.endsWith('.html');
+}
+
+// Older pwa.js sends this when the user taps "reload" on the update toast.
 self.addEventListener('message', (event) => {
   if (event.data === 'SKIP_WAITING') self.skipWaiting();
 });
@@ -81,7 +96,9 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(req.url);
   if (url.origin === self.location.origin) {
-    if (!url.pathname.startsWith(new URL(self.registration.scope).pathname)) return;
+    const scope = new URL(self.registration.scope).pathname;
+    if (!url.pathname.startsWith(scope)) return;
+    if (NO_CACHE_PATHS.includes(url.pathname.slice(scope.length))) return;
   } else if (!CDN_HOSTS.includes(url.hostname)) {
     return;
   }
@@ -119,7 +136,11 @@ async function navigateFast(event) {
   const cache = await caches.open(RUNTIME_CACHE);
   const cached = await caches.match(req, { ignoreSearch: true });
 
-  const network = fetch(req).then((res) => { store(event, cache, req, res); return res; });
+  // no-cache: revalidate with the server (ETag) instead of taking a copy from the HTTP cache,
+  // so the background refresh really picks up a new deploy.
+  let netReq = req;
+  try { netReq = new Request(req, { cache: 'no-cache' }); } catch (e) { /* old browsers: plain fetch */ }
+  const network = fetch(netReq).then((res) => { store(event, cache, req, res); return res; });
   network.catch(() => {}); // avoid unhandled rejection when answered from cache
 
   if (cached) {
