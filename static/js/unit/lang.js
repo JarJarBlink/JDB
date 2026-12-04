@@ -3,4 +3,4 @@ const isObj=v=>v&&typeof v==='object'&&!Array.isArray(v);function merge(base,ove
 const Lang={cc,supported:SUPPORTED,fallback:FALLBACK,pack(code=cc){return merged[code]||merged[FALLBACK]||{};},get(path,code=cc){let node=Lang.pack(code);for(const k of path.split('.')){if(node==null)break;node=node[k];}
 if(node===undefined){console.warn('[Lang] 缺少文字：',path);return path;}
 return node;},fmt(tpl,vars){return String(tpl).replace(/\{(\w+)\}/g,(m,k)=>(vars&&k in vars?vars[k]:m));},};Lang.ready=(async()=>{const[base,cur]=await Promise.all([loadPack(FALLBACK),cc===FALLBACK?null:loadPack(cc),]);raw[FALLBACK]=base;merged[FALLBACK]=base;if(cur){raw[cc]=cur;merged[cc]=merge(base,cur);}
-return Lang;})();window.Lang=Lang;})();
+return Lang;})();Lang.ready.then(()=>{const page=(location.pathname.split('/').pop()||'').replace(/\.html?$/,'');const dict=raw[cc]&&raw[cc].labelTitles&&raw[cc].labelTitles[page];if(!dict)return;const apply=()=>{document.querySelectorAll('label[for][title]').forEach(lbl=>{const t=dict[lbl.htmlFor];if(t)lbl.title=t;});};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();});window.Lang=Lang;})();
