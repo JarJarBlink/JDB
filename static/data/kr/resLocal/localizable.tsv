@@ -1675,7 +1675,7 @@ picBook_getNewCharacter	<flash>「${charaName}」를(을) 발견했습니다!</f
 scheme_item_param_114	/nyankoranger_momo_charaget.html
 scheme_popup_114	<flash>EX캐릭터 「%@」 획득!</flash>
 scheme_popup_114_option_get	특전을 이미 획득했습니다<br>파워 업 화면에서 확인해 주세요
-slot_SNS_007	#냥코슬롯II 로 %d 통조림을 획득했다냥!<br><br>#냥코대전쟁 #13주년
+slot_SNS_007	#냥코슬롯II 로 통조림 %d개를 획득했다냥!<br><br>#냥코대전쟁 #13.5주년
 SpecialRuleExplanation015	【승부수】<br>울트라 슈퍼 레어의 코스트가 2배로 증가하는 대신<br>울트라 슈퍼 레어 캐릭터 생산 시 3개가 출현합니다
 SpecialRuleName015	승부수
 talk_010_push	냥코 레인저 입단 시험을 계속하자냥~
@@ -1737,7 +1737,7 @@ mission_receive_item_money	<color=255,255,0>보수: ${itemName} ${itemNum}원</c
 slot_explanation	스테이지 레벨4 클리어 시 편성은<br>다른 스테이지 레벨과는 별도로 저장됩니다<br>스테이지 레벨4 클리어 이력이 존재할 경우<br>해당 편성을 이용할 수 있습니다
 SpecialRuleExplanation017	【슈퍼 레어 반값 세트】<br>슈퍼 레어의 생산 코스트가 절반이 되고<br>2개씩 생산됩니다
 SpecialRuleName017	슈퍼 레어 반값 세트
-SpecialRuleReset001	
+SpecialRuleReset001	<color=255,255,0>경비 리셋!</color><br>캐릭터 생산에 필요한<br>소지 경비가 리셋되었습니다
 stageskip_message_10	황금 냥코탑 ${stageName1}을 클리어!<br>다음 도전에서는 <flash>${stageName2}</flash>부터 시작합니다.
 battle_tutorial_0	머니를 모아 캐릭터를 생산해서<br>적의 성을 공략하자냥!
 battle_tutorial_1	오른쪽 위의 아이콘을 탭하면 스피드 업!<br>한 번 더 탭해서 배속을 전환할 수 있다냥!
@@ -1823,3 +1823,219 @@ treasure_tutorial1	<flash>고양이의 선물</flash><br>필리핀까지의 조�
 treasure_tutorial2	일본의 보물을 획득하면<br>보물 효과 「강력 영양드링크」 발동!<br>일 고양이의 머니 생산량이 대폭 증가!
 treasure_tutorial3	일본에 도전해서 보물을 획득하자냥!
 unlock_popup_message_161	<flash>보물 게이지 해방!!</flash><br>게이지가 가득 차면<br>최고급 보물을 반드시 획득할 수 있습니다
+Invitefriends_message1	초대 코드【%@】를 사용하고 냥코를 시작하자냥!\n게임을 플레이하고 호화 아이템을 GET!\n다운로드는 여기로: [https://thebattlecats-kr.go.link/cJtBc]
+Invitefriends_message2	%d일 
+Point_release_popup_002	
+PointReward03	
+PointReward04	
+PointRewardWeb05	
+PointRewardWeb06	
+PointRuleExplanation003	
+PointRuleExplanation004	
+PointRuleExplanation005	
+PointRuleExplanation006	
+PointRuleExplanation007	
+PointRuleHeadline004	
+PointRuleHeadline005	
+PointRuleHeadline006	
+PointRuleHeadline007	
+PointRuleHeadline008	
+PointRulePageHeadline002	
+potential_skill_name1000	생산 코스트 할인
+potential_skill_name1001	엄청 강하다 효과 업
+potential_skill_name1002	초 데미지 효과 업
+potential_skill_name1003	맷집이 좋다 효과 업
+potential_skill_name1004	날려버린다 효과 업
+potential_skill_name1005	움직임을 느리게 한다 효과 업
+potential_skill_name1006	움직임을 멈춘다 효과 업
+potential_skill_name1007	공격력 다운 효과 업
+potential_skill_name1008	격파 시 공격력 업
+potential_skill_name1009	생산 시 추가 생산
+potential_skill_name1010	극 데미지
+potential_skill_name1011	초 맷집이 좋다
+potential_skill_name1012	생산 코스트 다운
+potential_skill_name1013	생산 스피드 업
+potential_skill_name73	냥콤보
+Roguelike_error1	
+Roguelike_error2	
+Roguelike_FirstFormation_popup1	
+Roguelike_FirstFormation_popup2	
+Roguelike_FirstFormation_popup3	
+Roguelike_slot_name1	
+Roguelike_slot_name2	
+Roguelike_StageSelectText_001	
+Roguelike_StageSelectText_002	
+Roguelike_TutorialText_001	
+Roguelike_TutorialText_002	
+Roguelike_TutorialText_003	
+Roguelike_TutorialText_004	
+Roguelike_TutorialText_005	
+Roguelike_TutorialText_006	
+Roguelike_TutorialText_007	
+RoguelikeBonusAllowDuplicates_false	
+RoguelikeBonusAllowDuplicates_true	
+RoguelikeBonusAnnotation_001	
+RoguelikeBonusAnnotation_002	
+RoguelikeBonusAnnotation_003	
+RoguelikeBonusAnnotation_004	
+RoguelikeBonusBuffExplanation_00000	
+RoguelikeBonusBuffExplanation_00001	
+RoguelikeBonusBuffExplanation_00100	
+RoguelikeBonusBuffExplanation_00200	
+RoguelikeBonusBuffExplanation_00300	
+RoguelikeBonusBuffExplanation_00400	
+RoguelikeBonusBuffExplanation_00500	
+RoguelikeBonusBuffExplanation_00600	
+RoguelikeBonusBuffExplanation_00700	
+RoguelikeBonusBuffExplanation_10000	
+RoguelikeBonusBuffExplanation_10001	
+RoguelikeBonusBuffExplanation_10002	
+RoguelikeBonusBuffExplanation_10003	
+RoguelikeBonusBuffExplanation_10004	
+RoguelikeBonusBuffExplanation_10005	
+RoguelikeBonusBuffExplanation_10100	
+RoguelikeBonusBuffExplanation_10101	
+RoguelikeBonusBuffExplanation_10102	
+RoguelikeBonusBuffExplanation_10103	
+RoguelikeBonusBuffExplanation_10104	
+RoguelikeBonusBuffExplanation_10105	
+RoguelikeBonusBuffExplanation_10200	
+RoguelikeBonusBuffExplanation_10201	
+RoguelikeBonusBuffExplanation_10202	
+RoguelikeBonusBuffExplanation_10203	
+RoguelikeBonusBuffExplanation_10204	
+RoguelikeBonusBuffExplanation_10205	
+RoguelikeBonusBuffExplanation_10300	
+RoguelikeBonusBuffExplanation_10301	
+RoguelikeBonusBuffExplanation_10302	
+RoguelikeBonusBuffExplanation_10303	
+RoguelikeBonusBuffExplanation_10304	
+RoguelikeBonusBuffExplanation_10305	
+RoguelikeBonusBuffExplanation_10400	
+RoguelikeBonusBuffExplanation_10401	
+RoguelikeBonusBuffExplanation_10402	
+RoguelikeBonusBuffExplanation_10403	
+RoguelikeBonusBuffExplanation_10404	
+RoguelikeBonusBuffExplanation_10405	
+RoguelikeBonusBuffExplanation_10500	
+RoguelikeBonusBuffExplanation_10501	
+RoguelikeBonusBuffExplanation_10502	
+RoguelikeBonusBuffExplanation_10503	
+RoguelikeBonusBuffExplanation_10504	
+RoguelikeBonusBuffExplanation_10505	
+RoguelikeBonusBuffExplanation_10600	
+RoguelikeBonusBuffExplanation_10601	
+RoguelikeBonusBuffExplanation_10602	
+RoguelikeBonusBuffExplanation_10603	
+RoguelikeBonusBuffExplanation_10604	
+RoguelikeBonusBuffExplanation_10605	
+RoguelikeBonusBuffExplanation_10700	
+RoguelikeBonusBuffExplanation_10701	
+RoguelikeBonusBuffExplanation_10702	
+RoguelikeBonusBuffExplanation_10703	
+RoguelikeBonusBuffExplanation_10704	
+RoguelikeBonusBuffExplanation_10705	
+RoguelikeBonusBuffExplanation_20000	
+RoguelikeBonusBuffExplanation_20001	
+RoguelikeBonusBuffExplanation_20002	
+RoguelikeBonusBuffExplanation_20100	
+RoguelikeBonusBuffExplanation_20101	
+RoguelikeBonusBuffExplanation_20102	
+RoguelikeBonusBuffExplanation_20200	
+RoguelikeBonusBuffExplanation_20201	
+RoguelikeBonusBuffExplanation_20202	
+RoguelikeBonusBuffExplanation_20300	
+RoguelikeBonusBuffExplanation_20301	
+RoguelikeBonusBuffExplanation_20302	
+RoguelikeBonusBuffExplanation_20400	
+RoguelikeBonusBuffExplanation_20401	
+RoguelikeBonusBuffExplanation_20402	
+RoguelikeBonusBuffExplanation_20500	
+RoguelikeBonusBuffExplanation_20501	
+RoguelikeBonusBuffExplanation_20502	
+RoguelikeBonusBuffExplanation_30000	
+RoguelikeBonusBuffExplanation_30001	
+RoguelikeBonusBuffExplanation_30002	
+RoguelikeBonusBuffExplanation_30003	
+RoguelikeBonusBuffExplanation_30004	
+RoguelikeBonusBuffExplanation_30005	
+RoguelikeBonusBuffExplanation_40000	
+RoguelikeBonusBuffExplanation_40001	
+RoguelikeBonusBuffExplanation_40002	
+RoguelikeBonusBuffExplanation_40003	
+RoguelikeBonusBuffExplanation_40004	
+RoguelikeBonusBuffExplanation_40005	
+RoguelikeBonusBuffExplanation_50000	
+RoguelikeBonusBuffExplanation_50001	
+RoguelikeBonusBuffExplanation_50002	
+RoguelikeBonusBuffExplanation_50003	
+RoguelikeBonusBuffExplanation_50004	
+RoguelikeBonusBuffExplanation_50005	
+RoguelikeBonusBuffExplanation_60000	
+RoguelikeBonusBuffExplanation_60001	
+RoguelikeBonusBuffExplanation_60002	
+RoguelikeBonusBuffExplanation_60003	
+RoguelikeBonusBuffExplanation_60004	
+RoguelikeBonusBuffExplanation_60005	
+RoguelikeBonusBuffName_000	
+RoguelikeBonusBuffName_001	
+RoguelikeBonusBuffName_002	
+RoguelikeBonusBuffName_003	
+RoguelikeBonusBuffName_004	
+RoguelikeBonusBuffName_005	
+RoguelikeBonusBuffName_006	
+RoguelikeBonusBuffName_007	
+RoguelikeBonusBuffName_100	
+RoguelikeBonusBuffName_101	
+RoguelikeBonusBuffName_102	
+RoguelikeBonusBuffName_103	
+RoguelikeBonusBuffName_104	
+RoguelikeBonusBuffName_105	
+RoguelikeBonusBuffName_106	
+RoguelikeBonusBuffName_107	
+RoguelikeBonusBuffName_200	
+RoguelikeBonusBuffName_201	
+RoguelikeBonusBuffName_202	
+RoguelikeBonusBuffName_203	
+RoguelikeBonusBuffName_204	
+RoguelikeBonusBuffName_205	
+RoguelikeBonusBuffName_300	
+RoguelikeBonusBuffName_400	
+RoguelikeBonusBuffName_500	
+RoguelikeBonusBuffName_600	
+RoguelikeBonusEffectAbility_1000	
+RoguelikeBonusEffectAbility_1001	
+RoguelikeBonusEffectAbility_1002	
+RoguelikeBonusEffectAbility_1003	
+RoguelikeBonusEffectAbility_1004	
+RoguelikeBonusEffectAbility_1005	
+RoguelikeBonusEffectAbility_1006	
+RoguelikeBonusEffectAbility_1007	
+RoguelikeBonusEffectAbility_1008	
+RoguelikeBonusEffectAbility_1009	
+RoguelikeBonusEffectAbility_1010	
+RoguelikeBonusEffectAbility_1011	
+RoguelikeBonusEffectAbility_1012	
+RoguelikeBonusEffectAbility_1013	
+RoguelikeBonusPopup_001	
+RoguelikeBonusPopup_002	
+RoguelikeBonusPopup_003	
+RoguelikeBonusPopup_004	
+RoguelikeBonusPopup_005	
+RoguelikeBonusPopup_006	
+RoguelikeBonusPopup_007	
+RoguelikeBonusPopup_008	
+RoguelikeBonusPopup_009	
+RoguelikeBonusTarget_Buff	
+RoguelikeBonusTarget_Chara	
+sending_error1	전송 오류\n네트워크에 접속할 수 없습니다.
+sending_error2	전송 오류\n입력한 초대 코드가 존재하지 않습니다.
+sending_error3	전송 오류\n입력 가능 횟수를 초과한\n초대 코드입니다.
+sending_error4	전송 오류\n입력 가능 기간이 종료되었습니다.
+sending_error5	전송 오류
+sending_error6	전송 오류\n자신의 초대 코드는 입력할 수 없습니다.
+sending_error7	전송 오류\n현재 해당 초대 이벤트를\n진행하고 있지 않아 이용할 수 없습니다.
+slot_SNS_008	
+SpecialRuleExplanation023	【생산 스피드 통일+1】<br>모든 아군 캐릭터의<br>생산 스피드가 동일하게 고정되고<br>생산 시 2개씩 출현합니다
+SpecialRuleName023	생산 스피드 통일+1
+unlock_popup_message_162	<flash>친구 초대 기능 해방!</flash><br>※타이틀 화면의 옵션 메뉴에서<br>확인할 수 있습니다

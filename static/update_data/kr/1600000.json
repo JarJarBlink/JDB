@@ -1,0 +1,224 @@
+{
+  "date": "2026/12/8",
+  "sCat_id_list": [
+    "857",
+    "858",
+    "886"
+  ],
+  "sCat_sprite_id_list": [
+    "887"
+  ],
+  "sTrue_form_new_id_list": [],
+  "sTrue_4form_new_id_list": [
+    "159"
+  ],
+  "sNew_skill_id_list": [
+    "241",
+    "358",
+    "660"
+  ],
+  "sTreasureBox_id_list": [],
+  "sUnitbuy_change_list": [
+    "213",
+    "783",
+    "831",
+    "857",
+    "858",
+    "873"
+  ],
+  "sUnitbuy_maxPlus_change_list": [
+    {
+      "unit": "213",
+      "old_max_level": "50",
+      "new_max_level": "50",
+      "old_max_plus": "35",
+      "new_max_plus": "40"
+    },
+    {
+      "unit": "831",
+      "old_max_level": "50",
+      "new_max_level": "50",
+      "old_max_plus": "20",
+      "new_max_plus": "25"
+    }
+  ],
+  "sGatya_names_Rlist": [
+    "gatya_bnr1089.png",
+    "gatya_bnr1090.png",
+    "gatya_bnr1091.png",
+    "gatya_bnr1092.png",
+    "gatya_bnr1093.png"
+  ],
+  "sGatya_names_Nlist": [],
+  "sGatya_names_Elist": [
+    "gatya_e_bnr49.png"
+  ],
+  "sCombo_id_list": [
+    "381",
+    "390",
+    "391",
+    "392"
+  ],
+  "sNew_stageND_list": [
+    "34037"
+  ],
+  "sNew_stageS_list": [],
+  "sNew_stageSR_list": [
+    "36029"
+  ],
+  "sNew_stageC_list": [],
+  "sNew_stageCA_list": [],
+  "sNew_stageB_list": [],
+  "sNew_stageEX_list": [],
+  "sNew_stageA_list": [],
+  "sNew_stageV_list": [],
+  "sNew_stageR_list": [],
+  "sNew_stageH_list": [],
+  "sNew_stageG_list": [],
+  "sNew_stageT_list": [],
+  "sNew_stagePR_list": [],
+  "sNew_4star_stage_list": [],
+  "sNew_3star_stage_list": [],
+  "sNew_2star_stage_list": [
+    "34015",
+    "34016"
+  ],
+  "sEnemy_id_list": [
+    "775",
+    "776",
+    "777",
+    "792"
+  ],
+  "sEnemy_change_list": [],
+  "sNew_medal_list": [],
+  "sCastle_ids": [
+    "rc183",
+    "rc184"
+  ],
+  "sMission_id_list": [
+    1238,
+    1239,
+    1240,
+    1241,
+    1242,
+    1243,
+    1244,
+    1245,
+    1246,
+    1247,
+    1248,
+    1249,
+    1250,
+    1251,
+    1252,
+    1253,
+    1254,
+    1255,
+    1256,
+    1257,
+    1258,
+    1259,
+    1260,
+    1261,
+    1262,
+    1263,
+    1264,
+    1265,
+    1266,
+    1267,
+    1268,
+    1269,
+    1270,
+    1271,
+    1272,
+    1273,
+    1274,
+    1275,
+    1276,
+    1277,
+    1278,
+    1279,
+    1280,
+    1281,
+    1282,
+    1283,
+    1284,
+    1285,
+    1286,
+    1287,
+    1288,
+    1289,
+    1290,
+    1291,
+    1292,
+    1293
+  ],
+  "sRankgift_des": [
+    "UR28600\t캣츠아이 【슈퍼 레어】 5개 획득!\n",
+    "UR28700\t캣츠아이 【울트라 슈퍼 레어】 5개 획득!\n",
+    "UR28800\t캣츠아이 【레전드】 5개 획득!"
+  ],
+  "sMusic_id_list": [],
+  "sSoundEffect_ids": [],
+  "sNew_bg_list": [
+    "bg273",
+    "bg274",
+    "bg275",
+    "bg276",
+    "bg277",
+    "bg278"
+  ],
+  "sMapStage_change_list": [
+    1412,
+    2276,
+    24075,
+    24080
+  ],
+  "combo_list": [
+    "금·은 파워 — 「열파 데미지 무효」 효과Activated<br><a href=\"u000.html?cc=kr&unit=857\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni857_f00.png\" width=64 title=\"857(1階)\"></a><a href=\"u000.html?cc=kr&unit=858\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni858_f00.png\" width=64 title=\"858(1階)\"></a>",
+    " — 「공격력 업」 효과 UP(Sm)<br><a href=\"u000.html?cc=kr&unit=880\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni880_f00.png\" width=64 title=\"880(1階)\"></a>",
+    "슝슝 — 「공격력 다운」 효과 UP(Sm)<br><a href=\"u000.html?cc=kr&unit=811\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni811_f00.png\" width=64 title=\"811(1階)\"></a><a href=\"u000.html?cc=kr&unit=507\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni507_f00.png\" width=64 title=\"507(1階)\"></a>",
+    "뼛속까지 사랑해 줘 — 캐릭터의 공격력 UP(Sm)<br><a href=\"u000.html?cc=kr&unit=358\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni358_s00.png\" width=64 title=\"358(3階)\"></a>"
+  ],
+  "mission_list": [
+    "1. (Special) 친구 초대 전용 미션: 스테이지를 100회 클리어하자냥!，모든 스테이지가 클리어 대상이다냥 (진행도 100/100) <br>Reward：플래티넘 티켓 +1\n<br>",
+    "2. (Special) 친구 초대 전용 미션: 스테이지를 100회 클리어하자냥!，모든 스테이지가 클리어 대상이다냥 (진행도 100/100) <br>Reward：레어 티켓 +5\n<br>",
+    "21. (Special) 13.5주년 특별 임무: 13.5주년 특별 임무를，【제1탄】부터 【제3탄】까지 전부 클리어하자냥 <br>Reward：833 +1\n<br>",
+    "22. (Special) 13.5주년 특별 임무: 다섯 냥코 레인저를 동료로 영입하자냥!，※「매혹의 타천루」에서 영입할 수 있는 냥코 레인저 제외 <br>Reward：836 +1\n<br>",
+    "23. (Special) 13.5주년 특별 임무【제1탄】: 「스카프 냥코」를 동료로 영입하자냥!，※획득 힌트는 게임 내 공지를 확인하자냥! <br>Reward：전설의 저스티스 +3\n<br>",
+    "24. (Special) 13.5주년 특별 임무【제1탄】: 「긴급! 출동 요청」을 1회 클리어하자냥!，※「제1화 정의의 히어로 등장!」의 클리어한 스테이지에서 일정 시간 경과 시 발생 <br>Reward：전설의 저스티스 +3\n<br>",
+    "25. (Special) 13.5주년 특별 임무【제2탄】: 「페도라 냥코」를 동료로 영입하자냥!，※획득 힌트는 게임 내 공지를 확인하자냥! <br>Reward：전설의 저스티스 +3\n<br>",
+    "26. (Special) 13.5주년 특별 임무【제2탄】:，「제2화 악의 대두」를 1회 클리어하자냥! <br>Reward：전설의 저스티스 +3\n<br>",
+    "27. (Special) 13.5주년 특별 임무【제3탄】:，「제3화 검은 귀부인」을 1회 클리어하자냥! <br>Reward：전설의 저스티스 +3\n<br>",
+    "28. (Special) 13.5주년 특별 임무【제4탄】:，「제4화 비밀 특훈」을 1회 클리어하자냥! <br>Reward：전설의 저스티스 +10\n<br>",
+    "29. (Special) 13.5주년 특별 임무【제5탄】: 「고글 냥코」를 동료로 영입하자냥!，※획득 힌트는 게임 내 공지를 확인하자냥! <br>Reward：전설의 저스티스 +3\n<br>",
+    "30. (Special) 13.5주년 특별 임무【제5탄】:，「제5화 숙적 재회」를 1회 클리어하자냥! <br>Reward：전설의 저스티스 +3\n<br>",
+    "31. (Special) 13.5주년 특별 임무【제6탄】: 「리본 냥코」를 동료로 영입하자냥!，※획득 힌트는 게임 내 공지를 확인하자냥! <br>Reward：전설의 저스티스 +3\n<br>",
+    "32. (Special) 13.5주년 특별 임무【제6탄】:，「제6화 덮쳐 오는 흑막」을 1회 클리어하자냥! <br>Reward：전설의 저스티스 +3\n<br>",
+    "33. (Special) 13.5주년 특별 임무【제6탄】:，「최종화 악의 종착점」을 1회 클리어하자냥! <br>Reward：전설의 저스티스 +3\n<br>",
+    "34. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +500\n<br>",
+    "35. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +750\n<br>",
+    "36. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +1000\n<br>",
+    "37. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +1250\n<br>",
+    "38. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +1500\n<br>",
+    "39. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +2000\n<br>",
+    "40. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +2500\n<br>",
+    "41. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +3000\n<br>",
+    "42. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +3500\n<br>",
+    "43. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +4000\n<br>",
+    "44. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +4500\n<br>",
+    "45. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +5000\n<br>",
+    "46. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +5500\n<br>",
+    "47. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +6000\n<br>",
+    "48. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +6500\n<br>",
+    "49. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +8000\n<br>",
+    "50. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +9500\n<br>",
+    "51. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +11000\n<br>",
+    "52. (Special) 13.5주년 특별 임무【경비 조달】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +12500\n<br>",
+    "53. (Special) 13.5주년 특별 임무【경비 조달(마지막)】: 13.5주년 스테이지(제1탄~최종화)를，3회 클리어하자냥 (진행도 3/3) <br>Reward：경비 +14000\n<br>",
+    "54. (Special) 13.5주년 특별 임무【제1탄】: 「매혹의 타천루」를 1회 클리어하자냥，※「제1화 정의의 히어로 등장!」 1스테이지 클리어 시 출현 <br>Reward：냥코 티켓 +1\n<br>",
+    "55. (Special) 13.5주년 특별 임무: 13.5주년 특별 임무 미션을，【제1탄】부터 【제3탄】까지 전부 클리어하자냥 <br>Reward：레어 티켓 +1\n<br>",
+    "56. (Special) 13.5주년 특별 임무: 13.5주년 특별 임무를，【제1탄】부터 【제6탄】까지 전부 클리어하자냥 <br>Reward：레어 티켓 +2\n<br>"
+  ],
+  "sundries": []
+}
