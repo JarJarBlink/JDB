@@ -1675,7 +1675,7 @@ picBook_getNewCharacter	<flash>找到「${charaName}」了！</flash><br>獲得�
 scheme_item_param_114	/nyankoranger_momo_charaget.html
 scheme_popup_114	<flash>得到EX角色「%@」！</flash>
 scheme_popup_114_option_get	您已經取得特典<br>請至升級畫面確認
-slot_SNS_007	在 #貓咪拉霸Ⅱ 中獲得%d個貓罐頭啦！<br><br>#貓咪大戰爭 #13週年
+slot_SNS_007	在 #貓咪拉霸Ⅱ 中獲得%d個貓罐頭啦！<br><br>#貓咪大戰爭 #13.5週年
 SpecialRuleExplanation015	【乾坤一擲】<br>超激稀有角色的生產成本變成2倍<br>但生產超激稀有角色時出現的數量會變3隻
 SpecialRuleName015	乾坤一擲
 talk_010_push	回來繼續貓咪戰隊的入隊測驗喔～
@@ -1737,7 +1737,7 @@ mission_receive_item_money	<color=255,255,0>獎勵：${itemName} ${itemNum}元</
 slot_explanation	關卡等級4的通關編成會與<br>其他關卡等級的通關編成分開儲存<br>若有關卡等級4的通關履歷<br>玩家就可以使用該編成<br>
 SpecialRuleExplanation017	【半價一對　激稀有】 <br>激稀有角色的生產成本變5折<br>生產時出現的數量會變2隻
 SpecialRuleName017	半價一對　激稀有
-SpecialRuleReset001	
+SpecialRuleReset001	<color=255,255,0>經費重置！</color><br>已重置用於生產角色的<br>持有經費金額
 stageskip_message_10	已通過黃金貓咪塔 ${stageName1}！<br>下次挑戰將可從<flash>${stageName2}</flash>開始
 battle_tutorial_0	存錢來生產角色，<br>攻陷敵人的城堡吧！
 battle_tutorial_1	點擊右上方的圖示即可加速！<br>再次點擊即可恢復原本的速度！
@@ -1810,8 +1810,8 @@ potential_skill_MaxLevel	【最高等級%d】
 potential_skill_name70	基本攻擊力上升＋
 potential_skill_name71	基本體力上升＋
 potential_skill_name72	生產時間縮短
-scheme_item_param_123	/2026balloon.html?v=01_uU7yw4Td
-scheme_item_param_124	/2026balloon.html?v=01_Fe2fnvNR
+scheme_item_param_123	
+scheme_item_param_124	
 scheme_popup_123	<flash>你就是今天的幸運星！<br>獲得%@%@張！</flash>
 scheme_popup_124	<flash>你就是今天的幸運星！<br>獲得%@%@個！</flash>
 treasure_effect_popup	<color=255,255,0>寶物效果</color><br>${treasureEffectName}<br><flash>發動！！</flash>
@@ -1827,3 +1827,219 @@ treasure_tutorial1	<flash>來自貓咪的禮物</flash><br>特別贈送至韓國
 treasure_tutorial2	獲得日本關卡的寶物<br>就可發動寶物效果「提神飲料」！<br>讓工作狂貓的金錢生產量大幅上升！
 treasure_tutorial3	挑戰日本關卡來獲得寶物吧！
 unlock_popup_message_161	<flash>寶物量表解放了！！</flash><br>量表充滿後<br>必定能獲得最棒的寶物
+Invitefriends_message1	使用邀請碼【%@】加入貓咪大戰爭吧！\n開始遊玩來獲得豪華道具吧！\n點此下載：https://thebattlecats-tw.go.link/bzhDz
+Invitefriends_message2	%d天又
+Point_release_popup_002	
+PointReward03	
+PointReward04	
+PointRewardWeb05	
+PointRewardWeb06	
+PointRuleExplanation003	
+PointRuleExplanation004	
+PointRuleExplanation005	
+PointRuleExplanation006	
+PointRuleExplanation007	
+PointRuleHeadline004	
+PointRuleHeadline005	
+PointRuleHeadline006	
+PointRuleHeadline007	
+PointRuleHeadline008	
+PointRulePageHeadline002	
+potential_skill_name1000	生產成本折扣
+potential_skill_name1001	善於攻擊的效果UP
+potential_skill_name1002	超大傷害的效果UP
+potential_skill_name1003	很耐打的效果UP
+potential_skill_name1004	打飛敵人的效果UP
+potential_skill_name1005	使動作變慢的效果UP
+potential_skill_name1006	使動作停止的效果UP
+potential_skill_name1007	攻擊力下降的效果UP
+potential_skill_name1008	打倒敵人攻擊力上升
+potential_skill_name1009	生產時追加生產
+potential_skill_name1010	極大傷害
+potential_skill_name1011	超耐打
+potential_skill_name1012	生產成本減少
+potential_skill_name1013	生產加快
+potential_skill_name73	貓咪聯組
+Roguelike_error1	
+Roguelike_error2	
+Roguelike_FirstFormation_popup1	
+Roguelike_FirstFormation_popup2	
+Roguelike_FirstFormation_popup3	
+Roguelike_slot_name1	
+Roguelike_slot_name2	
+Roguelike_StageSelectText_001	
+Roguelike_StageSelectText_002	
+Roguelike_TutorialText_001	
+Roguelike_TutorialText_002	
+Roguelike_TutorialText_003	
+Roguelike_TutorialText_004	
+Roguelike_TutorialText_005	
+Roguelike_TutorialText_006	
+Roguelike_TutorialText_007	
+RoguelikeBonusAllowDuplicates_false	
+RoguelikeBonusAllowDuplicates_true	
+RoguelikeBonusAnnotation_001	
+RoguelikeBonusAnnotation_002	
+RoguelikeBonusAnnotation_003	
+RoguelikeBonusAnnotation_004	
+RoguelikeBonusBuffExplanation_00000	
+RoguelikeBonusBuffExplanation_00001	
+RoguelikeBonusBuffExplanation_00100	
+RoguelikeBonusBuffExplanation_00200	
+RoguelikeBonusBuffExplanation_00300	
+RoguelikeBonusBuffExplanation_00400	
+RoguelikeBonusBuffExplanation_00500	
+RoguelikeBonusBuffExplanation_00600	
+RoguelikeBonusBuffExplanation_00700	
+RoguelikeBonusBuffExplanation_10000	
+RoguelikeBonusBuffExplanation_10001	
+RoguelikeBonusBuffExplanation_10002	
+RoguelikeBonusBuffExplanation_10003	
+RoguelikeBonusBuffExplanation_10004	
+RoguelikeBonusBuffExplanation_10005	
+RoguelikeBonusBuffExplanation_10100	
+RoguelikeBonusBuffExplanation_10101	
+RoguelikeBonusBuffExplanation_10102	
+RoguelikeBonusBuffExplanation_10103	
+RoguelikeBonusBuffExplanation_10104	
+RoguelikeBonusBuffExplanation_10105	
+RoguelikeBonusBuffExplanation_10200	
+RoguelikeBonusBuffExplanation_10201	
+RoguelikeBonusBuffExplanation_10202	
+RoguelikeBonusBuffExplanation_10203	
+RoguelikeBonusBuffExplanation_10204	
+RoguelikeBonusBuffExplanation_10205	
+RoguelikeBonusBuffExplanation_10300	
+RoguelikeBonusBuffExplanation_10301	
+RoguelikeBonusBuffExplanation_10302	
+RoguelikeBonusBuffExplanation_10303	
+RoguelikeBonusBuffExplanation_10304	
+RoguelikeBonusBuffExplanation_10305	
+RoguelikeBonusBuffExplanation_10400	
+RoguelikeBonusBuffExplanation_10401	
+RoguelikeBonusBuffExplanation_10402	
+RoguelikeBonusBuffExplanation_10403	
+RoguelikeBonusBuffExplanation_10404	
+RoguelikeBonusBuffExplanation_10405	
+RoguelikeBonusBuffExplanation_10500	
+RoguelikeBonusBuffExplanation_10501	
+RoguelikeBonusBuffExplanation_10502	
+RoguelikeBonusBuffExplanation_10503	
+RoguelikeBonusBuffExplanation_10504	
+RoguelikeBonusBuffExplanation_10505	
+RoguelikeBonusBuffExplanation_10600	
+RoguelikeBonusBuffExplanation_10601	
+RoguelikeBonusBuffExplanation_10602	
+RoguelikeBonusBuffExplanation_10603	
+RoguelikeBonusBuffExplanation_10604	
+RoguelikeBonusBuffExplanation_10605	
+RoguelikeBonusBuffExplanation_10700	
+RoguelikeBonusBuffExplanation_10701	
+RoguelikeBonusBuffExplanation_10702	
+RoguelikeBonusBuffExplanation_10703	
+RoguelikeBonusBuffExplanation_10704	
+RoguelikeBonusBuffExplanation_10705	
+RoguelikeBonusBuffExplanation_20000	
+RoguelikeBonusBuffExplanation_20001	
+RoguelikeBonusBuffExplanation_20002	
+RoguelikeBonusBuffExplanation_20100	
+RoguelikeBonusBuffExplanation_20101	
+RoguelikeBonusBuffExplanation_20102	
+RoguelikeBonusBuffExplanation_20200	
+RoguelikeBonusBuffExplanation_20201	
+RoguelikeBonusBuffExplanation_20202	
+RoguelikeBonusBuffExplanation_20300	
+RoguelikeBonusBuffExplanation_20301	
+RoguelikeBonusBuffExplanation_20302	
+RoguelikeBonusBuffExplanation_20400	
+RoguelikeBonusBuffExplanation_20401	
+RoguelikeBonusBuffExplanation_20402	
+RoguelikeBonusBuffExplanation_20500	
+RoguelikeBonusBuffExplanation_20501	
+RoguelikeBonusBuffExplanation_20502	
+RoguelikeBonusBuffExplanation_30000	
+RoguelikeBonusBuffExplanation_30001	
+RoguelikeBonusBuffExplanation_30002	
+RoguelikeBonusBuffExplanation_30003	
+RoguelikeBonusBuffExplanation_30004	
+RoguelikeBonusBuffExplanation_30005	
+RoguelikeBonusBuffExplanation_40000	
+RoguelikeBonusBuffExplanation_40001	
+RoguelikeBonusBuffExplanation_40002	
+RoguelikeBonusBuffExplanation_40003	
+RoguelikeBonusBuffExplanation_40004	
+RoguelikeBonusBuffExplanation_40005	
+RoguelikeBonusBuffExplanation_50000	
+RoguelikeBonusBuffExplanation_50001	
+RoguelikeBonusBuffExplanation_50002	
+RoguelikeBonusBuffExplanation_50003	
+RoguelikeBonusBuffExplanation_50004	
+RoguelikeBonusBuffExplanation_50005	
+RoguelikeBonusBuffExplanation_60000	
+RoguelikeBonusBuffExplanation_60001	
+RoguelikeBonusBuffExplanation_60002	
+RoguelikeBonusBuffExplanation_60003	
+RoguelikeBonusBuffExplanation_60004	
+RoguelikeBonusBuffExplanation_60005	
+RoguelikeBonusBuffName_000	
+RoguelikeBonusBuffName_001	
+RoguelikeBonusBuffName_002	
+RoguelikeBonusBuffName_003	
+RoguelikeBonusBuffName_004	
+RoguelikeBonusBuffName_005	
+RoguelikeBonusBuffName_006	
+RoguelikeBonusBuffName_007	
+RoguelikeBonusBuffName_100	
+RoguelikeBonusBuffName_101	
+RoguelikeBonusBuffName_102	
+RoguelikeBonusBuffName_103	
+RoguelikeBonusBuffName_104	
+RoguelikeBonusBuffName_105	
+RoguelikeBonusBuffName_106	
+RoguelikeBonusBuffName_107	
+RoguelikeBonusBuffName_200	
+RoguelikeBonusBuffName_201	
+RoguelikeBonusBuffName_202	
+RoguelikeBonusBuffName_203	
+RoguelikeBonusBuffName_204	
+RoguelikeBonusBuffName_205	
+RoguelikeBonusBuffName_300	
+RoguelikeBonusBuffName_400	
+RoguelikeBonusBuffName_500	
+RoguelikeBonusBuffName_600	
+RoguelikeBonusEffectAbility_1000	
+RoguelikeBonusEffectAbility_1001	
+RoguelikeBonusEffectAbility_1002	
+RoguelikeBonusEffectAbility_1003	
+RoguelikeBonusEffectAbility_1004	
+RoguelikeBonusEffectAbility_1005	
+RoguelikeBonusEffectAbility_1006	
+RoguelikeBonusEffectAbility_1007	
+RoguelikeBonusEffectAbility_1008	
+RoguelikeBonusEffectAbility_1009	
+RoguelikeBonusEffectAbility_1010	
+RoguelikeBonusEffectAbility_1011	
+RoguelikeBonusEffectAbility_1012	
+RoguelikeBonusEffectAbility_1013	
+RoguelikeBonusPopup_001	
+RoguelikeBonusPopup_002	
+RoguelikeBonusPopup_003	
+RoguelikeBonusPopup_004	
+RoguelikeBonusPopup_005	
+RoguelikeBonusPopup_006	
+RoguelikeBonusPopup_007	
+RoguelikeBonusPopup_008	
+RoguelikeBonusPopup_009	
+RoguelikeBonusTarget_Buff	
+RoguelikeBonusTarget_Chara	
+sending_error1	傳送失敗\n無法連線至網路。
+sending_error2	傳送失敗\n您輸入的邀請碼不存在。
+sending_error3	傳送失敗\n您輸入的邀請碼已超過\n可輸入的次數上限。
+sending_error4	傳送失敗\n已超過可輸入的期限。
+sending_error5	傳送失敗
+sending_error6	傳送失敗\n無法輸入自己的邀請碼。
+sending_error7	傳送失敗\n目前沒有在舉辦適用此邀請碼的邀請活動，\n因此無法使用。
+slot_SNS_008	
+SpecialRuleExplanation023	【產速一致 好事成雙】<br>所有我方角色都會<br>固定成相同的生產速度<br>此外，生產時的角色出現數量會變成2隻
+SpecialRuleName023	產速一致 好事成雙
+unlock_popup_message_162	<flash>邀請朋友功能解放了！</flash><br>※可在標題畫面點選選項<br>來確認此功能
