@@ -144,8 +144,8 @@
 9300	Receive 5 Super Rare Catseyes.
 9400	Receive 5 Uber Rare Catseyes.
 9500	Receive 5 Epic Catfruit
-1110	??? Cats can now be<br>upgraded up to Level 25.<br><span class="fs76">*Use XP to upgrade!*</span>
-1410	??? Cats can now be<br>upgraded up to Level 30.<br><span class="fs76">*Use XP to upgrade!*</span>
+1110	??? Cats can now be<br>upgraded up to Level 25.<br><span class="fs76">* Use XP to upgrade!*</span>
+1410	??? Cats can now be<br>upgraded up to Level 30.<br><span class="fs76">* Use XP to upgrade!*</span>
 10000	Gained a Platinum Ticket!
 9600	Receive 5 Special Catseyes.
 9700	Receive 5 Rare Catseyes.
@@ -347,3 +347,6 @@
 28300	Receive 5 Legend Catseyes.
 28400	Receive 5 Special Catseyes.
 28500	Receive 5 Rare Catseyes.
+28600	Receive 5 Super Rare Catseyes
+28700	Receive 5 Uber Rare Catseyes
+28800	Receive 5 Legend Catseyes.

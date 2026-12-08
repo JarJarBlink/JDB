@@ -14,7 +14,7 @@ textID|テキスト内容
 13|Gain the "Critical" ability.<br>Level up to increase likelihood of Critical attacks!
 14|Gain the "Zombie Killer" ability.
 15|Gain the "Barrier Breaker" ability.<br>Level up to increase likelihood of Barrier destruction!
-16|Gain the "Money Up" ability.
+16|Gain the "Extra Bounties" ability.
 17|Gain the "Wave Attack" ability.<br>Level up to increase likelihood of Wave Attack!
 18|Gain the "Resist Weaken" ability.<br>Level up to further increase resistance!
 19|Gain the "Resist Freeze" ability.<br>Level up to further increase resistance!
@@ -104,3 +104,4 @@ textID|テキスト内容
 103|Unit's HP will increase greatly.<br>Level up to increase it much further!
 104|Unit's attack power will increase greatly.<br>Level up to increase it much further!
 105|Upgrade the "Shortened Cooldown" ability.<br>Level up for a shorter cooldown!
+106|Unlocks the CatCombo ability:<br>"%s"
