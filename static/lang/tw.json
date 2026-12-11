@@ -281,6 +281,7 @@
       "3攻"
     ],
     "comboFallback": "聯組 #{id}",
+    "iconAnim": "切換動畫／圖示",
     "formDiff": {
       "title": "與{n}階差異",
       "stats": "數值",
@@ -290,7 +291,9 @@
       "chg": "變更",
       "prev": "前階",
       "noStat": "數值無變化",
-      "noAbi": "能力無變化"
+      "noAbi": "能力無變化",
+      "form": "{n}階",
+      "pick": "點選可指定比較的型態"
     }
   },
   "toggle": {

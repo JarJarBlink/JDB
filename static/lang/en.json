@@ -281,6 +281,7 @@
       "3rd ATK "
     ],
     "comboFallback": "Combo #{id}",
+    "iconAnim": "Toggle animation / icon",
     "formDiff": {
       "title": "Diff vs Form {n}",
       "stats": "Stats",
@@ -290,7 +291,9 @@
       "chg": "Changed",
       "prev": "Prev",
       "noStat": "No stat change",
-      "noAbi": "No ability change"
+      "noAbi": "No ability change",
+      "form": "Form {n}",
+      "pick": "Click to choose the form to compare with"
     }
   },
   "toggle": {
