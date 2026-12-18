@@ -3,7 +3,7 @@
  * The build (tools/cache_bust.py) appends the build id to VERSION and ?v=hash to the JS / CSS
  * in PRECACHE_URLS, so every deploy installs a new worker automatically: no manual bump needed.
  */
-const VERSION = 'v3-956c40a5f4';
+const VERSION = 'v3-9029831e24';
 const SHELL_CACHE = `jdb-shell-${VERSION}`;   // precached app shell, replaced on each VERSION bump
 const RUNTIME_CACHE = 'jdb-runtime';          // everything visited later (pages, data, images), trimmed by size
 const MAX_RUNTIME_ENTRIES = 600;
@@ -24,7 +24,7 @@ const PRECACHE_URLS = [
   'static/img/jdb.png',
   'static/css/database/style.css?v=af8753b7',
   'static/css/database/origin.css?v=a3e92db6',
-  'static/css/home/index_style_addition.css?v=74610481',
+  'static/css/home/index_style_addition.css?v=c14a5769',
   'static/dark-mode-toggle/dark.css?v=701ad026',
   'static/dark-mode-toggle/light.css?v=4660289e',
   'static/dark-mode-toggle/common.css?v=6a2ba748',
