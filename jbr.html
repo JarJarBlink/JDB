@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-TW" id="htmlRoot">
+<head>
+<meta charset="UTF-8"><script type="importmap">{"imports":{"./static/js/common/item_icon.js":"./static/js/common/item_icon.js?v=89f70a96","./static/js/event/calendar_base.js":"./static/js/event/calendar_base.js?v=de2eeba1","./static/js/event/gatya_calendar.js":"./static/js/event/gatya_calendar.js?v=c2f64879"}}</script><script>(function(w,d){var B="83b9efb1ef",M={"static/css":"039fb553","static/css/database":"afa8c866","static/css/database/anim":"6e603309","static/css/database/gatya":"12a652b9","static/css/database/map":"784f6f2e","static/css/database/t_unit":"c78cd802","static/css/database/unit":"401bfdd6","static/css/event":"f84e8912","static/css/home":"f1fab8b2","static/css/jbr":"b48559d3","static/css/news":"bc809c32","static/css/spine":"92953c66","static/dark-mode-toggle":"371cd8de","static/data/ImageDataLocal":"dd3bf3ec","static/data/Other":"e9fd711b","static/data/en":"2062953b","static/data/en/DataLocal":"8f21b240","static/data/en/EnemyData":"31756d68","static/data/en/MapData":"e27ffe1f","static/data/en/UnitData":"4f7cefa5","static/data/en/enemySpawn":"7f835ef5","static/data/en/mission":"3c73f0db","static/data/en/resLocal":"efd00621","static/data/ja":"d71aebbe","static/data/ja/DataLocal":"646ccc8c","static/data/ja/EnemyData":"af7b19d2","static/data/ja/MapData":"a245554b","static/data/ja/UnitData":"63aeeb66","static/data/ja/enemySpawn":"e533075f","static/data/ja/mission":"c9fd82c3","static/data/ja/resLocal":"f2cd3bf6","static/data/kr":"bb323eb6","static/data/kr/DataLocal":"ae3af722","static/data/kr/EnemyData":"eefe959c","static/data/kr/MapData":"cf0c41ce","static/data/kr/UnitData":"16d064fe","static/data/kr/enemySpawn":"978c5bec","static/data/kr/mission":"41832acf","static/data/kr/resLocal":"b3e3f607","static/data/tw":"ca74f5a7","static/data/tw/DataLocal":"50bcb9c7","static/data/tw/EnemyData":"467b7758","static/data/tw/MapData":"c35bf144","static/data/tw/UnitData":"c4e16e2e","static/data/tw/enemySpawn":"e62448c3","static/data/tw/mission":"83f49a0f","static/data/tw/resLocal":"074433bf","static/js/anim":"c4e0f5bf","static/js/anim/anim_data":"f71dcdd3","static/js/anim_wasm":"2011efc0","static/js/book":"1daf9d60","static/js/combo":"cea77cfa","static/js/common":"728cc972","static/js/drop":"4b8ff19d","static/js/event":"5ff634d1","static/js/gamatoto":"80890e67","static/js/game":"8ea7edad","static/js/gatya":"5897e1a5","static/js/hidden":"4901ae14","static/js/home":"fc65c04c","static/js/jbr":"f8e9fd48","static/js/labyrinth":"e726d629","static/js/lib":"b65ebc92","static/js/map":"3af815a9","static/js/mission":"3d4c31ed","static/js/spine":"bde176d0","static/js/t_unit":"cd6ecb40","static/js/tools":"a2ca6454","static/js/unit":"73d5ec7f","static/js/unit/formal":"a91f8dfd","static/js/update":"dc77a5ce","static/js/updateDays":"832485bf","static/lang":"c0801c54","static/spine/Elena/Standing":"dc304c23","static/spine/Speaki/Game":"6c72d8a0","static/spine/Speaki/Standing":"dff3a47b","static/spine/SpeakiSkin1/Game":"18a60323","static/spine/SpeakiSkin1/Standing":"bdcdda6b","static/update_data":"76c62b8e","static/update_data/en":"c62e8deb","static/update_data/ja":"d09d59ff","static/update_data/kr":"13e480a2","static/update_data/tw":"87a75f7b","static/update_data/updateDays":"c970697e"},R=location.pathname.replace(/[^\/]*$/,""),F=w.fetch;w.JDB_BUILD=B;function V(u){try{var x=new URL(u,d.baseURI),k,i;if(x.origin!==location.origin||x.pathname.indexOf(R)!==0||x.searchParams.has("v"))return u;k=decodeURIComponent(x.pathname.slice(R.length));while((i=k.lastIndexOf("/"))>0){k=k.slice(0,i);if(M[k]){x.searchParams.set("v",M[k]);return x.href}}}catch(e){}return u}w.__jdbV=V;if(F)w.fetch=function(a,o){try{if(typeof a=="string"||a instanceof URL)a=V(String(a));else if(a&&a.url){var n=V(a.url);if(n!==a.url)a=new Request(n,a)}}catch(e){}return F.call(w,a,o)};var X=w.XMLHttpRequest&&XMLHttpRequest.prototype,O=X&&X.open;if(O)X.open=function(m,u){arguments[1]=V(String(u));return O.apply(this,arguments)};try{var L=HTMLLinkElement.prototype,H=Object.getOwnPropertyDescriptor(L,"href");if(H&&H.set)Object.defineProperty(L,"href",{configurable:true,enumerable:H.enumerable,get:H.get,set:function(v){H.set.call(this,V(String(v)))}})}catch(e){}if(F&&/^https?:$/.test(location.protocol)&&navigator.onLine!==false)F.call(w,R+"version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.build||j.build===B)return;var K="jdb-reload";try{if(sessionStorage.getItem(K)===j.build)return;sessionStorage.setItem(K,j.build)}catch(e){return}w.__jdbReloading=true;var c=w.caches;(c?c.keys().then(function(n){return Promise.all(n.map(function(s){return c.open(s).then(function(h){return h.keys().then(function(q){return Promise.all(q.filter(function(r){return/(\.html|\/)$/.test(new URL(r.url).pathname)}).map(function(r){return h.delete(r)}))})})}))}):Promise.resolve()).catch(function(){}).then(function(){location.reload()})}).catch(function(){})})(window,document);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="static/favicon.ico">
+<title id="pageTitle">轉蛋序列模擬器</title>
+<link rel="stylesheet" href='static/css/jbr/jbr.css?v=542de373'>
+<script src="static/js/lib/jquery-3.7.1.min.js?v=2c872dbe" defer></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4C7WJXPKMY"></script>
+<script src="static/js/home/ga.js?v=dfe73413"></script>
+<script defer src="pwa.js?v=07d3d801"></script>
+</head>
+<body>
+<!--Code and algorithms developed by Exodia JAR-->
+<!--コード・アルゴリズム開発：Exodia JAR-->
+<!--本程式之模擬功能僅供遊戲機制研究、分析及模擬用途，不得用於任何形式之作弊、規避遊戲機制或其他違反遊戲服務條款之行為。-->
+<!--This software is intended solely for the research, analysis, and simulation of game mechanics. Any use for cheating or activities that violate the game's Terms of Service is strictly prohibited.-->
+<div class="wrap">
+
+  <header>
+    <div class="header-top">
+      <div class="header-top-left">
+        <p class="eyebrow">Gacha Sequence Simulator</p>
+        <h1 data-i18n="h1">轉蛋序列模擬器</h1>
+      </div>
+      <div class="header-top-right">
+        <div class="view-switch" id="viewSwitch" role="tablist" aria-label="View">
+          <button type="button" class="view-switch-btn is-active" data-view="gacha"
+            data-i18n="viewGacha" role="tab" aria-selected="true">轉蛋序列</button>
+          <button type="button" class="view-switch-btn" data-view="tracker"
+            data-i18n="viewTracker" role="tab" aria-selected="false">Seed Tracker</button>
+        </div>
+        <div class="pool-select lang-select" id="uiLangSelect">
+          <button type="button" class="pool-select-trigger" aria-haspopup="listbox" aria-expanded="false"
+            aria-label="Interface language / 介面語言 / 表示言語">
+            <span class="pool-select-value"></span>
+            <span class="pool-select-arrow" aria-hidden="true">▾</span>
+          </button>
+          <ul class="pool-select-list" role="listbox" hidden></ul>
+        </div>
+      </div>
+    </div>
+    <p class="sub"></p>
+  </header>
+
+  <main id="gachaView" class="jbr-view">
+
+  <div class="panel">
+    <h2 data-i18n="poolPanel">轉蛋池</h2>
+    <div class="grid">
+      <div>
+        <label for="gachaType" data-i18n="gachaTypeLabel">轉蛋種類</label>
+        <div class="pool-select" id="gachaType">
+          <button type="button" class="pool-select-trigger" aria-haspopup="listbox" aria-expanded="false">
+            <span class="pool-select-value"></span>
+            <span class="pool-select-arrow" aria-hidden="true">▾</span>
+          </button>
+          <ul class="pool-select-list" role="listbox" hidden></ul>
+        </div>
+      </div>
+      <div>
+        <label for="cc" data-i18n="ccLabel">轉蛋池版本 cc</label>
+        <div class="pool-select" id="cc">
+          <button type="button" class="pool-select-trigger" aria-haspopup="listbox" aria-expanded="false">
+            <span class="pool-select-value"></span>
+            <span class="pool-select-arrow" aria-hidden="true">▾</span>
+          </button>
+          <ul class="pool-select-list" role="listbox" hidden></ul>
+        </div>
+      </div>
+      <div class="gacha-select-col">
+        <label for="gachaID" data-i18n="gachaIdLabel">轉蛋池編號</label>
+        <div class="pool-select" id="gachaID">
+          <button type="button" class="pool-select-trigger" aria-haspopup="listbox" aria-expanded="false" disabled>
+            <span class="pool-select-value"></span>
+            <span class="pool-select-arrow" aria-hidden="true">▾</span>
+          </button>
+          <ul class="pool-select-list" role="listbox" hidden></ul>
+        </div>
+      </div>
+    </div>
+    <p class="rate-hint" id="poolHint">尚未讀取轉蛋池。</p>
+  </div>
+
+  <div class="panel">
+    <h2 data-i18n="seedRollPanel">種子 / 抽數</h2>
+    <div class="grid">
+      <div>
+        <label for="seed" data-i18n="seedLabel">種子</label>
+        <div class="seed-row">
+          <input type="number" id="seed" min="0" max="4294967295"
+            data-i18n-attr-placeholder="seedPlaceholder" placeholder="例如 1234567" />
+          <button class="btn-ghost" id="randomSeed" data-i18n="random">隨機</button>
+        </div>
+      </div>
+      <div>
+        <label for="rollCount" data-i18n="rollCountLabel">要排出幾抽</label>
+        <input type="number" id="rollCount" value="20" min="1" max="500" />
+      </div>
+    </div>
+    <div class="grid" style="margin-top:14px">
+      <div>
+        <label for="lastRollInput" data-i18n="lastRollInputLabel">手動設定上一抽角色（第0抽）id</label>
+        <div class="seed-row">
+          <input type="number" id="lastRollInput" min="0" step="1"
+            data-i18n-attr-placeholder="lastRollInputPlaceholder" placeholder="角色 id，例如 1234" />
+          <button class="btn-ghost" id="lastRollApply" data-i18n="lastRollApply">套用</button>
+          <button class="btn-ghost" id="lastRollClear" data-i18n="lastRollClear">清除</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 面板：序列幸運度檢定 -->
+  <div class="panel collapsible-section" id="biasSection">
+    <h2 id="biasPanelTitle" class="collapse-trigger">序列幸運度檢定</h2>
+    <div class="collapsible-content">
+      <p class="rate-hint" id="biasPanelDesc">檢查沿路線 A 實際抽出的稀有度組成，是否明顯偏離理論機率。</p>
+      <div class="grid">
+        <div style="align-self:end">
+          <button class="btn-ghost" id="analyzeSeedBias" disabled>分析目前種子</button>
+        </div>
+      </div>
+      <p class="rate-hint" id="biasHint">請先讀取轉蛋池。</p>
+      <table class="route-breakdown" id="biasTable" style="display:none;">
+        <thead>
+          <tr>
+            <th id="biasColRarity">稀有度</th>
+            <th id="biasColExpected">理論機率</th>
+            <th id="biasColActual">實際機率</th>
+            <th id="biasColRatio">偏差倍率</th>
+            <th id="biasColPValue">p 值（精確二項式）</th>
+            <th id="biasColFlag">判定</th>
+          </tr>
+        </thead>
+        <tbody id="biasBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 面板：最佳路線規劃 -->
+  <div class="panel collapsible-section" id="routeSection">
+    <h2 data-i18n="routePanel" class="collapse-trigger">最佳路線規劃</h2>
+    <div class="collapsible-content">
+      <div class="grid">
+        <div>
+          <label for="targetCat" data-i18n="targetLabel">目標角色</label>
+          <select id="targetCat" disabled></select>
+        </div>
+        <div style="align-self:end">
+          <button class="btn-ghost" id="planRoute" data-i18n="planRoute" disabled>規劃最佳路線</button>
+        </div>
+      </div>
+      <div class="grid route-cell-row">
+        <div>
+          <label for="targetCell" data-i18n="targetCellLabel">或直接指定欄位（例：25A、3A保底）</label>
+          <input type="text" id="targetCell" disabled data-i18n-attr-placeholder="targetCellPlaceholder" />
+        </div>
+        <div style="align-self:end">
+          <button class="btn-ghost" id="planRouteByCell" data-i18n="planRouteByCell" disabled>依欄位規劃路線</button>
+        </div>
+      </div>
+      <div class="route-toggle-group" id="routeToggleGroup" style="display:none;">
+        <label class="route-toggle-item route-toggle-item-A">
+          <input type="radio" name="routeToggle" class="route-toggle" value="A" />
+          <span data-i18n="routeToggleA">路線 A（只用稀有券）</span>
+        </label>
+        <label class="route-toggle-item route-toggle-item-B" id="routeToggleItemB">
+          <input type="radio" name="routeToggle" class="route-toggle" value="B" />
+          <span data-i18n="routeToggleB">路線 B（+ 白金券/傳說券）</span>
+        </label>
+        <label class="route-toggle-item route-toggle-item-C" id="routeToggleItemC">
+          <input type="radio" name="routeToggle" class="route-toggle" value="C" checked />
+          <span data-i18n="routeToggleC">路線 C（+ 貓罐頭連抽保底，全開最佳）</span>
+        </label>
+        <label class="route-toggle-item route-toggle-item-D" id="routeToggleItemD">
+          <input type="radio" name="routeToggle" class="route-toggle" value="D" />
+          <span data-i18n="routeToggleD">路線 D（+ 貓罐頭連抽保底，不用白金/傳說券）</span>
+        </label>
+      </div>
+      <p class="rate-hint" id="routeHint">請先讀取轉蛋池並選擇目標角色。</p>
+      <table class="route-breakdown" id="routeBreakdown" style="display:none;">
+        <caption data-i18n="routeBreakdownTitle"></caption>
+        <thead><tr id="routeBreakdownHead"></tr></thead>
+        <tbody id="routeBreakdownBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="sequence-sticky-zone" id="sequenceStickyZone">
+  <div class="sticky-float-row">
+    <div id="drawToolbarFloating" class="draw-toolbar draw-toolbar-float" style="display:none">
+      <button type="button" class="draw-toolbar-close-btn" id="drawToolbarFloatCloseBtn" data-i18n-attr-aria-label="drawToolbarClose" aria-label="關閉懸浮工具列">×</button>
+      <label class="draw-toggle">
+        <input type="checkbox" id="drawModeToggleFloat">
+        <span data-i18n="drawNoteToggle">手繪筆記</span>
+      </label>
+      <button type="button" class="draw-icon-btn" id="screenshotBtnFloat" data-i18n-attr-aria-label="screenshotSequence" aria-label="截圖目前的轉蛋序列" title="截圖目前的轉蛋序列">
+        <img src="static/img/icon/dl.svg" width="18" height="18" alt="screenshot">
+      </button>
+      <div class="draw-tools" id="drawToolsFloat">
+        <div class="draw-tool-group" role="group" id="drawToolGroupFloat">
+          <button type="button" class="draw-tool-btn" data-draw-tool="pen" data-i18n="drawToolPen">畫筆</button>
+          <button type="button" class="draw-tool-btn" data-draw-tool="text" data-i18n="drawToolText">文字</button>
+          <button type="button" class="draw-tool-btn" data-draw-tool="eraser" data-i18n="drawToolEraser">橡皮擦</button>
+        </div>
+        <div class="draw-color-group" role="group" id="drawColorGroupFloat">
+          <button type="button" class="draw-color-swatch" data-draw-color="#e63946" style="--sw:#e63946;" title="紅"></button>
+          <button type="button" class="draw-color-swatch" data-draw-color="#2563eb" style="--sw:#2563eb;" title="藍"></button>
+          <button type="button" class="draw-color-swatch" data-draw-color="#16a34a" style="--sw:#16a34a;" title="綠"></button>
+          <button type="button" class="draw-color-swatch" data-draw-color="#f59e0b" style="--sw:#f59e0b;" title="橙"></button>
+          <button type="button" class="draw-color-swatch" data-draw-color="#1f2937" style="--sw:#1f2937;" title="黑"></button>
+        </div>
+        <div class="draw-width-group" role="group" id="drawWidthGroupFloat">
+          <button type="button" class="draw-width-btn" data-draw-width="2" data-i18n="drawWidthThin">細</button>
+          <button type="button" class="draw-width-btn" data-draw-width="4" data-i18n="drawWidthMed">中</button>
+          <button type="button" class="draw-width-btn" data-draw-width="7" data-i18n="drawWidthThick">粗</button>
+        </div>
+        <button type="button" class="draw-action-btn" id="drawUndoBtnFloat" data-i18n="drawUndo">復原</button>
+        <button type="button" class="draw-action-btn" id="drawClearBtnFloat" data-i18n="drawClear">清除全部</button>
+      </div>
+    </div>
+
+    <button type="button" class="draw-toolbar-reopen" id="drawToolbarReopenBtn" style="display:none" data-i18n-attr-aria-label="drawToolbarReopen" aria-label="開啟手繪筆記工具列">✏️</button>
+
+    <div id="guarRollsFloating" class="guar-rolls-floating" style="display:none">
+      <label class="details-toggle" id="guarRollsFloatingWrap">
+        <span data-i18n="guarRollsLabel">保底抽數</span>
+        <div class="pool-select" id="guarRollsFloatingSelect" data-i18n-attr-aria-label="guarRollsLabel" aria-label="保底抽數">
+          <button type="button" class="pool-select-trigger" aria-haspopup="listbox" aria-expanded="false">
+            <span class="pool-select-value"></span>
+            <span class="pool-select-arrow" aria-hidden="true">▾</span>
+          </button>
+          <ul class="pool-select-list" role="listbox" hidden></ul>
+        </div>
+      </label>
+      <label class="details-toggle" id="nextGuarFloatingWrap" style="display:none">
+        <span data-i18n="nextGuarLabel">下一次必中</span>
+        <select id="nextGuaranteedFloatingSelect" data-i18n-attr-aria-label="nextGuarLabel" aria-label="下一次必中"></select>
+      </label>
+    </div>
+  </div>
+
+  <div class="actions">
+    <div class="legend">
+      <span><span class="dot dot-neutral"></span><span data-i18n="legendRare">稀有（不標色）</span></span>
+      <span><span class="dot" style="background:var(--supa)"></span><span data-i18n="legendSupa">激稀有</span></span>
+      <span><span class="dot" style="background:var(--uber)"></span><span data-i18n="legendUber">超激稀有</span></span>
+      <span><span class="dot" style="background:linear-gradient(90deg,var(--legend-a),var(--legend-b))"></span><span data-i18n="legendLegend">傳說稀有</span></span>
+      <span><span class="flag flag-reroll">R</span><span data-i18n="legendReroll">同稀有貓重抽（下方會顯示替換角色）</span></span>
+      <!--<span><span class="flag flag-guar">G</span><span data-i18n="legendGuar">保底貓（A/B 軌各自獨立一欄顯示）</span></span>-->
+      <span><span class="dot" style="background:var(--flag)"></span><span data-i18n="legendRoute">最佳路線（紅色虛線）</span></span>
+      <span id="legendRouteGuarItem"><span class="dot" style="background:var(--route-guar)"></span><span data-i18n="legendRouteGuar">路線中靠保底達成的段落（橘色虛線）</span></span>
+      <span id="legendRoutePlatItem"><span class="dot" style="background:var(--route-plat)"></span><span data-i18n="legendRoutePlat">路線中用白金券/傳說券避開重複貓換軌的段落（藍色虛線）</span></span>
+      <span><span class="dot dot-circle" style="background:var(--target-mark)"></span><span data-i18n="legendTargetMark">目標角色出現的所有格子（規劃路線後標記）</span></span>      <span id="legendPityItem" style="display:none"><span class="dot dot-circle" style="background:var(--pity-mark)"></span><span data-i18n="legendPity">自訂必中提醒（依你設定的抽數間隔標記必中位置）</span></span>
+    </div>
+    <div class="actions-controls">
+      <button class="btn-main" id="generate" data-i18n="generate">產生轉蛋序列</button>
+      <label class="details-toggle">
+        <input type="checkbox" id="showDetails" />
+        <span data-i18n="details">Details（Seed/Rarity/Slot）</span>
+      </label>
+      <label class="details-toggle">
+        <input type="checkbox" id="showTips" />
+        <span data-i18n="tips">Tips（超激/傳說速覽）</span>
+      </label>
+      <label class="details-toggle" id="nextGuarWrap">
+        <span data-i18n="nextGuarLabel">下一次必中</span>
+        <select id="nextGuaranteedSelect" data-i18n-attr-aria-label="nextGuarLabel" aria-label="下一次必中"></select>
+      </label>
+      <label class="details-toggle" id="guarRollsWrap" style="display:none">
+        <span data-i18n="guarRollsLabel">保底抽數</span>
+        <div class="pool-select" id="guarRollsSelect" data-i18n-attr-aria-label="guarRollsLabel" aria-label="保底抽數">
+          <button type="button" class="pool-select-trigger" aria-haspopup="listbox" aria-expanded="false">
+            <span class="pool-select-value"></span>
+            <span class="pool-select-arrow" aria-hidden="true">▾</span>
+          </button>
+          <ul class="pool-select-list" role="listbox" hidden></ul>
+        </div>
+      </label>
+    </div>
+  </div>
+
+  <div class="tips-panel" id="tipsPanel" style="display:none">
+    <div class="tips-panel-head" id="tipsPanelHead">
+      <span class="tips-panel-title">
+        <span class="tips-chevron" id="tipsChevron">▾</span>
+        <span data-i18n="tipsTitle">超激 / 傳說 速覽</span><span class="tips-count" id="tipsCount"></span>
+      </span>
+      <button type="button" class="tips-close" id="tipsClose" data-i18n-attr-aria-label="tipsClose" aria-label="關閉 Tips">×</button>
+    </div>
+    <div class="tips-list" id="tipsList"></div>
+  </div>
+
+  <div class="draw-toolbar" id="drawToolbar">
+    <label class="draw-toggle">
+      <input type="checkbox" id="drawModeToggle">
+      <span data-i18n="drawNoteToggle">手繪筆記</span>
+    </label>
+    <button type="button" class="draw-icon-btn" id="screenshotBtn" data-i18n-attr-aria-label="screenshotSequence" aria-label="截圖目前的轉蛋序列" title="截圖目前的轉蛋序列">
+      <img src="static/img/icon/dl.svg" width="18" height="18" alt="screenshot">
+    </button>
+    <div class="draw-tools" id="drawTools" style="display:none;">
+      <div class="draw-tool-group" role="group" id="drawToolGroup">
+        <button type="button" class="draw-tool-btn active" data-draw-tool="pen" data-i18n="drawToolPen">畫筆</button>
+        <button type="button" class="draw-tool-btn" data-draw-tool="text" data-i18n="drawToolText">文字</button>
+        <button type="button" class="draw-tool-btn" data-draw-tool="eraser" data-i18n="drawToolEraser">橡皮擦</button>
+      </div>
+      <div class="draw-color-group" role="group" id="drawColorGroup">
+        <button type="button" class="draw-color-swatch" data-draw-color="#e63946" style="--sw:#e63946;" title="紅"></button>
+        <button type="button" class="draw-color-swatch" data-draw-color="#2563eb" style="--sw:#2563eb;" title="藍"></button>
+        <button type="button" class="draw-color-swatch" data-draw-color="#16a34a" style="--sw:#16a34a;" title="綠"></button>
+        <button type="button" class="draw-color-swatch" data-draw-color="#f59e0b" style="--sw:#f59e0b;" title="橙"></button>
+        <button type="button" class="draw-color-swatch" data-draw-color="#1f2937" style="--sw:#1f2937;" title="黑"></button>
+      </div>
+      <div class="draw-width-group" role="group" id="drawWidthGroup">
+        <button type="button" class="draw-width-btn" data-draw-width="2" data-i18n="drawWidthThin">細</button>
+        <button type="button" class="draw-width-btn" data-draw-width="4" data-i18n="drawWidthMed">中</button>
+        <button type="button" class="draw-width-btn" data-draw-width="7" data-i18n="drawWidthThick">粗</button>
+      </div>
+      <button type="button" class="draw-action-btn" id="drawUndoBtn" data-i18n="drawUndo">復原</button>
+      <button type="button" class="draw-action-btn" id="drawClearBtn" data-i18n="drawClear">清除全部</button>
+    </div>
+    <p class="rate-hint" id="drawNoteHint" data-i18n="drawNoteHint" style="display:none;"></p>
+  </div>
+
+  <div class="table-scroll">
+    <table id="resultTable" style="display:none">
+      <colgroup>
+        <col class="col-seq">
+        <col class="col-track">
+        <col class="col-guar">
+        <col class="col-track">
+        <col class="col-guar">
+      </colgroup>
+      <thead>
+        <tr>
+          <th data-i18n="colSeq">#</th>
+          <th data-i18n="colA">A 軌</th>
+          <th data-i18n="colAGuar">A 保底</th>
+          <th data-i18n="colB">B 軌</th>
+          <th data-i18n="colBGuar">B 保底</th>
+        </tr>
+      </thead>
+      <tbody id="resultBody"></tbody>
+    </table>
+    <svg id="routeOverlay" xmlns="http://www.w3.org/2000/svg"></svg>
+    <svg id="userDrawOverlay" xmlns="http://www.w3.org/2000/svg"></svg>
+  </div>
+
+  </div><!-- /#sequenceStickyZone -->
+
+  </main>
+
+  <section id="seedTrackerView" class="jbr-view" hidden>
+    <div class="panel">
+      <h2>Advanced Seed Tracker</h2>
+      <p class="rate-hint">
+        You should go to
+        <a href="https://cors-anywhere.herokuapp.com/corsdemo" target="_blank" rel="noopener">
+          cors-anywhere demo page
+        </a>
+        and click "Request temporary access" first.
+      </p>
+      <div class="grid">
+        <div>
+          <label for="stCc">Country Code (cc)</label>
+          <select id="stCc">
+            <option value="ja">ja</option>
+            <option value="en">en</option>
+            <option value="tw" selected>tw</option>
+          </select>
+        </div>
+        <div>
+          <label for="stTransferCode">Transfer Code</label>
+          <input type="text" id="stTransferCode" />
+        </div>
+        <div>
+          <label for="stConfirmationCode">Confirmation Code</label>
+          <input type="text" id="stConfirmationCode" />
+        </div>
+      </div>
+      <div class="actions-controls" style="margin-top:14px">
+        <button class="btn-main" id="stBtnFetch">Fetch Seeds</button>
+      </div>
+      <p class="rate-hint bad" id="stErrorMsg"></p>
+      <div id="stResult" style="display:none; margin-top:10px;">
+        <p>Rare Seed: <b id="stRareSeed"></b></p>
+        <p id="stNormalSeedRow">Normal Seed: <b id="stNormalSeed"></b></p>
+        <p id="stEventSeedRow">Event Seed: <b id="stEventSeed"></b></p>
+        <p class="rate-hint" id="stSyncNote"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>Developed by Exodia JAR for game mechanics research. Any use for cheating or activities that violate the game's Terms of Service is strictly prohibited.</footer>
+</div>
+
+<button type="button" class="back-to-top" id="backToTop" data-i18n-attr-aria-label="backToTop" aria-label="回到頂部">↑</button>
+
+<!-- 截圖序列功能用 -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="static/js/jbr/gacha_sequence.js?v=679d644a"></script>
+<script src="static/js/jbr/gacha_pool_loader.js?v=8d91a227"></script>
+<script src="static/js/jbr/jbr_main.js?v=30e06ab4"></script>
+<script src="static/js/jbr/save.js?v=a1637a3d"></script>
+<script src="static/js/jbr/seed_tracker.js?v=6ffe0e5a"></script>
+<script src="static/js/jbr/seed_bias_analyzer.js?v=647eaa67"></script>
+<script src="static/js/jbr/live_seed.js?v=4a1203f1"></script>
+<script>
+(function () {
+  const views = {
+    gacha: document.getElementById('gachaView'),
+    tracker: document.getElementById('seedTrackerView')
+  };
+  const buttons = Array.from(document.querySelectorAll('.view-switch-btn'));
+
+  function showView(name) {
+    if (!views[name]) return;
+    Object.keys(views).forEach((k) => { views[k].hidden = (k !== name); });
+    buttons.forEach((b) => {
+      const on = b.dataset.view === name;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  buttons.forEach((b) => b.addEventListener('click', () => showView(b.dataset.view)));
+
+  // seed_tracker.js 同步完種子後可以直接跳回模擬頁
+  window.JBR = window.JBR || {};
+  window.JBR.showView = showView;
+})();
+</script>
+</body>
+</html>

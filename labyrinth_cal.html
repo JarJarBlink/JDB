@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"><script>(function(w,d){var B="83b9efb1ef",M={"static/css":"039fb553","static/css/database":"afa8c866","static/css/database/anim":"6e603309","static/css/database/gatya":"12a652b9","static/css/database/map":"784f6f2e","static/css/database/t_unit":"c78cd802","static/css/database/unit":"401bfdd6","static/css/event":"f84e8912","static/css/home":"f1fab8b2","static/css/jbr":"b48559d3","static/css/news":"bc809c32","static/css/spine":"92953c66","static/dark-mode-toggle":"371cd8de","static/data/ImageDataLocal":"dd3bf3ec","static/data/Other":"e9fd711b","static/data/en":"2062953b","static/data/en/DataLocal":"8f21b240","static/data/en/EnemyData":"31756d68","static/data/en/MapData":"e27ffe1f","static/data/en/UnitData":"4f7cefa5","static/data/en/enemySpawn":"7f835ef5","static/data/en/mission":"3c73f0db","static/data/en/resLocal":"efd00621","static/data/ja":"d71aebbe","static/data/ja/DataLocal":"646ccc8c","static/data/ja/EnemyData":"af7b19d2","static/data/ja/MapData":"a245554b","static/data/ja/UnitData":"63aeeb66","static/data/ja/enemySpawn":"e533075f","static/data/ja/mission":"c9fd82c3","static/data/ja/resLocal":"f2cd3bf6","static/data/kr":"bb323eb6","static/data/kr/DataLocal":"ae3af722","static/data/kr/EnemyData":"eefe959c","static/data/kr/MapData":"cf0c41ce","static/data/kr/UnitData":"16d064fe","static/data/kr/enemySpawn":"978c5bec","static/data/kr/mission":"41832acf","static/data/kr/resLocal":"b3e3f607","static/data/tw":"ca74f5a7","static/data/tw/DataLocal":"50bcb9c7","static/data/tw/EnemyData":"467b7758","static/data/tw/MapData":"c35bf144","static/data/tw/UnitData":"c4e16e2e","static/data/tw/enemySpawn":"e62448c3","static/data/tw/mission":"83f49a0f","static/data/tw/resLocal":"074433bf","static/js/anim":"c4e0f5bf","static/js/anim/anim_data":"f71dcdd3","static/js/anim_wasm":"2011efc0","static/js/book":"1daf9d60","static/js/combo":"cea77cfa","static/js/common":"728cc972","static/js/drop":"4b8ff19d","static/js/event":"5ff634d1","static/js/gamatoto":"80890e67","static/js/game":"8ea7edad","static/js/gatya":"5897e1a5","static/js/hidden":"4901ae14","static/js/home":"fc65c04c","static/js/jbr":"f8e9fd48","static/js/labyrinth":"e726d629","static/js/lib":"b65ebc92","static/js/map":"3af815a9","static/js/mission":"3d4c31ed","static/js/spine":"bde176d0","static/js/t_unit":"cd6ecb40","static/js/tools":"a2ca6454","static/js/unit":"73d5ec7f","static/js/unit/formal":"a91f8dfd","static/js/update":"dc77a5ce","static/js/updateDays":"832485bf","static/lang":"c0801c54","static/spine/Elena/Standing":"dc304c23","static/spine/Speaki/Game":"6c72d8a0","static/spine/Speaki/Standing":"dff3a47b","static/spine/SpeakiSkin1/Game":"18a60323","static/spine/SpeakiSkin1/Standing":"bdcdda6b","static/update_data":"76c62b8e","static/update_data/en":"c62e8deb","static/update_data/ja":"d09d59ff","static/update_data/kr":"13e480a2","static/update_data/tw":"87a75f7b","static/update_data/updateDays":"c970697e"},R=location.pathname.replace(/[^\/]*$/,""),F=w.fetch;w.JDB_BUILD=B;function V(u){try{var x=new URL(u,d.baseURI),k,i;if(x.origin!==location.origin||x.pathname.indexOf(R)!==0||x.searchParams.has("v"))return u;k=decodeURIComponent(x.pathname.slice(R.length));while((i=k.lastIndexOf("/"))>0){k=k.slice(0,i);if(M[k]){x.searchParams.set("v",M[k]);return x.href}}}catch(e){}return u}w.__jdbV=V;if(F)w.fetch=function(a,o){try{if(typeof a=="string"||a instanceof URL)a=V(String(a));else if(a&&a.url){var n=V(a.url);if(n!==a.url)a=new Request(n,a)}}catch(e){}return F.call(w,a,o)};var X=w.XMLHttpRequest&&XMLHttpRequest.prototype,O=X&&X.open;if(O)X.open=function(m,u){arguments[1]=V(String(u));return O.apply(this,arguments)};try{var L=HTMLLinkElement.prototype,H=Object.getOwnPropertyDescriptor(L,"href");if(H&&H.set)Object.defineProperty(L,"href",{configurable:true,enumerable:H.enumerable,get:H.get,set:function(v){H.set.call(this,V(String(v)))}})}catch(e){}if(F&&/^https?:$/.test(location.protocol)&&navigator.onLine!==false)F.call(w,R+"version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.build||j.build===B)return;var K="jdb-reload";try{if(sessionStorage.getItem(K)===j.build)return;sessionStorage.setItem(K,j.build)}catch(e){return}w.__jdbReloading=true;var c=w.caches;(c?c.keys().then(function(n){return Promise.all(n.map(function(s){return c.open(s).then(function(h){return h.keys().then(function(q){return Promise.all(q.filter(function(r){return/(\.html|\/)$/.test(new URL(r.url).pathname)}).map(function(r){return h.delete(r)}))})})}))}):Promise.resolve()).catch(function(){}).then(function(){location.reload()})}).catch(function(){})})(window,document);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JAR Battle Cats Database</title>
+<link rel="icon" href="static/favicon.ico">
+<link rel="stylesheet" href="static/css/site.css?v=d3784c66">
+<script src="static/js/lib/jquery-3.7.1.min.js?v=2c872dbe" defer></script>
+<meta name="color-scheme" content="dark light"/>
+<meta name="theme-color" content=""/>
+<link rel="stylesheet" href="static/dark-mode-toggle/dark.css?v=701ad026" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" href="static/dark-mode-toggle/light.css?v=4660289e" media="(prefers-color-scheme: light)"/>
+<script src="static/dark-mode-toggle/theme-init.js?v=d87fe110"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1/dist/chartjs-plugin-annotation.min.js"></script>
+<script defer src="pwa.js?v=07d3d801"></script>
+<style>
+  :root{
+    /* 主色改抓站台 dark.css / light.css 的變數，原本的深色數值保留當 fallback */
+    --ink-950: var(--background-color, #0B0B09);
+    --ink-900: var(--color-article-bc, #15150F);
+    --ink-850: var(--color-desc-bc, #1B1B14);
+    --ink-800: var(--color-button-bc, #25251B);
+    --line: var(--color-table-default-border, #33321f66);
+    --stone: var(--bc-ink-mid, #8C8672);
+    --parchment: var(--text-color, #EDE7D8);
+    --parchment-dim: var(--color-white-227, #C9C3B0);
+    --amber: var(--accent-color, #E3A83B);
+    --amber-dim: var(--color-rare-yellow-bc, #8A6A2E);
+    --teal: var(--color-link-home, #49AFA0);
+    --teal-dim: var(--color-blue-bc, #2E6C63);
+    --danger: var(--color-red-bc, #C1503F);
+    --radius:2px;
+  }
+  @media (prefers-color-scheme: light){
+    :root{
+      --amber: #A5720F;
+      --amber-dim: #E8C468;
+    }
+  }
+  *{box-sizing:border-box;}
+  html,body{overflow-x:hidden;}
+
+  .display{font-family:var(--font-body);}
+  .mono{font-family:var(--font-mono);}
+
+  .frame{
+    max-width:1180px;
+    margin:0 auto;
+    border:1px solid var(--line);
+    background:linear-gradient(180deg, var(--ink-900), var(--ink-950));
+    box-shadow: var(--shadow-card, 0 40px 80px -30px rgba(0,0,0,.7)), inset 0 0 0 1px color-mix(in srgb, var(--ink-950) 60%, transparent);
+  }
+
+  /* ===== Header : survey title block ===== */
+  .masthead{
+    display:flex; align-items:flex-end; justify-content:space-between;
+    gap:16px; flex-wrap:wrap;
+    align-items:center;
+    padding:7px 10px;
+    background:var(--color-title-bc);
+  }
+  .masthead .eyebrow{
+    font-family:var(--font-mono);
+    font-size:11px; letter-spacing:.28em; text-transform:uppercase;
+    color:var(--amber); margin:0 0 8px;
+  }
+  .masthead h1{
+    margin:0; font-size:var(--fs-title); font-weight:bold; line-height:1.5;
+    color:var(--color-h2, #fff);
+  }
+  .masthead .refno{
+    text-align:right; font-family:var(--font-mono); font-size:11px;
+    color:var(--color-h2, #fff); opacity:.85; line-height:1.7; white-space:normal; max-width:280px;
+  }
+  .masthead .refno b{color:inherit; font-weight:bold;}
+
+  /* ===== Body grid: depth gauge | controls | results ===== */
+  .body-grid{
+    display:grid;
+    grid-template-columns:56px minmax(280px,340px) 1fr;
+    min-height:560px;
+  }
+  @media (max-width:860px){
+    .body-grid{grid-template-columns:1fr; }
+    .gauge{order:3; height:56px; width:100%; flex-direction:row !important;}
+  }
+
+  @media (max-width:640px){
+    .masthead{flex-direction:column; align-items:stretch;}
+    .masthead-right{
+      flex-direction:column; align-items:stretch; width:100%; gap:12px;
+    }
+    .masthead-right .refno{text-align:left; max-width:none;}
+    .masthead-right .nav-actions{justify-content:flex-end;}
+  }
+
+  /* Safety clamp: even if the switch ever sits close to an edge, never let
+     the menu itself exceed the viewport width. */
+  .lang-menu{max-width:calc(100vw - 24px);}
+
+  /* ---- depth gauge (signature element) ---- */
+  .gauge{
+    border-right:1px solid var(--line);
+    display:flex; flex-direction:column; align-items:center;
+    padding:18px 0; position:relative; background:var(--ink-950);
+    user-select:none;
+  }
+  .gauge .cap{font-family:var(--font-mono); font-size:9px; color:var(--stone); letter-spacing:.15em;}
+  .gauge-track{flex:1; width:2px; background:var(--ink-800); position:relative; margin:10px 0; border-radius:2px;}
+  .gauge-tick{
+    position:absolute; left:50%; transform:translate(-50%,50%);
+    width:10px; height:1px; background:var(--ink-800);
+  }
+  .gauge-tick.major{ width:16px; background:var(--amber-dim); height:2px; }
+  .gauge-tick .num{
+    position:absolute; left:14px; top:-6px; font-family:var(--font-mono);
+    font-size:9px; color:var(--stone); white-space:nowrap;
+  }
+  .gauge-tick.major .num{color:var(--amber);}
+  .gauge-fill{
+    position:absolute; left:50%; transform:translateX(-50%); width:2px;
+    background:linear-gradient(180deg, var(--teal), transparent);
+    opacity:.85; border-radius:2px; transition:height .5s ease, top .5s ease;
+  }
+  .gauge-marker{
+    position:absolute; left:50%; transform:translate(-50%,50%);
+    width:9px; height:9px; border-radius:50%;
+    background:var(--teal); box-shadow:0 0 10px 2px color-mix(in srgb, var(--teal) 65%, transparent);
+    transition:top .5s ease;
+  }
+
+  /* ---- control panel ---- */
+  .panel{
+    padding:26px 26px 30px;
+    border-right:1px solid var(--line);
+    display:flex; flex-direction:column; gap:20px;
+  }
+  .field-label{
+    font-family:var(--font-mono); font-size:10.5px; letter-spacing:.14em;
+    text-transform:uppercase; color:var(--stone); margin-bottom:8px; display:block;
+  }
+  .mode-row{display:grid; gap:8px;}
+  .mode-btn{
+    display:flex; align-items:center; gap:10px;
+    background:var(--ink-850); border:1px solid var(--line); color:var(--parchment-dim);
+    padding:11px 12px; cursor:pointer; text-align:left; font-size:13px;
+    font-family:var(--font-body); transition:all .15s ease; border-radius:var(--radius);
+  }
+  .mode-btn .idx{
+    font-family:var(--font-mono); font-size:11px; color:var(--stone);
+    border:1px solid var(--line); width:20px; height:20px; display:flex; align-items:center; justify-content:center;
+    flex:none;
+  }
+  .mode-btn:hover{border-color:var(--amber-dim);}
+  .mode-btn.active{
+    background:linear-gradient(180deg, var(--ink-850), var(--ink-900)); border-color:var(--amber);
+    color:var(--parchment); box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--amber) 13%, transparent);
+  }
+  .mode-btn.active .idx{border-color:var(--amber); color:var(--amber);}
+
+  .input-group{position:relative;}
+  .input-group input{
+    width:100%; background:var(--ink-850); border:1px solid var(--line);
+    color:var(--parchment); padding:12px 50px 12px 12px; font-size:16px;
+    font-family:var(--font-mono); border-radius:var(--radius); outline:none;
+    transition:border-color .15s ease;
+  }
+  .input-group input:focus{border-color:var(--teal); box-shadow:0 0 0 3px color-mix(in srgb, var(--teal) 13%, transparent);}
+  .input-group .unit{
+    position:absolute; right:12px; top:50%; transform:translateY(-50%);
+    font-size:11px; color:var(--stone); font-family:var(--font-mono); pointer-events:none;
+  }
+  .input-hint{font-size:11.5px; color:var(--stone); margin-top:6px; line-height:1.5;}
+
+  .calc-btn{
+    margin-top:6px; background:var(--amber); color:#1a1206; border:none;
+    padding:14px 16px; font-weight:700; font-size:14px; cursor:pointer;
+    font-family:var(--font-body); letter-spacing:.04em; border-radius:var(--radius);
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    transition:transform .1s ease, background .15s ease;
+  }
+  .calc-btn:hover{filter:brightness(1.12);}
+  .calc-btn:active{transform:scale(.98);}
+
+  /* ---- results ---- */
+  .results-pane{padding:26px 28px 28px; display:flex; flex-direction:column; min-width:0;}
+  .results-head{
+    display:flex; justify-content:space-between; align-items:center; gap:10px;
+    margin-bottom:6px; flex-wrap:wrap;
+  }
+  .results-head h2{font-size:16px; margin:0; font-weight:700; letter-spacing:.03em;}
+  .tabs{display:flex; gap:4px; background:var(--ink-850); border:1px solid var(--line); padding:3px; border-radius:var(--radius);}
+  .tab-btn{
+    background:transparent; border:none; color:var(--stone); font-size:11.5px;
+    padding:6px 12px; cursor:pointer; font-family:var(--font-mono); letter-spacing:.05em;
+    border-radius:1px; transition:all .15s ease;
+  }
+  .tab-btn.active{background:var(--ink-800); color:var(--amber);}
+
+  .stat-strip{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line);
+    border:1px solid var(--line); margin:16px 0 18px;
+  }
+  .stat-cell{background:var(--ink-900); padding:12px 14px; min-width:0; overflow-wrap:break-word;}
+  .stat-cell .k{font-size:10px; color:var(--stone); letter-spacing:.1em; text-transform:uppercase; font-family:var(--font-mono);}
+  .stat-cell .v{font-family:var(--font-mono); font-size:18px; color:var(--parchment); margin-top:4px;}
+  .stat-cell .v.amber{color:var(--amber);}
+  .stat-cell .v.teal{color:var(--teal);}
+
+  .empty{
+    flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    color:var(--stone); gap:10px; padding:60px 20px; text-align:center;
+  }
+  .empty .glyph{font-size:26px; opacity:.5;}
+  .empty p{margin:0; font-size:13px; max-width:280px; line-height:1.6;}
+
+  .log-list{display:flex; flex-direction:column; gap:6px; max-height:460px; overflow-y:auto; padding-right:6px;}
+  .log-list::-webkit-scrollbar{width:6px;}
+  .log-list::-webkit-scrollbar-thumb{background:var(--ink-800); border-radius:3px;}
+  .log-row{
+    display:flex; align-items:center; gap:12px;
+    background:var(--ink-900); border:1px solid var(--line); border-left:3px solid var(--ink-800);
+    padding:10px 14px; border-radius:1px;
+  }
+  .log-row.trap{border-left-color:var(--amber);}
+  .log-row .tag{
+    font-family:var(--font-mono); font-size:12px; color:var(--parchment-dim);
+    min-width:64px; flex:none; white-space:nowrap;
+  }
+  .log-row .bar-track{flex:1; height:6px; background:var(--ink-850); position:relative; border-radius:3px; overflow:hidden;}
+  .log-row .bar-fill{position:absolute; inset:0 auto 0 0; background:linear-gradient(90deg,var(--teal-dim),var(--teal)); border-radius:3px;}
+  .log-row.trap .bar-fill{background:linear-gradient(90deg,var(--amber-dim),var(--amber));}
+  .log-row .val{font-family:var(--font-mono); font-size:12.5px; color:var(--parchment); width:78px; text-align:right; flex:none;}
+
+  .chart-wrap{flex:1; min-height:380px; position:relative;}
+  .chart-controls{display:flex; gap:8px; margin-bottom:10px;}
+  .chip-btn{
+    background:var(--ink-850); border:1px solid var(--line); color:var(--stone);
+    font-family:var(--font-mono); font-size:10.5px; padding:5px 10px;
+    cursor:pointer; border-radius:12px; letter-spacing:.04em;
+  }
+  .chip-btn.active{border-color:var(--teal); color:var(--teal);}
+
+  footer{
+    padding:14px 30px; border-top:1px solid var(--line);
+    display:flex; justify-content:space-between; align-items:center;
+    font-family:var(--font-mono); font-size:10.5px; color:var(--stone); flex-wrap:wrap; gap:8px;
+  }
+  footer a{color:var(--stone); text-decoration:none; border-bottom:1px dotted var(--ink-800);}
+  footer a:hover{color:var(--amber);}
+
+  /* ---- shared nav button base (lang btn + home btn) ---- */
+  .nav-btn{
+    display:flex; align-items:center; justify-content:center; gap:6px;
+    background:var(--ink-850); border:1px solid var(--line); color:var(--parchment-dim);
+    width:64px; height:33px; box-sizing:border-box;
+    padding:0; cursor:pointer; font-family:var(--font-mono); font-size:11px;
+    letter-spacing:.08em; border-radius:var(--radius); transition:all .15s ease;
+    text-decoration:none;
+  }
+  .nav-btn:hover{border-color:var(--amber-dim); color:var(--amber);}
+
+  /* ---- language switch ---- */
+  .lang-switch{position:relative;}
+  .lang-btn:hover{border-color:var(--amber-dim);}
+  .lang-btn .caret{font-size:9px; color:var(--stone); transition:transform .15s ease;}
+  .lang-switch.open .lang-btn{border-color:var(--amber);}
+  .lang-switch.open .lang-btn .caret{transform:rotate(180deg); color:var(--amber);}
+  .lang-menu{
+    position:absolute; top:calc(100% + 6px); right:0; min-width:130px;
+    background:var(--ink-900); border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:0 12px 30px -10px rgba(0,0,0,.6);
+    display:none; flex-direction:column; padding:4px; z-index:20;
+  }
+  .lang-switch.open .lang-menu{display:flex;}
+  .lang-option{
+    background:transparent; border:none; color:var(--parchment-dim); text-align:left;
+    padding:8px 10px; font-size:12.5px; font-family:var(--font-body); cursor:pointer;
+    border-radius:1px; transition:all .15s ease; width:100%;
+  }
+  .lang-option:hover{background:var(--ink-850); color:var(--amber);}
+  .lang-option.active{color:var(--amber);}
+
+  /* ---- nav actions (lang switch + home) ---- */
+  .nav-actions{display:flex; align-items:center; gap:8px; flex:none;}
+
+  .masthead-right{
+    display:flex; align-items:center; flex-wrap:wrap;
+    justify-content:flex-end; gap:14px 16px;
+  }
+</style>
+</head>
+<body>
+<article>
+<div class="frame">
+
+  <div class="masthead">
+    <div>
+      <!--<p class="eyebrow">Underground Labyrinth: The Grand Deep</p>-->
+      <h1><span data-i18n="title">地底迷宮地下深淵</span></h1>
+    </div>
+    <div class="masthead-right">
+      <div class="refno">
+        <span data-i18n-html="refnoLine1">門檻貓數 <b>10</b> ／ 最深樓層 <b>100</b></span><br>
+        <span data-i18n-html="refnoLine2">權重分佈 <b>+2 · +1 · 0 · −1</b></span>
+      </div>
+      <div class="nav-actions">
+        <div class="lang-switch" id="langSwitch">
+          <button class="nav-btn lang-btn" id="langBtn" type="button">
+            <span id="langCurrent">TW</span>
+            <span class="caret">▾</span>
+          </button>
+          <div class="lang-menu" id="langMenu">
+            <button class="lang-option" data-cc="tw">中文</button>
+            <button class="lang-option" data-cc="ja">日本語</button>
+            <button class="lang-option" data-cc="en">English</button>
+            <button class="lang-option" data-cc="kr">한국어</button>
+          </div>
+        </div>
+        <a href="index.html" class="nav-btn home-btn">Home</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-grid">
+    <!-- depth gauge -->
+    <div class="gauge" id="gauge">
+      <span class="cap">0F</span>
+      <div class="gauge-track" id="gaugeTrack"></div>
+      <span class="cap">100F</span>
+    </div>
+
+    <!-- control panel -->
+    <div class="panel">
+      <div>
+        <span class="field-label" data-i18n="modeLabel">選擇推算模式</span>
+        <div class="mode-row" id="modeRow">
+          <button class="mode-btn" data-mode="luck"><span class="idx">1</span><span data-i18n="mode1">理論模型預測</span></button>
+          <button class="mode-btn" data-mode="consumption"><span class="idx">2</span><span data-i18n="mode2">樓層消耗貓數預測</span></button>
+          <button class="mode-btn active" data-mode="arrival"><span class="idx">3</span><span data-i18n="mode3">樓層抵達預測</span></button>
+          <button class="mode-btn" data-mode="ranking"><span class="idx">4</span><span data-i18n="mode4">排名分布(即時)</span></button>
+        </div>
+      </div>
+
+      <div id="inputContainer" style="display:flex; flex-direction:column; gap:16px;"></div>
+
+      <button class="calc-btn" id="calcBtn" data-i18n="calcBtn">▸ 開始推算</button>
+    </div>
+
+    <!-- results -->
+    <div class="results-pane">
+      <div class="results-head">
+        <h2 id="resultsTitle" data-i18n="resultsTitleDefault">推算結果</h2>
+        <div class="tabs" id="viewTabs" style="display:none;">
+          <button class="tab-btn active" data-view="list" data-i18n="tabList">清單</button>
+          <button class="tab-btn" data-view="chart" data-i18n="tabChart">圖表</button>
+          <button class="tab-btn" data-view="trend" data-i18n="tabTrend" id="tabTrendBtn" style="display:none;">變化</button>
+        </div>
+      </div>
+
+      <div class="stat-strip" id="statStrip" style="display:none;"></div>
+
+      <div id="resultsBody">
+        <div class="empty">
+          <div class="glyph">◈</div>
+          <p data-i18n="emptyDefaultText">尚未執行推算。選擇模式、填入數值後按下「開始推算」,結果將以清單與圖表兩種形式呈現。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span data-i18n="footerLeft">地底迷宮機率模型 · 四分支疊代法</span>
+    <a href="#" onclick="return false;" data-i18n="footerLink">計算原理說明</a>
+  </footer>
+</div>
+<script src="static/js/labyrinth/labyrinth_cal.js?v=094c87b2"></script>
+</article>
+</body>
+</html>

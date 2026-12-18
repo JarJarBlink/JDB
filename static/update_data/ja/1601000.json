@@ -1,0 +1,130 @@
+{
+  "date": "2026/12/14",
+  "sCat_id_list": [
+    "888",
+    "889",
+    "890",
+    "891"
+  ],
+  "sCat_sprite_id_list": [],
+  "sTrue_form_new_id_list": [
+    "451"
+  ],
+  "sTrue_4form_new_id_list": [],
+  "sNew_skill_id_list": [
+    "316",
+    "682"
+  ],
+  "sTreasureBox_id_list": [],
+  "sUnitbuy_change_list": [
+    "730_m"
+  ],
+  "sUnitbuy_maxPlus_change_list": [
+    {
+      "unit": "730_m",
+      "old_max_level": "50",
+      "new_max_level": "50",
+      "old_max_plus": "20",
+      "new_max_plus": "25"
+    }
+  ],
+  "sGatya_names_Rlist": [
+    "gatya_bnr1094.png",
+    "gatya_bnr1095.png",
+    "gatya_bnr1098.png",
+    "gatya_bnr1099.png"
+  ],
+  "sGatya_names_Nlist": [],
+  "sGatya_names_Elist": [
+    "gatya_e_bnr56.png"
+  ],
+  "sCombo_id_list": [
+    "393"
+  ],
+  "sNew_stageND_list": [
+    "34038",
+    "34039"
+  ],
+  "sNew_stageS_list": [
+    "1437",
+    "1438",
+    "1439",
+    "1440",
+    "1441",
+    "1442",
+    "1443"
+  ],
+  "sNew_stageSR_list": [
+    "36030",
+    "36031"
+  ],
+  "sNew_stageC_list": [],
+  "sNew_stageCA_list": [],
+  "sNew_stageB_list": [],
+  "sNew_stageEX_list": [
+    "4083",
+    "4082"
+  ],
+  "sNew_stageA_list": [
+    "24082"
+  ],
+  "sNew_stageV_list": [],
+  "sNew_stageR_list": [],
+  "sNew_stageH_list": [],
+  "sNew_stageG_list": [],
+  "sNew_stageT_list": [],
+  "sNew_stagePR_list": [],
+  "sNew_4star_stage_list": [],
+  "sNew_3star_stage_list": [],
+  "sNew_2star_stage_list": [
+    "34017",
+    "34018"
+  ],
+  "sEnemy_id_list": [
+    "800",
+    "801",
+    "802",
+    "803"
+  ],
+  "sEnemy_change_list": [],
+  "sNew_medal_list": [],
+  "sCastle_ids": [],
+  "sMission_id_list": [
+    1234,
+    1235,
+    1236,
+    1237,
+    1238,
+    1239,
+    1240,
+    1241,
+    1242
+  ],
+  "sRankgift_des": [
+    "UR28900\tキャッツアイ【EX】5個を獲得\n",
+    "UR29000\tレアチケット1枚を獲得\n",
+    "UR29100\tキャッツアイ【レア】5個を獲得\n"
+  ],
+  "sMusic_id_list": [],
+  "sSoundEffect_ids": [],
+  "sNew_bg_list": [],
+  "sMapStage_change_list": [
+    1291,
+    1292,
+    24045
+  ],
+  "combo_list": [
+    "昆虫酒場 — キャラクターの体力アップ【中】<br><a href=\"u000.html?cc=ja&unit=817\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni817_f00.png\" width=64 title=\"817(1階)\"></a><a href=\"u000.html?cc=ja&unit=615\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni615_f00.png\" width=64 title=\"615(1階)\"></a><a href=\"u000.html?cc=ja&unit=616\" target=\"_blank\">&nbsp;<img src=\"static/img/unit_icon\\uni616_f00.png\" width=64 title=\"616(1階)\"></a>"
+  ],
+  "mission_list": [
+    "2. (Special) 【バレンタイン】「にゃんこ大投票会場」ステージを。1回クリアしよう（進行度1/1） <br>Reward：ネコカン +10\n<br>",
+    "3. (Special) 【バレンタイン】「にゃんこ大投票会場」ステージを。1回クリアしよう（進行度1/1） <br>Reward：ネコカン +10\n<br>",
+    "4. (Special) 【バレンタイン】「にゃんこ大投票会場」ステージを。1回クリアしよう（進行度1/1） <br>Reward：ネコカン +10\n<br>",
+    "5. (Special) 【バレンタイン】「にゃんこ大投票会場」ステージを。1回クリアしよう（進行度1/1） <br>Reward：ネコカン +10\n<br>",
+    "6. (Special) 【バレンタイン】「にゃんこ大投票会場」ステージを。1回クリアしよう（進行度1/1） <br>Reward：ネコカン +10\n<br>",
+    "7. (Special) 【バレンタイン】「にゃんこ大投票会場」ステージを。1回クリアしよう（進行度1/1） <br>Reward：ネコカン +10\n<br>",
+    "8. (Special) 【バレンタイン】「にゃんこ大投票会場」ステージを。1回クリアしよう（進行度1/1） <br>Reward：ネコカン +10\n<br>",
+    "9. (Special) 【バレンタイン】「にゃんこ大投票会場」ステージを。1回クリアしよう（進行度1/1） <br>Reward：ネコカン +10\n<br>"
+  ],
+  "sundries": []
+}

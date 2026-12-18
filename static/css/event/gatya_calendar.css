@@ -1,0 +1,442 @@
+
+/* ── Theme Variables (Light) ────────────────────────────────── */
+:root {
+  --gc-bg:           var(--background-color);           /* #FFF8E8 */
+  --gc-bg2:          var(--color-desc-bc);              /* #FFF0CC */
+  --gc-bg3:          var(--color-table-simple-th-bc);   /* #FFE8AA */
+  --gc-surface:      var(--color-mm-button-bc);         /* #FFF0CC */
+  --gc-border:       var(--color-table-default-border); /* #C8A060 */
+  --gc-bg-btn:       var(--color-button-bc, transparent);
+  --gc-accent:       var(--color-title-bc);             /* #3D6FBF */
+  --gc-text:         var(--text-color);                 /* #2A1F0E */
+  --gc-text-muted:   var(--bc-ink-mid);                 /* #5A4020 */
+
+  --gc-bg-header:   rgb(210 210 210);
+  --gc-hover:       rgba(128,128,128,.12); 
+  --gc-accent:       var(--color-title-bc);
+  --gc-chip-name:   #5a6a7a;
+  --gc-chip-id:     #778ca3;
+  --gc-chip-step:   #e67e22;
+  --gc-cat-bg:      rgba(0, 0, 180, 0.1);
+  --gc-cat-border:  rgba(0, 0, 180, 0.25);
+}
+
+/* ── Theme Variables (Dark) ─────────────────────────────────── */
+.dark {
+  --gc-bg:           var(--background-color);    
+  --gc-bg2:          var(--color-article-bc);       
+  --gc-bg3:          var(--color-desc-bc);           
+  --gc-surface:      var(--color-table-simple-th-bc);      
+  --gc-border:       var(--color-table-default-border); 
+  --gc-bg-btn:       var(--color-button-bc, transparent);
+  --gc-accent:      var(--color-link-home);
+  --gc-text:         #ffffff; 
+  --gc-text-muted:   #ffffff;
+
+  --gc-bg-header:   rgb(44 48 61);
+  --gc-hover:       rgba(255, 255, 255, 0.08);
+  --gc-chip-name:   #3a4a5a;
+  --gc-chip-id:     #4a5c6e;
+  --gc-chip-step:   #c0621a;
+  --gc-cat-bg:      rgba(100, 140, 220, 0.15);
+  --gc-cat-border:  rgba(100, 140, 220, 0.35);
+  --gc-bg-btn:      var(--color-button-bc, transparent);
+}
+
+/* ── Root 容器 ──────────────────────────────────────────────── */
+#gc-root {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 8px 12px 32px;
+  font-family: var(--font-main, sans-serif);
+  color: var(--gc-text, inherit);
+}
+
+/* ── Toolbar ──────────────────────────────────────────────────── */
+.gc-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 0;
+  margin-bottom: 4px;
+}
+
+.gc-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  min-width: 100px;
+  flex: 1;
+  text-align: center;
+}
+
+.gc-view-toggle {
+  display: flex;
+  gap: 2px;
+}
+
+/* ── 共用按鈕 ─────────────────────────────────────────────────── */
+.gc-btn {
+  padding: 4px 10px;
+  border: 1px solid var(--gc-border);
+  border-radius: 4px;
+  background: var(--gc-bg-btn);
+  color: var(--gc-text);
+  cursor: pointer;
+  font-size: .8rem;
+  line-height: 1.4;
+  transition: background .15s, color .15s;
+}
+.gc-btn:hover  { background: var(--gc-bg3); border-color: var(--gc-accent); }
+.gc-btn.active {
+  background: var(--gc-accent);
+  color: #fff;
+  border-color: var(--gc-accent);
+}
+
+/* ── Filter Bar ───────────────────────────────────────────────── */
+.gc-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 4px 0 8px;
+  border-bottom: 1px solid var(--gc-border, #ccc);
+  margin-bottom: 8px;
+}
+
+.gc-tag-filter {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: .75rem;
+  border: 1px solid var(--gc-border);
+  background: var(--gc-surface);
+  color: var(--gc-text-muted);
+  user-select: none;
+  cursor: pointer;
+  transition: background .15s, color .15s;
+}
+.gc-tag-filter.on { color: #fff; border-color: transparent; }
+.gc-tag-filter:not(.on):hover { background: var(--gc-hover, rgba(128,128,128,.15)); }
+
+/* ── Chip ─────────────────────────────────────────────────────── */
+.gc-chip {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: .72rem;
+  color: #fff;
+  white-space: nowrap;
+}
+.gc-chip-name {
+  background: var(--gc-chip-name, #5a6a7a);
+}
+.gc-chip-id {
+  background: var(--gc-chip-id, #778ca3);
+}
+.gc-chip-step {
+  background: var(--gc-chip-step, #e67e22);
+}
+
+/* ── Cat Tags ─────────────────────────────────────────────────── */
+.gc-cat-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 4px;
+}
+.gc-cat-tag {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 8px;
+  font-size: .68rem;
+  background: var(--gc-cat-bg, rgba(100,120,180,.2));
+  border: 1px solid var(--gc-cat-border, rgba(100,120,180,.4));
+  color: var(--gc-text, inherit);
+  white-space: nowrap;
+}
+.gc-cat-more {
+  background: var(--gc-hover, rgba(128,128,128,.15));
+  color: var(--gc-text-muted, #888);
+}
+
+/* ── Calendar Grid ────────────────────────────────────────────── */
+.gc-grid-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.gc-grid-outer {
+  min-width: 420px;
+}
+.gc-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+}
+.gc-grid-header {
+  margin-bottom: 1px;
+}
+.gc-dow {
+  text-align: center;
+  font-size: .75rem;
+  font-weight: 600;
+  padding: 4px 0;
+  background: var(--gc-bg-header);
+  color: var(--gc-text-muted, #888);
+}
+
+.gc-cell {
+  background: var(--gc-bg2);
+  border: 1px solid var(--gc-border);
+  border-radius: 8px;
+  min-height: 72px;
+  padding: 2px 3px 4px;
+  cursor: default;
+  position: relative;
+  overflow: hidden;
+}
+.gc-cell-other {
+  background: var(--gc-bg); 
+}
+.gc-today { outline: 2px solid var(--gc-accent, #4a69bd); outline-offset: -2px; }
+
+.gc-cell-num {
+  font-size: .75rem;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 2px;
+  color: var(--gc-text-muted, #888);
+}
+
+.gc-cal-dot {
+  font-size: .62rem;
+  color: #fff;
+  padding: 1px 4px;
+  border-radius: 3px;
+  margin-bottom: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.gc-cal-more {
+  font-size: .62rem;
+  color: var(--gc-accent, #4a69bd);
+  cursor: pointer;
+  padding: 0 2px;
+}
+
+/* ── List ─────────────────────────────────────────────────────── */
+.gc-list { display: flex; flex-direction: column; gap: 6px; }
+
+.gc-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--gc-border, #ddd);
+  cursor: pointer;
+  transition: background .12s;
+}
+.gc-list-item:hover { border-color: var(--gc-accent); background: var(--gc-bg3); }
+
+.gc-list-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.gc-list-main { flex: 1; min-width: 0; }
+
+.gc-list-date {
+  font-size: .75rem;
+  color: var(--gc-text-muted, #888);
+  margin-bottom: 3px;
+}
+
+.gc-list-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+
+.gc-empty {
+  text-align: center;
+  padding: 40px 0;
+  color: var(--gc-text-muted, #888);
+  font-size: .9rem;
+}
+
+.gc-list-rate {
+  font-size: .75rem;
+  color: var(--gc-text-muted, #888);
+  margin-top: 3px;
+}
+
+.gc-list-desc {
+  font-size: .78rem;
+  color: var(--gc-text, inherit);
+  margin-top: 4px;
+  line-height: 1.45;
+}
+
+.gc-banner-img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+/* ── Permanent Gacha Panel ────────────────────────────────────── */
+.gc-perm-section {
+  margin-bottom: 12px;
+  border: 1px solid var(--gc-border, #ddd);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.gc-perm-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: var(--gc-surface);
+  cursor: pointer;
+  user-select: none;
+  font-weight: 600;
+}
+.gc-perm-header:hover { background: var(--gc-hover, rgba(128,128,128,.15)); }
+
+.gc-perm-header-title { 
+  font-size: .85rem; font-weight: 700;
+  color: var(--gc-accent); flex: 1;
+  line-height: 1.4;
+}
+
+.gc-perm-toggle-icon {
+  font-size: .75rem;
+  color: var(--gc-text-muted, #888);
+}
+
+.gc-perm-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 10px;
+  background: var(--gc-bg);
+}
+.gc-perm-body.hidden { display: none; }
+
+.gc-perm-card {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--gc-border);
+  background: var(--gc-bg2);
+  transition: background .12s;
+}
+.gc-perm-card:hover { background: var(--gc-accent);  background: var(--gc-bg3);}
+
+.gc-perm-card-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.gc-perm-years {
+  font-size: .72rem;
+  color: var(--gc-text-muted, #888);
+  margin-top: 4px;
+}
+
+/* ── Popup ────────────────────────────────────────────────────── */
+.gc-popup-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.5);
+  z-index: 9000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.gc-popup {
+  background: var(--gc-bg2, #fff);
+  color: var(--gc-text, inherit);
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 480px;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 8px 32px rgba(0,0,0,.3);
+}
+
+.gc-popup-close {
+  position: absolute;
+  top: 10px; right: 12px;
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: var(--gc-text-muted, #888);
+  line-height: 1;
+  padding: 4px;
+}
+
+.gc-popup-date {
+  font-size: .78rem;
+  color: var(--gc-text-muted, #888);
+  margin-bottom: 8px;
+}
+
+.gc-popup-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.gc-popup-name {
+  font-size: .95rem;
+  font-weight: 600;
+}
+
+.gc-popup-detail {
+  font-size: .8rem;
+  color: var(--gc-text-muted, #888);
+  margin-bottom: 6px;
+}
+
+.gc-popup-section {
+  font-size: .8rem;
+  font-weight: 600;
+  margin: 10px 0 6px;
+  border-top: 1px solid var(--gc-border, #ddd);
+  padding-top: 8px;
+}
+
+.gc-popup-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* ── Responsive ───────────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .gc-toolbar { gap: 4px; }
+  .gc-btn     { padding: 3px 7px; font-size: .75rem; }
+  .gc-cell    { min-height: 54px; }
+  .gc-cal-dot { font-size: .58rem; }
+}
+
+
