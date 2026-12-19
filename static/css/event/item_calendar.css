@@ -6,8 +6,7 @@
   --ic-bg3:          var(--color-table-simple-th-bc);   /* #FFE8AA */
   --ic-surface:      var(--color-mm-button-bc);         /* #FFF0CC */
   --ic-border:       var(--color-table-default-border); /* #C8A060 */
-  --ic-bg-btn:       var(--color-button-bc, transparent);
-  --ic-accent:       var(--color-title-bc);             /* #3D6FBF */
+  --ic-bg-btn:       var(--color-button-bc, transparent);             /* #3D6FBF */
   --ic-text:         var(--text-color);                 /* #2A1F0E */
   --ic-text-muted:   var(--bc-ink-mid);                 /* #5A4020 */
 
@@ -87,7 +86,7 @@
 }
 .ic-tag-filter {
   padding: 3px 10px;
-  border-radius: 12px;
+  border-radius: 4px;
   font-size: .75rem;
   cursor: pointer;
   border: 1px solid var(--ic-border);
@@ -103,7 +102,7 @@
 .ic-chip {
   display: inline-block;
   padding: 2px 8px;
-  border-radius: 10px;
+  border-radius: 4px;
   font-size: .72rem;
   color: #fff;
   white-space: nowrap;
@@ -353,7 +352,7 @@
   cursor: pointer;
   background: var(--ic-bg2);
 }
-.ic-perm-card:hover   { background: var(--ic-accent);  background: var(--ic-bg3);}
+.ic-perm-card:hover   {  background: var(--ic-bg3);}
 .ic-perm-card-chips   { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
 .ic-perm-card-title   { font-size: .75rem; margin-top: 4px; color: var(--ic-text); }
 .ic-perm-schedule     { font-size: .72rem; color: var(--ic-text-muted); margin-top: 4px; }

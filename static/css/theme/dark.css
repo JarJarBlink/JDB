@@ -1,0 +1,134 @@
+/* dark.css — 深色基底（新聞深色）：--color-* 變數與彈窗、輸入框顏色。theme-init.js 依配色切換 media */
+
+:root {
+  color-scheme: dark;
+
+  --background-color:  #121417; /* 深板岩黑 */
+  --text-color:        #E0E4E8; /* 淺灰字，降低刺眼度 */
+  --shadow-color:      rgba(0, 0, 0, 0.7);
+  --accent-color:      #D4AF37; /* 官方金 */
+  --text-color-white:         #ffffff;
+
+  --color-gamatoto-title: #E0E4E8;
+
+  --color-button:               #E0E4E8;
+  --color-button-bc:            #2A2E35;
+  --color-base-bc:              #121417;
+  --color-title-bc:             #1A2533;   /* 深海軍藍標題 */
+  --color-h2:                   #FFFFFF;
+  --color-h3:                   #FFFFFF;
+  --color-h3-border:            #3D444D;
+  --color-link-home:            #5CC2FF;   /* 亮藍連結 */
+  --color-white-227:            #E0E4E8;
+  --color-article-bc:           #1C1F24;   /* 區塊深灰 */
+  --color-desc-bc:              #252930;
+  --color-table-simple-th-bc:   #2D333B;
+  --color-table-linkpage-table_header-bc: #2D333B;
+  --color-table-default-border: #3D444D;
+  --color-table-border2:        #444C56;
+  --color-default-table-th-bc:  #2D333B;
+  --color-default-border:       #3D444D;
+
+  /* 稀有度與屬性數據修正 */
+  --color-darkeye-bc:           #3D1B5E;   /* 闇眼/傳說紫 */
+  --color-blue-bc:              #2A5A9E;   /* 屬性藍 */
+  --color-green-bc:             #2D6A3E;   /* 屬性綠 */
+  --color-red-bc:               #A62D2D;   /* 屬性紅/超激 */
+  --color-pink-bc:              #B33077;
+  --color-fn-bc:                #5E1B3D;
+  --color-fn-ura-bc:            #2D2530;
+  --color-fn:                   #FF80BB;
+  --color-gr-bc:                #4A2D1F;
+  --color-eve-green-bc:         #1B331B;
+  --color-eve-red-bc:           #3D1B1B;
+  --color-rare-yellow-bc:       #4A3D10;   /* 稀有金 */
+  --color-rare-salmon-bc:       #5E3625;   /* 激稀有橘 */
+  --color-rare-red-bc:          #7A1A1A;   /* 超激紅 */
+  --color-rare-aqua-bc:         #104A4A;
+  --color-mm-button-bc:         #252930;
+  --color-mm-button-active-bc:  #3D444D;
+  --color-tab-head-card:        #D4AF37;
+  --skd-tabclass-bc:            #1C1F24;
+  --color-clickablespan-bc:     #2D4A7A;
+
+  --nyankoCastleBg:             #222;
+
+  /* ── update page tokens (dark) ── */
+  --bc-cream:      #1C1F24;
+  --bc-cream2:     #252930;
+  --bc-cream3:     #2D333B;
+  --bc-ink:        #E0E4E8;
+  --bc-ink-mid:    #A0A8B0;
+  --bc-border:     #3D444D;
+  --bc-title-bg:   #1A2533;
+  --bc-title-text: #E0E4E8;
+  --bc-h3-bg:      #1E3A5F;
+  --bc-h3-bg-alt:  #5E3A10;
+  --shadow-card:   3px 4px 0px #0A0C0F;
+  --shadow-btn:    2px 3px 0px #0A0C0F;
+}
+
+a         { color: #5CC2FF; text-decoration: none; }
+a:hover   { text-decoration: underline; }
+a:visited { color: #A288E3; }
+
+.disable-tab-head { opacity: 0.5; }
+
+/* ── 遮罩圖示 ── */
+.masked_copy, .masked_nikukyu, .masked_nikukyu_20,
+.masked_dupe, .masked_movie, .masked_info,
+.masked_down, .masked_up, .masked_left, .masked_right,
+.masked_left_right, .masked_autorenew, .masked_dl, .masked_zetsu {
+  background-color: #D4AF37; /* 全部統一為金色系*/
+  background-image: none;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+/* ── 彈窗與介面優化 ── */
+#float-menu-btn, #float-menu-dropdown, #xp-modal, #treasure-modal, #spawnChartModal > div, #defaultlv-modal {
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5) !important;
+  border: 1px solid #3D444D !important;
+}
+
+#xp-modal > div:first-child, #treasure-modal > div:first-child, #growth-modal > div:first-child, #defaultlv-modal > div:first-child {
+  background: linear-gradient(90deg, #1A2533, #2A3A4A) !important;
+  border-bottom: 1px solid #3D444D !important;
+}
+
+#xp-modal .xp-inner-table thead th {
+  background: #2D333B !important;
+  color: #D4AF37 !important;
+}
+
+#spawnChartTabs button.spawn-tab-active {
+  background: #D4AF37 !important;
+  color: #121417 !important;
+  border-color: #D4AF37 !important;
+}
+
+input[type="number"], .input-box {
+  border-radius: 4px;
+  background: #121417 !important;
+  border: 1px solid #3D444D !important;
+}
+
+/*********************************************************/
+/* 讓圖示容器「自帶背光」 目的:增強對比特別是dark enemies情況*/
+/* old
+img[src*="enemy_icon"] {
+  filter:
+  drop-shadow(-2px -2px 2px rgba(224, 228, 232, 1))
+  drop-shadow(-1px -1px 1px rgba(255, 255, 255, 0.4))
+  drop-shadow( 2px  2px 3px rgba(224, 228, 232,   1.0))
+  drop-shadow( 1px  1px 1px rgba(255,   255,   255,   0.4));
+}*/
+
+img[src*="enemy_icon"] {
+  filter:
+    drop-shadow(0 0 1.5px rgba(255, 255, 255, 0.7))
+    drop-shadow(0 0 4px   rgba(224, 228, 232, 0.45));
+}

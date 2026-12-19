@@ -6,8 +6,7 @@
   --gc-bg3:          var(--color-table-simple-th-bc);   /* #FFE8AA */
   --gc-surface:      var(--color-mm-button-bc);         /* #FFF0CC */
   --gc-border:       var(--color-table-default-border); /* #C8A060 */
-  --gc-bg-btn:       var(--color-button-bc, transparent);
-  --gc-accent:       var(--color-title-bc);             /* #3D6FBF */
+  --gc-bg-btn:       var(--color-button-bc, transparent);             /* #3D6FBF */
   --gc-text:         var(--text-color);                 /* #2A1F0E */
   --gc-text-muted:   var(--bc-ink-mid);                 /* #5A4020 */
 
@@ -27,8 +26,7 @@
   --gc-bg2:          var(--color-article-bc);       
   --gc-bg3:          var(--color-desc-bc);           
   --gc-surface:      var(--color-table-simple-th-bc);      
-  --gc-border:       var(--color-table-default-border); 
-  --gc-bg-btn:       var(--color-button-bc, transparent);
+  --gc-border:       var(--color-table-default-border);
   --gc-accent:      var(--color-link-home);
   --gc-text:         #ffffff; 
   --gc-text-muted:   #ffffff;
@@ -106,7 +104,7 @@
 
 .gc-tag-filter {
   padding: 3px 10px;
-  border-radius: 12px;
+  border-radius: 4px;
   font-size: .75rem;
   border: 1px solid var(--gc-border);
   background: var(--gc-surface);
@@ -122,7 +120,7 @@
 .gc-chip {
   display: inline-block;
   padding: 2px 8px;
-  border-radius: 10px;
+  border-radius: 4px;
   font-size: .72rem;
   color: #fff;
   white-space: nowrap;
@@ -339,7 +337,7 @@
   background: var(--gc-bg2);
   transition: background .12s;
 }
-.gc-perm-card:hover { background: var(--gc-accent);  background: var(--gc-bg3);}
+.gc-perm-card:hover {  background: var(--gc-bg3);}
 
 .gc-perm-card-chips {
   display: flex;
