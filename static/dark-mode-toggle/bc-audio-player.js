@@ -27,6 +27,12 @@
 
     let playing = false;
 
+    /* 已播放部分的顏色由 CSS 變數 --bc-pct 決定（bc-audio-player.css） */
+    function paintSeek() {
+      seek.style.setProperty('--bc-pct', (seek.value || 0) + '%');
+    }
+    paintSeek();
+
     function setPlayIcon(isPlaying) {
       btn.textContent = '';
       btn.classList.toggle('is-playing', isPlaying);
@@ -60,6 +66,7 @@
     audio.addEventListener('timeupdate', () => {
       if (audio.duration) {
         seek.value = Math.round((audio.currentTime / audio.duration) * 100);
+        paintSeek();
         timeEl.textContent = fmt(audio.currentTime) + ' / ' + fmt(audio.duration);
       }
     });
@@ -74,11 +81,13 @@
       playing = false;
       setPlayIcon(false);
       seek.value = 0;
+      paintSeek();
       timeEl.textContent = '0:00 / ' + fmt(audio.duration);
     });
 
     /* seek 拖曳 */
     seek.addEventListener('input', () => {
+      paintSeek();
       if (audio.duration) {
         audio.currentTime = (seek.value / 100) * audio.duration;
       }

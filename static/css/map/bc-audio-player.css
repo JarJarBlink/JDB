@@ -103,6 +103,21 @@
   flex: 1; 
   min-width: 0; 
 }
+/* 進度條軌道：theme/light.css、news_theme.css 對所有 input 加了 background !important（米黃 / 白色，focus 時又換色），
+   會把這條用 background 畫的軌道蓋成和播放器底色一樣，看起來就像進度條消失。
+   這裡用較高優先順序固定軌道顏色，並用 --bc-pct（bc-audio-player.js 更新）畫出已播放的部分。 */
+.bc-player input[type=range].bc-seek,
+.bc-player input[type=range].bc-seek:focus {
+  background: linear-gradient(to right,
+    var(--color-gamatoto-title, #C89060) 0 var(--bc-pct, 0%),
+    color-mix(in srgb, var(--color-table-default-border, #C8A060) 55%, transparent) var(--bc-pct, 0%) 100%) !important;
+  border: none !important;
+  outline: none;
+}
+.bc-player input[type=range].bc-seek:focus-visible {
+  outline: 2px solid var(--color-gamatoto-title, #C89060);
+  outline-offset: 3px;
+}
 .bc-seek::-webkit-slider-thumb {
   -webkit-appearance: none;
   appearance: none;
