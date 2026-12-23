@@ -30,8 +30,11 @@
       var u;
       try { u = new URL(a.href, location.href); } catch (err) { return; }
       if (u.origin !== location.origin) return; // external sites: leave as is
-      e.preventDefault();
-      location.href = u.href;
+      // Only switch the target for this click and let the browser follow the link itself. The page's
+      // own handlers still decide: preventDefault (favorites remove button, combo unit filter) keeps
+      // the page where it is, and stopPropagation (calendar popups) does not bring back a new window.
+      a.target = '_self';
+      setTimeout(function () { a.target = '_blank'; }, 0);
     }, true);
 
     var nativeOpen = window.open;
