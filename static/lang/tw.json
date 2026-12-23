@@ -913,7 +913,7 @@
     "record": "錄影",
     "record_now": "目前動作",
     "record_all": "連續播放＋KB → 靈魂",
-    "recordHint": "GIF、WebM 會錄：{acts}（{sec} 秒）",
+    "recordHint": "GIF、影片會錄：{acts}（{sec} 秒）",
     "export": "匯出",
     "fit": "匯出範圍",
     "fit_auto": "自動裁切",
@@ -925,6 +925,7 @@
     "fitHint_manual": "匯出前先用裁切框選範圍。",
     "pngClear": "PNG 去背",
     "png": "PNG 含背景",
+    "mp4Hint": "MP4 可以存進手機相簿；GIF 會自動重複播放。",
     "busy": "匯出中…",
     "saved": "{type} 已下載",
     "tapSave": "已完成，點這裡儲存：",
@@ -971,7 +972,7 @@
       "hint": "搜尋角色或敵人加入背景，最多 {n} 個。拖曳移動鏡頭，滾輪或雙指縮放。",
       "full6": "最多加入 {n} 個",
       "open": "動畫頁",
-      "openTip": "在動畫頁用這個背景播放，可以匯出 PNG、GIF、WebM",
+      "openTip": "在動畫頁用這個背景播放，可以匯出 PNG、GIF、影片",
       "remove": "移除",
       "loadFail": "讀取失敗：{name}"
     }

@@ -915,7 +915,7 @@
     "record": "녹화",
     "record_now": "현재 동작",
     "record_all": "연속 재생 + KB → 영혼",
-    "recordHint": "GIF·WebM 내용: {acts} ({sec}초)",
+    "recordHint": "GIF·동영상 내용: {acts} ({sec}초)",
     "export": "내보내기",
     "fit": "내보낼 범위",
     "fit_auto": "자동 자르기",
@@ -927,6 +927,7 @@
     "fitHint_manual": "내보내기 전에 자를 범위를 선택합니다.",
     "pngClear": "PNG 투명",
     "png": "PNG 배경 포함",
+    "mp4Hint": "MP4는 휴대폰 앨범에 저장할 수 있고, GIF는 자동으로 반복 재생됩니다.",
     "busy": "내보내는 중…",
     "saved": "{type} 저장 완료",
     "tapSave": "완료되었습니다. 눌러서 저장: ",
@@ -973,7 +974,7 @@
       "hint": "캐릭터나 적을 검색해 배경에 추가할 수 있습니다(최대 {n}). 드래그로 이동, 휠 또는 두 손가락으로 확대·축소.",
       "full6": "최대 {n}까지 추가할 수 있습니다",
       "open": "애니메이션",
-      "openTip": "이 배경 그대로 애니메이션 페이지에서 열어 PNG, GIF, WebM으로 내보내기",
+      "openTip": "이 배경 그대로 애니메이션 페이지에서 열어 PNG, GIF, 동영상으로 내보내기",
       "remove": "제거",
       "loadFail": "불러오기 실패: {name}"
     }

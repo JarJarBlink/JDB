@@ -913,7 +913,7 @@
     "record": "録画",
     "record_now": "今の動作",
     "record_all": "連続再生＋KB → 昇天",
-    "recordHint": "GIF・WebM の内容：{acts}（{sec} 秒）",
+    "recordHint": "GIF・動画の内容：{acts}（{sec} 秒）",
     "export": "書き出し",
     "fit": "書き出す範囲",
     "fit_auto": "自動",
@@ -925,6 +925,7 @@
     "fitHint_manual": "書き出す前に枠で範囲を選びます。",
     "pngClear": "PNG 透過",
     "png": "PNG 背景あり",
+    "mp4Hint": "MP4 はスマホの写真アプリに保存できます。GIF は自動でくり返し再生されます。",
     "busy": "書き出し中…",
     "saved": "{type} を保存しました",
     "tapSave": "完了しました。タップして保存：",
@@ -971,7 +972,7 @@
       "hint": "キャラや敵を検索して背景に追加できます（最大 {n} 体）。ドラッグで移動、ホイール／ピンチで拡大縮小。",
       "full6": "追加できるのは {n} 体までです",
       "open": "アニメページ",
-      "openTip": "この背景のままアニメページで開き、PNG・GIF・WebM に書き出せます",
+      "openTip": "この背景のままアニメページで開き、PNG・GIF・動画に書き出せます",
       "remove": "外す",
       "loadFail": "読み込みに失敗しました：{name}"
     }

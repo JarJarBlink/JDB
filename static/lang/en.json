@@ -884,7 +884,7 @@
     "record": "Record",
     "record_now": "Current action",
     "record_all": "Loop all + KB → Soul",
-    "recordHint": "GIF and WebM will record: {acts} ({sec} s)",
+    "recordHint": "GIF and video will record: {acts} ({sec} s)",
     "export": "Export",
     "fit": "Export area",
     "fit_auto": "Auto crop",
@@ -896,6 +896,7 @@
     "fitHint_manual": "Shows a crop box before exporting.",
     "pngClear": "PNG transparent",
     "png": "PNG with background",
+    "mp4Hint": "MP4 can be saved to your phone’s photo album; GIF loops automatically.",
     "busy": "Exporting…",
     "saved": "{type} saved",
     "tapSave": "Done. Tap to save: ",
@@ -942,7 +943,7 @@
       "hint": "Search for cats or enemies to add them, up to {n}. Drag to move the camera, scroll or pinch to zoom.",
       "full6": "You can add up to {n}",
       "open": "Animation",
-      "openTip": "Open in the animation page with this background to export PNG, GIF or WebM",
+      "openTip": "Open in the animation page with this background to export PNG, GIF or video",
       "remove": "Remove",
       "loadFail": "Could not load: {name}"
     }
