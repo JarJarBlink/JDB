@@ -863,7 +863,7 @@
     "nextFrame": "Next frame",
     "action": "Action",
     "acts": {"cycle": "Loop all", "Walk": "Walk", "Standby": "Idle", "Attack": "Attack", "KB": "KB", "soul": "KB → Soul", "Burrow Down": "Burrow down", "Burrow Move": "Burrow move", "Burrow Up": "Burrow up", "Death": "Death"},
-    "cycleTip": "Loops with in-game timing: walk → attack → idle",
+    "cycleTip": "In-game timing: walks once, then repeats attack → idle",
     "soulTip": "The defeat sequence: knocked back for 24 frames, then the soul appears",
     "effects": "Effects",
     "effectsHint": "Shown with attacks when ticked: ignores the proc chance, spaced by the in-game attack frequency. Zoom out or drag if an effect leaves the view",

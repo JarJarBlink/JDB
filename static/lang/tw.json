@@ -892,7 +892,7 @@
     "nextFrame": "下一格",
     "action": "動作",
     "acts": {"cycle": "連續播放", "Walk": "走路", "Standby": "待機", "Attack": "攻擊", "KB": "KB", "soul": "KB → 靈魂", "Burrow Down": "鑽地", "Burrow Move": "地底移動", "Burrow Up": "鑽出", "Death": "倒下"},
-    "cycleTip": "照遊戲的時間循環：走路 → 攻擊 → 待機",
+    "cycleTip": "照遊戲的時間播放：走路，之後重複 攻擊 → 待機",
     "soulTip": "被打倒時的畫面：往後彈 24 格，接著出現靈魂",
     "effects": "特效",
     "effectsHint": "勾選後播放攻擊會顯示（不看發動機率，間隔照遊戲的攻擊頻率）。特效超出畫面時，可以縮小或拖曳",
