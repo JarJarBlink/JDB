@@ -866,7 +866,7 @@
     "cycleTip": "Loops with in-game timing: walk → attack → idle",
     "soulTip": "The defeat sequence: knocked back for 24 frames, then the soul appears",
     "effects": "Effects",
-    "effectsHint": "Shown with attacks when ticked: ignores the proc chance, spaced by the in-game attack frequency",
+    "effectsHint": "Shown with attacks when ticked: ignores the proc chance, spaced by the in-game attack frequency. Zoom out or drag if an effect leaves the view",
     "fx": {"wave": "Wave", "miniWave": "Mini-Wave", "surge": "Surge", "miniSurge": "Mini-Surge", "blast": "Explosion", "talent": " (Talent)"},
     "bg": "BG",
     "bgPick": "Choose",
