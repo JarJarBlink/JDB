@@ -255,7 +255,7 @@
       "behfDodge": "${from}%攻擊無效${frameStart}",
       "hpBelow": "血量${from}%以下，ATK +${start}% ~ ${end}%",
       "atkUp": "提升",
-      "dodge": "Dodge",
+      "dodge": "攻擊無效",
       "spawnAt": "發生點",
       "damageReduced": "傷害減輕",
       "timeDecrease": "攻擊間隔縮短",
