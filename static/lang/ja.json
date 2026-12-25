@@ -278,6 +278,7 @@
     "resistance": "耐性",
     "hpBelowAtk": "体力{threshold}%以下 ATK +{val}%",
     "tankiness": "耐久度",
+    "notFound": "番号 {id} のキャラクターは見つかりません",
     "castleEhp": "城有効HP",
     "baseCost": "基本コスト",
     "currency": "円",
@@ -539,6 +540,7 @@
       "iCD_time_plus_text": "${from}%の確率で遅延 ${frameStart}%(キャラクターの生産時間が割合で延長されます)"
     },
     "baseDrop": "基本ドロップ",
+    "notFound": "番号 {id} の敵は見つかりません",
     "labels": {
       "map_title": "敵データ",
       "fetch_button": "検索",
@@ -558,7 +560,7 @@
       "t_calculate1": "推定",
       "t_atk_txt": "攻撃力",
       "t_speed_txt": "速度",
-      "t_atk_effect_txt": "攻擊特性",
+      "t_atk_effect_txt": "攻撃特性",
       "hp_percent": "体力％：",
       "atk_percent": "攻撃％：",
       "all_percent": "統一％：",
@@ -660,6 +662,7 @@
       "legend": "Legend"
     },
     "officialTitle": "Official",
+    "notFound": "番号 {id} のガチャは見つかりません",
     "search": {
       "noData": "（No data available for this category）",
       "R": {

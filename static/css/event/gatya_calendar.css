@@ -91,6 +91,7 @@
   color: #fff;
   border-color: var(--gc-accent);
 }
+.dark .gc-btn.active { background: #2563eb; border-color: #2563eb; }   /* 深色的 --gc-accent 是淺藍，放白字看不清楚 */
 
 /* ── Filter Bar ───────────────────────────────────────────────── */
 .gc-filter {

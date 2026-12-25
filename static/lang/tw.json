@@ -278,6 +278,7 @@
     "resistance": "耐性",
     "hpBelowAtk": "血量{threshold}%以下 ATK +{val}%",
     "tankiness": "坦度",
+    "notFound": "找不到編號 {id} 的角色",
     "castleEhp": "城堡有效HP",
     "baseCost": "基礎成本",
     "currency": "元",
@@ -539,6 +540,7 @@
       "iCD_time_plus_text": "${from}%機率延遲 ${frameStart}%(使我方角色的生產時間依一定比率延長)"
     },
     "baseDrop": "基礎掉落",
+    "notFound": "找不到編號 {id} 的敵人",
     "labels": {
       "map_title": "敵方數據",
       "fetch_button": "搜尋",
@@ -660,6 +662,7 @@
       "legend": "Legend"
     },
     "officialTitle": "Official",
+    "notFound": "找不到編號 {id} 的轉蛋",
     "search": {
       "noData": "（No data available for this category）",
       "R": {

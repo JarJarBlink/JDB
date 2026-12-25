@@ -87,6 +87,9 @@ a:visited { color: #A288E3; }
   mask-position: center;
 }
 
+/* 截圖按鈕（角色、敵人、關卡頁）：dl.svg 是深灰色，深色底看不到 */
+#screenshotBtn img { filter: invert(1); }
+
 /* ── 彈窗與介面優化 ── */
 #float-menu-btn, #float-menu-dropdown, #xp-modal, #treasure-modal, #spawnChartModal > div, #defaultlv-modal {
   border-radius: 8px;

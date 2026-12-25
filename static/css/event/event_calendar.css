@@ -99,6 +99,7 @@
   color: #fff;
   border-color: var(--ec-accent);
 }
+.dark .ec-btn.active { background: #2563eb; border-color: #2563eb; }   /* 深色的 --ec-accent 是淺藍，放白字看不清楚 */
 .ec-view-toggle { display: flex; gap: 4px; }
 
 /* ── filter bar ── */
@@ -130,13 +131,16 @@
 }
 .ec-grid {
   display: grid;
-  grid-template-columns: repeat(7, 1fr);
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 1px;
+  --ec-bar-top: 22px;    /* 日期數字佔的高度 */
+  --ec-bar-h: 18px;      /* 一條色條的高度 */
 }
 .ec-day { /*cell*/
   background: var(--ec-bg2); border-radius: 8px;
   border: 1px solid var(--ec-border);
-  min-height: 72px; padding: 4px;
+  /* 日期 + 3 條色條（event_calendar.js 的 MAX_ROWS）+ 「+N 更多」 */
+  min-height: calc(var(--ec-bar-top) + 3 * (var(--ec-bar-h) + 2px) + 20px); padding: 4px;
   position: relative;
   transition: border-color .15s;
 }
@@ -145,31 +149,25 @@
 .ec-day.other-month .ec-day-num { color: var(--ec-text-muted); opacity: .4; }
 .ec-day.other-month { background: var(--ec-bg); }
 
-/* 橫條覆蓋層 */
-.ec-spans-layer {
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  pointer-events: none;
-}
+/* 色條：疊在日期格上面的 grid 項目；第幾列（--row）由 JS 寫在元素上 */
 .ec-span-bar {
-  position: absolute;
-  height: 18px;
-  border-radius: 3px;
+  align-self: start;
+  margin: calc(var(--ec-bar-top) + var(--row, 0) * (var(--ec-bar-h) + 2px)) 2px 0;
+  height: var(--ec-bar-h);
+  line-height: var(--ec-bar-h);
   font-size: .62rem;
   color: #fff;
-  display: flex; align-items: center;
   padding: 0 6px;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   cursor: pointer;
-  pointer-events: all;
   box-sizing: border-box;
   transition: opacity .1s;
   z-index: 1;
 }
 .ec-span-bar:hover { opacity: .85; }
-.ec-span-bar.seg-start { border-radius: 9px 3px 3px 9px; }
-.ec-span-bar.seg-end   { border-radius: 3px 9px 9px 3px; }
-.ec-span-bar.seg-only  { border-radius: 9px; }
+.ec-span-bar.seg-start { border-radius: 4px 0 0 4px; }
+.ec-span-bar.seg-end   { border-radius: 0 4px 4px 0; }
+.ec-span-bar.seg-only  { border-radius: 4px; }
 .ec-span-bar.seg-mid   { border-radius: 0; }
 .ec-more {
   font-size: .62rem; color: var(--ec-text-muted);
@@ -291,7 +289,7 @@
 .ec-perm-schedule b { color: var(--ec-text); }
 .ec-perm-years { font-size: .65rem; color: var(--ec-text-muted); margin-top: 4px; }
 
-/* ── day number & spans layer z-index ── */
+/* ── 日期數字 ── */
 .ec-day {
   pointer-events: none;
 }
@@ -301,19 +299,14 @@
   cursor: pointer;
 }
 .ec-day-num {
-  font-size: .75rem; font-weight: 700; color: var(--ec-text);
-  margin-bottom: 2px; display: block;
-  position: relative;
-  z-index: 3;
+  font-size: .75rem; line-height: 16px; font-weight: 700; color: var(--ec-text);
+  display: block;
   pointer-events: none;
-}
-.ec-spans-layer {
-  z-index: 2;
 }
 
 @media (max-width: 600px) {
   .ec-toolbar { gap: 4px; }
   .ec-btn     { padding: 3px 7px; font-size: .75rem; }
-  .ec-day     { min-height: 54px; }
-  .ec-span-bar { height: 16px; font-size: 0.55rem; } /* 活動頁面特有的調整 */
+  .ec-grid    { --ec-bar-h: 16px; }
+  .ec-span-bar { font-size: 0.55rem; } /* 活動頁面特有的調整 */
 }

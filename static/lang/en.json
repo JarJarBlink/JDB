@@ -278,6 +278,7 @@
     "resistance": "Resistance",
     "hpBelowAtk": "HP <{threshold}% ATK +{val}%",
     "tankiness": "Tankiness",
+    "notFound": "Unit {id} was not found",
     "castleEhp": "Castle EHP",
     "baseCost": "Base Cost",
     "currency": "$",
@@ -508,6 +509,7 @@
       "daf": "${from}% Weaken to ${to}% (${frameStart})"
     },
     "baseDrop": "Base Drop",
+    "notFound": "Enemy {id} was not found",
     "labels": {
       "map_title": "Enemy Data",
       "fetch_button": "Search",
@@ -630,6 +632,7 @@
       "legend": "Legend"
     },
     "officialTitle": "Official",
+    "notFound": "Gatya {id} was not found",
     "search": {
       "noData": "（No data available for this category）",
       "R": {
