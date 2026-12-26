@@ -979,5 +979,19 @@
       "remove": "移除",
       "loadFail": "讀取失敗：{name}"
     }
+  },
+  "unitBook": {
+    "title": "貓咪圖鑑",
+    "all": "全部",
+    "search": "角色名稱或編號",
+    "guide": "只看圖鑑角色",
+    "guideTip": "依遊戲內貓咪圖鑑的順序排列。取消勾選會列出全部角色，依編號排列",
+    "reverse": "稀有度由高到低",
+    "names": "顯示名稱",
+    "noSpirit": "隱藏精靈",
+    "thisVersion": "隱藏這個版本沒有的角色",
+    "empty": "找不到符合的角色",
+    "loading": "載入中…",
+    "loadFail": "資料讀取失敗"
   }
 }

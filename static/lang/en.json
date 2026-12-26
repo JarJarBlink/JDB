@@ -950,5 +950,19 @@
       "remove": "Remove",
       "loadFail": "Could not load: {name}"
     }
+  },
+  "unitBook": {
+    "title": "Cat Guide",
+    "all": "All",
+    "search": "Cat name or ID",
+    "guide": "Cat Guide only",
+    "guideTip": "Sorted in the order of the in-game Cat Guide. Uncheck to list every cat by ID",
+    "reverse": "Highest rarity first",
+    "names": "Show names",
+    "noSpirit": "Hide spirits",
+    "thisVersion": "Hide cats not in this version",
+    "empty": "No cats found",
+    "loading": "Loading…",
+    "loadFail": "Failed to load data"
   }
 }
